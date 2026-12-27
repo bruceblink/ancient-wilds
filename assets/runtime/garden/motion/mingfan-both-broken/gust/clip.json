@@ -1,0 +1,208 @@
+{
+  "cols": 2,
+  "rows": 2,
+  "height": 720,
+  "loop": false,
+  "timeline": [
+    [
+      0,
+      15
+    ],
+    [
+      1,
+      60
+    ],
+    [
+      2,
+      18
+    ],
+    [
+      3,
+      19
+    ],
+    [
+      4,
+      23
+    ]
+  ],
+  "phases": [
+    [
+      0,
+      "前摇"
+    ],
+    [
+      75,
+      "命中"
+    ],
+    [
+      93,
+      "恢复"
+    ]
+  ],
+  "crops": [
+    [
+      0,
+      0,
+      600,
+      625
+    ],
+    [
+      600,
+      0,
+      654,
+      625
+    ],
+    [
+      0,
+      625,
+      625,
+      629
+    ],
+    [
+      625,
+      625,
+      629,
+      629
+    ]
+  ],
+  "adjust": {
+    "1": [
+      0.159,
+      0.021,
+      1
+    ],
+    "2": [
+      0.026,
+      0.003,
+      1
+    ],
+    "3": [
+      0.087,
+      0.01,
+      1
+    ],
+    "4": [
+      0.118,
+      0.034,
+      1
+    ]
+  },
+  "frames": [
+    {
+      "file": "0.webp",
+      "width": 887,
+      "height": 744,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 0,
+        "y": 1,
+        "width": 804,
+        "height": 718
+      }
+    },
+    {
+      "file": "1.webp",
+      "width": 887,
+      "height": 744,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 147,
+        "y": 17,
+        "width": 738,
+        "height": 716
+      }
+    },
+    {
+      "file": "2.webp",
+      "width": 887,
+      "height": 744,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 15,
+        "y": 274,
+        "width": 812,
+        "height": 446
+      }
+    },
+    {
+      "file": "3.webp",
+      "width": 887,
+      "height": 744,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 96,
+        "y": 287,
+        "width": 737,
+        "height": 438
+      }
+    },
+    {
+      "file": "4.webp",
+      "width": 887,
+      "height": 744,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 121,
+        "y": 27,
+        "width": 732,
+        "height": 715
+      }
+    }
+  ],
+  "sources": {
+    "method": "combine_broken",
+    "inputs": [
+      {
+        "path": "assets/runtime/motion/mingfan-left-broken/gust/0.webp",
+        "sha256": "593dbef00770dc48454e7b7db184e1f94dd913b745d6ec5aa304c60f585c45de"
+      },
+      {
+        "path": "assets/runtime/motion/mingfan-right-broken/gust/0.webp",
+        "sha256": "2a88fa8350692b9ead60405fb2d71da1e898a8ecb41ede5c3ad6f6e98f57fbfb"
+      },
+      {
+        "path": "assets/runtime/motion/mingfan-left-broken/gust/1.webp",
+        "sha256": "929876f930f53121cc381688cce12470f70677edea5110ba0c8def0f688d2b08"
+      },
+      {
+        "path": "assets/runtime/motion/mingfan-right-broken/gust/1.webp",
+        "sha256": "ebfb6968993b8d8d9974e19ee0a0bf90aa24524fd838ec08b5e950fd15976f29"
+      },
+      {
+        "path": "assets/runtime/motion/mingfan-left-broken/gust/2.webp",
+        "sha256": "aec658033ffd5be096063acf5700dbaa1504ae061cc10d3eadc3306ce72358bd"
+      },
+      {
+        "path": "assets/runtime/motion/mingfan-right-broken/gust/2.webp",
+        "sha256": "935a48cc2a793a721618ed71340cc0b478304d3a0a6b408d6d58d3b19b0942c3"
+      },
+      {
+        "path": "assets/runtime/motion/mingfan-left-broken/gust/3.webp",
+        "sha256": "8e7c19ee86ceb2c6097d355644af1730d7c2f36ebf885e018dd01b2c3dce79e6"
+      },
+      {
+        "path": "assets/runtime/motion/mingfan-right-broken/gust/3.webp",
+        "sha256": "cde7c61d99d49fec5541b4855b8ad10bbaa521ae78e00ba66f9c3f0e6b9bc83e"
+      },
+      {
+        "path": "assets/runtime/motion/mingfan-left-broken/gust/4.webp",
+        "sha256": "c4d0f2e84a16b21a9cc4fb907932de75f92dbd65173582ba4ccdd03f017ba9d4"
+      },
+      {
+        "path": "assets/runtime/motion/mingfan-right-broken/gust/4.webp",
+        "sha256": "220a76c84ea02dac8f0b41e6555c16bb46c954c913327375c46602f318626620"
+      }
+    ]
+  },
+  "branch": {
+    "brokenCuff": "left",
+    "fallback": {
+      "sweep": "struggle"
+    }
+  }
+}

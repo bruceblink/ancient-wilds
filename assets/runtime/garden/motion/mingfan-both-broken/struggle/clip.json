@@ -1,0 +1,178 @@
+{
+  "cols": 2,
+  "rows": 2,
+  "height": 720,
+  "loop": false,
+  "timeline": [
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      20
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      4,
+      8
+    ]
+  ],
+  "phases": [
+    [
+      0,
+      "挣扎"
+    ],
+    [
+      24,
+      "恢复"
+    ]
+  ],
+  "adjust": {
+    "1": [
+      0.025,
+      -0.014,
+      1
+    ],
+    "2": [
+      0.057,
+      0.004,
+      1
+    ],
+    "3": [
+      0.04,
+      -0.005,
+      1
+    ],
+    "4": [
+      0.031,
+      -0.008,
+      1
+    ]
+  },
+  "frames": [
+    {
+      "file": "0.webp",
+      "width": 813,
+      "height": 723,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 0,
+        "y": 1,
+        "width": 804,
+        "height": 718
+      }
+    },
+    {
+      "file": "1.webp",
+      "width": 813,
+      "height": 723,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 55,
+        "y": 20,
+        "width": 730,
+        "height": 688
+      }
+    },
+    {
+      "file": "2.webp",
+      "width": 813,
+      "height": 723,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 77,
+        "y": 5,
+        "width": 734,
+        "height": 716
+      }
+    },
+    {
+      "file": "3.webp",
+      "width": 813,
+      "height": 723,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 80,
+        "y": 60,
+        "width": 700,
+        "height": 654
+      }
+    },
+    {
+      "file": "4.webp",
+      "width": 813,
+      "height": 723,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 69,
+        "y": 55,
+        "width": 711,
+        "height": 657
+      }
+    }
+  ],
+  "sources": {
+    "method": "combine_broken",
+    "inputs": [
+      {
+        "path": "assets/runtime/motion/mingfan-left-broken/struggle/0.webp",
+        "sha256": "d2fdab0e97c8d5941e2d2ff35bc3854a1ada729774e41ab0dfa637a4b070b5b3"
+      },
+      {
+        "path": "assets/runtime/motion/mingfan-right-broken/struggle/0.webp",
+        "sha256": "2e06e2aee6fda950296917a4cd6583f2559913e10b9aab5916360f2481e9b0a3"
+      },
+      {
+        "path": "assets/runtime/motion/mingfan-left-broken/struggle/1.webp",
+        "sha256": "da260588303246ec4879e3090c173eed9fb531e09aedbd044ae6795926709569"
+      },
+      {
+        "path": "assets/runtime/motion/mingfan-right-broken/struggle/1.webp",
+        "sha256": "f4c2bceb3f81a9c6696a70f8ac113530dcc832dc9777e59a1f7ab55b2257c0cf"
+      },
+      {
+        "path": "assets/runtime/motion/mingfan-left-broken/struggle/2.webp",
+        "sha256": "e9dd709ffc50a978f1462cff6193854ecb3d59855382c09bf85f63c992920e4f"
+      },
+      {
+        "path": "assets/runtime/motion/mingfan-right-broken/struggle/2.webp",
+        "sha256": "40985f2c07fe2a907c39d6e511a963033540011e81a41dbe37ea384705e464b5"
+      },
+      {
+        "path": "assets/runtime/motion/mingfan-left-broken/struggle/3.webp",
+        "sha256": "dd41f01304c7a44cc89ba831a7a62c4cc9c0f37412d1f9ee3eeb5b127031d9f2"
+      },
+      {
+        "path": "assets/runtime/motion/mingfan-right-broken/struggle/3.webp",
+        "sha256": "3f003ba960ee1d1a4a7bf973a2e600a7763d20546d5fab38eb9bc6e3e38cc840"
+      },
+      {
+        "path": "assets/runtime/motion/mingfan-left-broken/struggle/4.webp",
+        "sha256": "d1b68ab64a510f88dc372e64a9a850b3f900d16880c5d4ced81c49ee4c33cc28"
+      },
+      {
+        "path": "assets/runtime/motion/mingfan-right-broken/struggle/4.webp",
+        "sha256": "6c9a71da0d082feb4642afcf846e289c314ccc3c8b4b178b76abc84d4e7087e8"
+      }
+    ]
+  },
+  "branch": {
+    "brokenCuff": "left",
+    "fallback": {
+      "sweep": "struggle"
+    }
+  }
+}

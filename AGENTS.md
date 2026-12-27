@@ -4,8 +4,8 @@
 
 - 本项目是独立的单人 HD-2D 动作冒险实验。当前工作只在本仓库内进行。
 - 先读 `docs/development-plan.md` 和 `docs/acceptance-criteria.md`，再选择已获授权的阶段。
-- G0、G1 已完成工具检查和设计。G2 卡通方向、G3 原画及第二版动作已由用户确认。
-- G3 场景分层、光照和运行时资产制作中，需完成检查并由用户评审。G4 游戏实现尚未开始。
+- G0、G1 已完成工具检查和设计。G2 卡通方向、G3 原画、第二版动作及穿岩庭场景已由用户确认。
+- G4 使用已确认资产实现浏览器实时战斗。G5 的人工试玩和性能验收需单独记录。
 - 以 `docs/development-plan.md` 和 `docs/acceptance-criteria.md` 中的阶段与验收条件为准。
 - 保留已定稿原画和动作。修改时保留旧版来源、处理记录和验证结果，新文件需要重新评审。
 - 不修改其他本地项目。
@@ -26,7 +26,7 @@
 - `assets/source/` 保存原画和姿势图。 `assets/intermediate/` 保存处理过程产物。 `assets/runtime/` 保存运行资源。
 - `assets/provenance.json` 和 `assets/motion-provenance.json` 记录来源、摘要和许可。运行资源需与定稿版本一致。
 - `scripts/` 保存可重复执行的构建和检查脚本。 `tests/` 保存自动化测试。 `experiments/` 和 `evidence/` 保存实验与验证结果。
-- `src/` 保存浏览器游戏骨架。场景和动作通过审核后再接入游戏。
+- `src/` 保存浏览器游戏。战斗逻辑、输入、场景渲染和界面分别维护。
 
 ## 场景构建与测试
 
@@ -43,6 +43,14 @@ blender -b -P scripts/garden/render.py -- build --output PATH.blend
 node --test tests/*.test.mjs
 node scripts/check_motion_review.mjs
 ```
+
+在项目根目录启动本地服务器，再打开浏览器中的 `http://127.0.0.1:4173/src/`。
+
+```sh
+python3 -m http.server 4173 --bind 127.0.0.1
+```
+
+浏览器检查使用后台无头模式。人工试玩单独记录预警、闪避和战斗体验。
 
 ## 公开快照
 

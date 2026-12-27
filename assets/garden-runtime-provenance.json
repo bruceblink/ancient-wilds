@@ -1,0 +1,264 @@
+{
+  "description": "G3 已确认场景的静态烘焙层和双箍破坏姿势",
+  "license": "项目原创生成资产，沿用 G3 来源记录和许可状态",
+  "source_records": [
+    "assets/garden-provenance.json",
+    "assets/motion-provenance.json"
+  ],
+  "commands": [
+    "Blender -b -P scripts/garden/bake_runtime.py -- --output .tools/garden/runtime-stage.png",
+    ".venv/bin/python scripts/garden/prepare_runtime.py --stage .tools/garden/runtime-stage.png"
+  ],
+  "stage_bake": {
+    "sha256": "07b7e75ca56d1b86081356e2326696ea8c7dd02eb8473ef147b9def08ebc1fad",
+    "renderer": "Blender 5.3.1 Cycles Metal",
+    "frame": 180,
+    "samples": 16,
+    "direct": true,
+    "processing": "Upper 0–840 to 0–740, floor 840–1080 to 740–1080"
+  },
+  "scripts": [
+    {
+      "path": "scripts/garden/bake_runtime.py",
+      "sha256": "5234a31611b255ac4b3db5bb57ba09ffbb2694fcd70db92fc50d95af101b6b90"
+    },
+    {
+      "path": "scripts/garden/prepare_runtime.py",
+      "sha256": "4ab1e8b2b70fbb372af2d2a730aecfa122a5fd2297cf2166c64647f585cf98bb"
+    },
+    {
+      "path": "scripts/garden/stage.py",
+      "sha256": "1457099b0ce42949ecfc8afdbf125527c3ea6345c6e19cfedd35f733af14f395"
+    },
+    {
+      "path": "scripts/garden/render.py",
+      "sha256": "74c7cb16b47bdf3cd51d66c476b49ca3466edde64372ce224de9b072c56e061a"
+    }
+  ],
+  "scene_inputs": [
+    {
+      "path": "assets/source/garden/far.png",
+      "sha256": "0228a97cb67479159c29772c081b5bfaae5575a12848648f27737b0c445a8352"
+    },
+    {
+      "path": "assets/source/garden/stone.png",
+      "sha256": "8be18b0d0131c1d80578cea8b454916742d21f99f3eeb71fe872db7aa17ae544"
+    },
+    {
+      "path": "assets/source/garden/landmark.png",
+      "sha256": "8ef04e72a3ab170bee766146995c31d108ac84369dc94add67e4c844de6ec8f9"
+    },
+    {
+      "path": "assets/source/garden/foliage.png",
+      "sha256": "9a61d1bee73ef1ac1b0222f86f59d1109c8baa9ada307e623e85d41d91707124"
+    }
+  ],
+  "pose_inputs": [
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/idle/0.webp",
+      "sha256": "a42ff89b153f4231cef2ea0aaaa37b25e90f16fa23a4a165a146ff6f100ca0d3"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/idle/0.webp",
+      "sha256": "9871ca9ff5e1aa473d051efd1566590d9647fe3a6247e0ff8330b7cf02504b60"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/idle/1.webp",
+      "sha256": "6913baa45e01877ef2dd17052a0f3c9f4ec20bde744a451310d0ab250d32df8f"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/idle/1.webp",
+      "sha256": "76fe964b4ce8cef7364bdd11bc7b3d490a947919be01f2469b35e5007ca847f9"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/idle/2.webp",
+      "sha256": "2ae8299a387bde48aeff304f5ef8c54d5b5b4cbb1a6a9cb0483123559f124346"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/idle/2.webp",
+      "sha256": "e127c2d6b165b135da2ba6ace18f7c09cf408e665d1fbac1305d9e6cc4a3d4a9"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/idle/3.webp",
+      "sha256": "c1cf38cb7b70b5ed8ba33d64e8159fd7031df24e7c6dba371c9adf092c6e5434"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/idle/3.webp",
+      "sha256": "66a446e5beb07344ee00466f1e2ddb0dc69cf1da3c6d0c35e6633dc4e5812b66"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/idle/4.webp",
+      "sha256": "76919ecfc289f347b6e64bf0aac2ab5e5ecd662bdc5aa3f134a9aaab3a172e4d"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/idle/4.webp",
+      "sha256": "6c00d754e5cb5fe8435cd0aa1ef3f7c8a64c15ab4ecce17d01e2f6eaddbab6ce"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/gust/0.webp",
+      "sha256": "593dbef00770dc48454e7b7db184e1f94dd913b745d6ec5aa304c60f585c45de"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/gust/0.webp",
+      "sha256": "2a88fa8350692b9ead60405fb2d71da1e898a8ecb41ede5c3ad6f6e98f57fbfb"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/gust/1.webp",
+      "sha256": "929876f930f53121cc381688cce12470f70677edea5110ba0c8def0f688d2b08"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/gust/1.webp",
+      "sha256": "ebfb6968993b8d8d9974e19ee0a0bf90aa24524fd838ec08b5e950fd15976f29"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/gust/2.webp",
+      "sha256": "aec658033ffd5be096063acf5700dbaa1504ae061cc10d3eadc3306ce72358bd"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/gust/2.webp",
+      "sha256": "935a48cc2a793a721618ed71340cc0b478304d3a0a6b408d6d58d3b19b0942c3"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/gust/3.webp",
+      "sha256": "8e7c19ee86ceb2c6097d355644af1730d7c2f36ebf885e018dd01b2c3dce79e6"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/gust/3.webp",
+      "sha256": "cde7c61d99d49fec5541b4855b8ad10bbaa521ae78e00ba66f9c3f0e6b9bc83e"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/gust/4.webp",
+      "sha256": "c4d0f2e84a16b21a9cc4fb907932de75f92dbd65173582ba4ccdd03f017ba9d4"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/gust/4.webp",
+      "sha256": "220a76c84ea02dac8f0b41e6555c16bb46c954c913327375c46602f318626620"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/struggle/0.webp",
+      "sha256": "d2fdab0e97c8d5941e2d2ff35bc3854a1ada729774e41ab0dfa637a4b070b5b3"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/struggle/0.webp",
+      "sha256": "2e06e2aee6fda950296917a4cd6583f2559913e10b9aab5916360f2481e9b0a3"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/struggle/1.webp",
+      "sha256": "da260588303246ec4879e3090c173eed9fb531e09aedbd044ae6795926709569"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/struggle/1.webp",
+      "sha256": "f4c2bceb3f81a9c6696a70f8ac113530dcc832dc9777e59a1f7ab55b2257c0cf"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/struggle/2.webp",
+      "sha256": "e9dd709ffc50a978f1462cff6193854ecb3d59855382c09bf85f63c992920e4f"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/struggle/2.webp",
+      "sha256": "40985f2c07fe2a907c39d6e511a963033540011e81a41dbe37ea384705e464b5"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/struggle/3.webp",
+      "sha256": "dd41f01304c7a44cc89ba831a7a62c4cc9c0f37412d1f9ee3eeb5b127031d9f2"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/struggle/3.webp",
+      "sha256": "3f003ba960ee1d1a4a7bf973a2e600a7763d20546d5fab38eb9bc6e3e38cc840"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/struggle/4.webp",
+      "sha256": "d1b68ab64a510f88dc372e64a9a850b3f900d16880c5d4ced81c49ee4c33cc28"
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/struggle/4.webp",
+      "sha256": "6c9a71da0d082feb4642afcf846e289c314ccc3c8b4b178b76abc84d4e7087e8"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "assets/runtime/garden/motion/mingfan-both-broken/idle/0.webp",
+      "sha256": "20158d7bfc389739a42830bf9fbe5a09e689903f8d3b0a7cb566e5bfa57d36a8"
+    },
+    {
+      "path": "assets/runtime/garden/motion/mingfan-both-broken/idle/1.webp",
+      "sha256": "4b4cd82e9aa887154e023b03b4742b988e4b541bb8ef84b73784b274aded330b"
+    },
+    {
+      "path": "assets/runtime/garden/motion/mingfan-both-broken/idle/2.webp",
+      "sha256": "896962629b295228508cb70222cfd79f74949e2785b3cb90c7417ab11adaf42a"
+    },
+    {
+      "path": "assets/runtime/garden/motion/mingfan-both-broken/idle/3.webp",
+      "sha256": "0cb88884793cc50ef1320c4044e3614afdef800256e6b21a3b76167fea97824a"
+    },
+    {
+      "path": "assets/runtime/garden/motion/mingfan-both-broken/idle/4.webp",
+      "sha256": "b6ecd2283b6d96cff406573aecf10ea167fa8532d3b1dcace861df4b2cf4b8e1"
+    },
+    {
+      "path": "assets/runtime/garden/motion/mingfan-both-broken/idle/clip.json",
+      "sha256": "7f8e65dab6de3623a3a48022c1c0efb40976553a90d681cb81c3f665f42ffad1"
+    },
+    {
+      "path": "assets/runtime/garden/motion/mingfan-both-broken/gust/0.webp",
+      "sha256": "274efd2252d6c27d5db1eae7493ed42428250be15ad9aef648a97ca2ea79cb12"
+    },
+    {
+      "path": "assets/runtime/garden/motion/mingfan-both-broken/gust/1.webp",
+      "sha256": "b11d35097eb619b109a784121864f8c5689915e178d35fced0071dcae86ebc36"
+    },
+    {
+      "path": "assets/runtime/garden/motion/mingfan-both-broken/gust/2.webp",
+      "sha256": "bfec20b0719000b5842ce66d553480873a04d58955c27bf3e210f4232de1e02d"
+    },
+    {
+      "path": "assets/runtime/garden/motion/mingfan-both-broken/gust/3.webp",
+      "sha256": "e4fafee7e990339de789e7e7f333c1638a4117ce6897d97a13851398d4fa0b4e"
+    },
+    {
+      "path": "assets/runtime/garden/motion/mingfan-both-broken/gust/4.webp",
+      "sha256": "5a4fcb09d5726dae7afb4e0dbaeccaeb0ab75cb3a28cc6cbe8cd459ed732bf39"
+    },
+    {
+      "path": "assets/runtime/garden/motion/mingfan-both-broken/gust/clip.json",
+      "sha256": "808d1f0970226a05b2c062fdf28e11ee3166f6846243fb79837c62d3c330a393"
+    },
+    {
+      "path": "assets/runtime/garden/motion/mingfan-both-broken/struggle/0.webp",
+      "sha256": "b17f7854cd8949b6cf411626e4e8cdd3d4ef78aa74f5744400170878400bcf0e"
+    },
+    {
+      "path": "assets/runtime/garden/motion/mingfan-both-broken/struggle/1.webp",
+      "sha256": "de639154d32c8b95fa10404e066dd5ed389d8272ac38d7f18a17d1e7289e122a"
+    },
+    {
+      "path": "assets/runtime/garden/motion/mingfan-both-broken/struggle/2.webp",
+      "sha256": "82adaa12baaa72ae9aa40b9212181c04352914375755785fe6b03c907d0fd2e0"
+    },
+    {
+      "path": "assets/runtime/garden/motion/mingfan-both-broken/struggle/3.webp",
+      "sha256": "ab2e1b7cbfeb1468b553a2af0222ed6562cdb17af6ff864428b600b766920747"
+    },
+    {
+      "path": "assets/runtime/garden/motion/mingfan-both-broken/struggle/4.webp",
+      "sha256": "9c9d00545618fd14508a201ec7e01c97f096d12b379582f35ccdb2a0a2c08a21"
+    },
+    {
+      "path": "assets/runtime/garden/motion/mingfan-both-broken/struggle/clip.json",
+      "sha256": "d55672062d33cca9b165fb0aa96edb1302db452b41baf8bd09d9ca1f1b4b31ee"
+    },
+    {
+      "path": "assets/runtime/garden/background.webp",
+      "sha256": "15e61c155f78cfce6003a455aca13c75f31c48eb6f667d719c7586e07c689bf4"
+    },
+    {
+      "path": "assets/runtime/garden/foliage.webp",
+      "sha256": "5461669e20d03e9199f0d4cc2b16b95fa4457c484f8f7d5363dacd46b88aef68"
+    },
+    {
+      "path": "assets/runtime/garden/manifest.js",
+      "sha256": "ac01d7db3f288c958c161b974b7ac06c83ba69435316c3e23fb785a5dd53fb80"
+    }
+  ]
+}

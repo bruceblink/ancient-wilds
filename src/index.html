@@ -3,59 +3,63 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#211d32">
   <title>Ancient Wilds · 穿岩庭</title>
-  <style>
-    :root {
-      color-scheme: dark;
-      font-family: system-ui, -apple-system, "PingFang SC", sans-serif;
-      color: #f5e9d9;
-      background: #201e28;
-    }
-    body { margin: 0; min-height: 100vh; display: grid; place-items: center; }
-    main {
-      width: min(32rem, calc(100% - 4rem));
-      padding: 2rem;
-      border: 1px solid #615460;
-      border-radius: 1rem;
-      background: #2b2834;
-    }
-    h1 { margin: 0; font-size: clamp(2rem, 6vw, 3rem); }
-    h2 { margin: .4rem 0 1.5rem; font-weight: 500; color: #e4bc83; }
-    dl { display: grid; grid-template-columns: auto 1fr; gap: .7rem 1rem; }
-    dt { color: #c5b8c7; }
-    dd { margin: 0; font-variant-numeric: tabular-nums; }
-    button {
-      margin-top: 1rem;
-      padding: .7rem 1.5rem;
-      border: 0;
-      border-radius: .5rem;
-      color: #211d26;
-      background: #e4bc83;
-      font: inherit;
-      cursor: pointer;
-    }
-    button:focus-visible { outline: 3px solid #fff1cf; outline-offset: 3px; }
-    p { color: #c5b8c7; line-height: 1.6; }
-  </style>
+  <link rel="stylesheet" href="game.css">
   <script defer src="clock.js"></script>
-  <script defer src="simulation.js"></script>
+  <script defer src="combat.js"></script>
+  <script defer src="input.js"></script>
+  <script defer src="../assets/runtime/garden/manifest.js"></script>
+  <script defer src="actors.js"></script>
+  <script defer src="garden.js"></script>
+  <script defer src="hud.js"></script>
   <script defer src="render.js"></script>
+  <script defer src="audio.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
-  <main>
-    <h1>Ancient Wilds</h1>
-    <h2 id="location">穿岩庭</h2>
-    <dl>
-      <dt>运行状态</dt>
-      <dd id="status" aria-live="polite">正在初始化</dd>
-      <dt>逻辑步数</dt>
-      <dd id="ticks">0</dd>
-      <dt>逻辑频率</dt>
-      <dd>60 Hz</dd>
-    </dl>
-    <button id="pause" type="button" aria-pressed="false">暂停</button>
-    <p>浏览器运行骨架。正式场景与战斗尚未实现。</p>
+  <main id="game" class="game">
+    <header class="topbar">
+      <div class="brand">
+        <svg class="crest" viewBox="0 0 48 48" aria-hidden="true">
+          <path d="M24 2 45 13v22L24 46 3 35V13Z" fill="#463250" stroke="#e6bc85" stroke-width="2"/>
+          <path d="M10 32 18 18l5 8 6-14 10 20Z" fill="#8dd9bd" stroke="#f8d49c" stroke-width="1.5"/>
+          <path d="M12 35q12-7 24 0M24 8v5" fill="none" stroke="#f8d49c" stroke-width="2"/>
+        </svg>
+        <div><h1>Ancient Wilds</h1><span>古境荒野</span></div>
+      </div>
+      <div class="location"><span class="eyebrow">夏暮山地</span><strong>穿岩庭</strong></div>
+      <nav class="tools" aria-label="游戏控制">
+        <button id="sound" type="button" aria-pressed="false" title="开关音效">音效关</button>
+        <button id="pause" type="button" aria-pressed="false" title="暂停或继续，快捷键 P 或 Esc">暂停</button>
+        <button id="fullscreen" type="button" title="切换全屏">全屏</button>
+      </nav>
+    </header>
+    <div class="stage">
+      <canvas id="scene" width="1920" height="1080" tabindex="0" aria-label="穿岩庭战斗场景，使用方向键或 WASD 移动"></canvas>
+      <section id="overlay" class="overlay" aria-live="polite">
+        <div class="dialog">
+          <span id="dialog-tag" class="eyebrow">穿岩庭</span>
+          <h2 id="dialog-title">正在载入场景</h2>
+          <p id="dialog-text">正在准备场景和动作资源。</p>
+          <div class="dialog-actions">
+            <button id="primary" type="button" hidden>继续</button>
+            <button id="secondary" type="button" hidden>重新开始</button>
+          </div>
+        </div>
+      </section>
+    </div>
+    <footer class="bottombar">
+      <div class="objective"><span class="objective-icon" aria-hidden="true">◆</span><span id="objective" aria-live="polite">向右进入穿岩庭</span></div>
+      <div class="keys" aria-label="键盘操作说明">
+        <span><kbd>W A S D</kbd> / <kbd>↑ ← ↓ →</kbd> 移动</span>
+        <span><kbd>J</kbd> 攻击</span>
+        <span><kbd>K</kbd> 闪避</span>
+        <span><kbd>E</kbd> 交互</span>
+        <span><kbd>R</kbd> 重开</span>
+        <span><kbd>P</kbd> 暂停</span>
+      </div>
+    </footer>
   </main>
 </body>
 </html>
