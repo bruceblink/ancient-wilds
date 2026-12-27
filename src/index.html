@@ -10,6 +10,8 @@
   <script defer src="clock.js"></script>
   <script defer src="combat.js"></script>
   <script defer src="input.js"></script>
+  <script defer src="pointer.js"></script>
+  <script defer src="pointer-view.js"></script>
   <script defer src="../assets/runtime/garden/manifest.js"></script>
   <script defer src="actors.js"></script>
   <script defer src="garden.js"></script>
@@ -39,7 +41,7 @@
       </nav>
     </header>
     <div class="stage">
-      <canvas id="scene" width="1920" height="1080" tabindex="0" aria-label="穿岩庭战斗场景，使用方向键或 WASD 移动"></canvas>
+      <canvas id="scene" width="1920" height="1080" tabindex="0" aria-label="穿岩庭战斗场景，左键点地移动，按住鸣帆追击，右键闪避"></canvas>
       <section id="overlay" class="overlay" aria-live="polite">
         <div class="dialog">
           <span id="dialog-tag" class="eyebrow">穿岩庭</span>
@@ -54,13 +56,21 @@
     </div>
     <footer class="bottombar">
       <div class="objective"><span class="objective-icon" aria-hidden="true">◆</span><span id="objective" aria-live="polite">向右进入穿岩庭</span></div>
-      <div class="keys" aria-label="键盘操作说明">
-        <span><kbd>W A S D</kbd> / <kbd>↑ ← ↓ →</kbd> 移动</span>
-        <span><kbd>J</kbd> 攻击</span>
-        <span><kbd>K</kbd> 闪避</span>
-        <span><kbd>E</kbd> 交互</span>
-        <span><kbd>R</kbd> 重开</span>
-        <span><kbd>P</kbd> 暂停</span>
+      <div class="control-help">
+        <div class="mouse-help" aria-label="鼠标操作说明">
+          <span><kbd>左键</kbd> 点地走位 · 按住鸣帆追击</span>
+          <span><kbd>右键</kbd> 闪避</span>
+          <span><kbd>Shift + 左键</kbd> 站桩攻击</span>
+          <span><kbd>水滴</kbd> 开闸</span>
+        </div>
+        <div class="keys" aria-label="键盘操作说明">
+          <span><kbd>W A S D</kbd> / <kbd>↑ ← ↓ →</kbd> 移动</span>
+          <span><kbd>J</kbd> 攻击</span>
+          <span><kbd>K</kbd> 闪避</span>
+          <span><kbd>E</kbd> 交互</span>
+          <span><kbd>R</kbd> 重开</span>
+          <span><kbd>P</kbd> 暂停</span>
+        </div>
       </div>
     </footer>
   </main>

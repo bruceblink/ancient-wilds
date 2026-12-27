@@ -218,7 +218,8 @@
     ctx.fill();
     ctx.restore();
     if (!s.gate.near || hint.mode === 'ready') {
-      targetLabel(ctx, Math.max(70, Math.min(1850, p.x)), p.y + 26, hint.text, color);
+      const text = s.pointerMode && hint.mode === 'ready' ? TARGET_NAMES[s.aim.kind] : hint.text;
+      targetLabel(ctx, Math.max(70, Math.min(1850, p.x)), p.y + 26, text, color);
     }
   }
 

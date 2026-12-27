@@ -38,6 +38,26 @@
     };
   }
 
+  const POINTER_HINTS = {
+    explore: ['左键点地移动，按住鸣帆追击。', '按住鸣帆追击 · 点地走位'],
+    fight: ['按住鸣帆追击，点地走出斜纹。右键闪避。', '按住鸣帆追击 · 点地走位'],
+    left: ['靠近剩余根箍，按住鸣帆继续攻击。破箍可恢复生命。', '按住鸣帆破坏剩余根箍'],
+    right: ['靠近剩余根箍，按住鸣帆继续攻击。破箍可恢复生命。', '按住鸣帆破坏剩余根箍'],
+    phase2: ['看到翅风斜纹，点地走出范围，或右键闪避。', '点地避开斜纹 · 右键闪避'],
+    'phase2-tip': ['看到翅风斜纹，点地走出范围，或右键闪避。', '点地避开斜纹 · 右键闪避'],
+    'both-1': ['按住鸣帆攻击躯干，或点击水滴开闸。', '按住鸣帆攻击躯干 · 点击水滴开闸'],
+    'both-2': ['点地避开翅风，按住鸣帆攻击躯干。', '点地避开斜纹 · 按住鸣帆攻击'],
+    gate: ['弱点已暴露，按住鸣帆即可攻击。', '按住鸣帆攻击弱点'],
+    lost: ['观察斜纹，点地走位或右键闪避。', '点击重新开始再试一次'],
+    won: ['鸣帆已离开。', '点击重新开始'],
+  };
+
+  function withPointer(hint, pointerMode) {
+    if (!pointerMode || !POINTER_HINTS[hint.key]) return hint;
+    const [text, objective] = POINTER_HINTS[hint.key];
+    return { ...hint, text, objective };
+  }
+
   class Guide {
     constructor() { this.reset(); }
 
@@ -48,7 +68,7 @@
       this.phaseUntil = 0;
     }
 
-    update(s) {
+    update(s, pointerMode = false) {
       let hint = guideFor(s);
       if (s.boss.phase === 2 && this.phase !== 2) {
         this.phase = 2;
@@ -64,11 +84,11 @@
       }
       if (!hint.text) return null;
       if (hint.key !== 'explore' && s.ticks - this.since >= 420) return null;
-      return hint;
+      return withPointer(hint, pointerMode);
     }
 
-    draw(ctx, s) {
-      const hint = this.update(s);
+    draw(ctx, s, pointerMode = false) {
+      const hint = this.update(s, pointerMode);
       if (!hint) return;
       ctx.save();
       ctx.fillStyle = '#292337ed';
@@ -97,7 +117,7 @@
     }
   }
 
-  const api = { guideFor, Guide };
+  const api = { guideFor, withPointer, Guide };
   if (typeof module !== 'undefined' && module.exports) module.exports = api;
   else root.AWGuide = api;
 })(globalThis);
