@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "status": "G3 场景预演，等待用户评审",
+  "sources": {
+    "approvedPainting": {
+      "path": "assets/source/g3/garden.png",
+      "sha256": "ff100459a5163247c5c8bb09ad3cdff8d0c300c8a29c6c3cacb7dbde3232fe79",
+      "bytes": 2367627
+    },
+    "requests": {
+      "path": "assets/source/garden/requests.json",
+      "sha256": "71e0aea7f0422bef6653d940699144f84ca1d671f14927b466128e8133d32236",
+      "bytes": 4851
+    },
+    "layers": [
+      {
+        "name": "landmark",
+        "art_source": "host_image",
+        "model": null,
+        "estimateUsd": null,
+        "image": {
+          "path": "assets/source/garden/landmark.png",
+          "sha256": "8ef04e72a3ab170bee766146995c31d108ac84369dc94add67e4c844de6ec8f9",
+          "bytes": 1724625
+        },
+        "prompt": "HD-2D game environment layer for Ancient Wilds. Edit the attached approved game painting. Match its exact crisp, bold, playful hand-inked cartoon painting style, chunky shapes, subtle grain, cel shadows, plum tapered contours and summer sunset colors. No people, creatures, UI, logos, watermarks or text. Extract ONLY the left middle-ground island of the reference with its entire notched broken stone circle, the spiral root, windswept tree, the little golden sluice gate, two-tier waterfall, stones, flowers and bushes around its base, plus a low horizontal strip of turquoise pool and splash below. Keep every design, the camera angle, exact painted contours, proportions and lighting of the original. Preserve this landmark as a SINGLE FRONT-FACING isolated illustration like a beautifully intricate theatre cutout. Center it in a square PNG, fill the width and leave a small empty margin. Everything else transparent, including the negative spaces THROUGH the holes in the ring, between branches and around the edges of the leaves. Keep WATERFALL VISIBLE at center bottom. The shallow pool extends under the width of this cutout as a low organic rounded base. Exclude sky, sun, mountains, forest background, floor, all foreground leaves in lower corners and all other imagery. Real transparent alpha.",
+        "transparentBackground": true,
+        "inputs": [
+          {
+            "path": "assets/source/g3/garden.png",
+            "sha256": "ff100459a5163247c5c8bb09ad3cdff8d0c300c8a29c6c3cacb7dbde3232fe79",
+            "bytes": 2367627
+          }
+        ],
+        "license": "生成服务条款和参考图使用许可待核实"
+      },
+      {
+        "name": "far",
+        "art_source": "host_image",
+        "model": null,
+        "estimateUsd": null,
+        "image": {
+          "path": "assets/source/garden/far.png",
+          "sha256": "0228a97cb67479159c29772c081b5bfaae5575a12848648f27737b0c445a8352",
+          "bytes": 1951773
+        },
+        "prompt": "HD-2D game environment layer for Ancient Wilds. Edit the attached approved game painting. Match its exact crisp, bold, playful hand-inked cartoon painting style, chunky shapes, subtle grain, cel shadows, plum tapered contours and summer sunset colors. No people, creatures, UI, logos, watermarks or text. Reconstruct ONLY the distant landscape as one seamless wide 16:9 complete background. Preserve the original salmon streaked summer sunset sky, sun at 14% across and 25% down, the violet and blue layers of receding mountains, the luminous pale green mist between hills. Paint in the missing part of the panorama. Remove the entire tree, ring, ruins, mechanism, waterfall, stones, flowers, bushes, ALL foreground, stone floor and terrace. Extend the receding hills and mint valley haze to a glimmering, distant turquoise lake in the bottom fifth. Nothing but distant scenery, no nearby objects at all. Full bleed.",
+        "transparentBackground": false,
+        "inputs": [
+          {
+            "path": "assets/source/g3/garden.png",
+            "sha256": "ff100459a5163247c5c8bb09ad3cdff8d0c300c8a29c6c3cacb7dbde3232fe79",
+            "bytes": 2367627
+          }
+        ],
+        "license": "生成服务条款和参考图使用许可待核实"
+      },
+      {
+        "name": "stone",
+        "art_source": "host_image",
+        "model": null,
+        "estimateUsd": null,
+        "image": {
+          "path": "assets/source/garden/stone.png",
+          "sha256": "8be18b0d0131c1d80578cea8b454916742d21f99f3eeb71fe872db7aa17ae544",
+          "bytes": 2382664
+        },
+        "prompt": "HD-2D game environment layer for Ancient Wilds. Edit the attached approved game painting. Match its exact crisp, bold, playful hand-inked cartoon painting style, chunky shapes, subtle grain, cel shadows, plum tapered contours and summer sunset colors. No people, creatures, UI, logos, watermarks or text. A texture map for a 3D game floor. Paint ONLY the ochre sandstone terrace surface from the bottom of the image. Top-down orthographic flat lay, camera vertically above the ground. Fill every edge of the square image entirely with large sunlit honey apricot stone flagstones, 4 to 5 broad irregular polygonal slabs across. Thin hand-drawn warm muted reddish brown seams, restrained clusters of subtle chips and grain, simplified facets. Seamless tileable repeating material, no perspective, even diffuse light, no cast shadows, no leaves, no scenery, no text. Match the original's warm light ochre tones and cartoon brushwork.",
+        "transparentBackground": false,
+        "inputs": [
+          {
+            "path": "assets/source/g3/garden.png",
+            "sha256": "ff100459a5163247c5c8bb09ad3cdff8d0c300c8a29c6c3cacb7dbde3232fe79",
+            "bytes": 2367627
+          }
+        ],
+        "license": "生成服务条款和参考图使用许可待核实"
+      },
+      {
+        "name": "foliage",
+        "art_source": "host_image",
+        "model": null,
+        "estimateUsd": null,
+        "image": {
+          "path": "assets/source/garden/foliage.png",
+          "sha256": "9a61d1bee73ef1ac1b0222f86f59d1109c8baa9ada307e623e85d41d91707124",
+          "bytes": 385390
+        },
+        "prompt": "HD-2D game environment layer for Ancient Wilds. Edit the attached approved game painting. Match its exact crisp, bold, playful hand-inked cartoon painting style, chunky shapes, subtle grain, cel shadows, plum tapered contours and summer sunset colors. No people, creatures, UI, logos, watermarks or text. Extract and develop the two DARK foreground corner clusters of stylized deep petrol, indigo and teal spear leaves, tiny cream flowers with amber centers and occasional fern curls with warm rim light as a TRANSPARENT FOREGROUND OVERLAY for the original illustration. Wide 16:9 transparent PNG. Only two separated clusters, one coming into the frame from the bottom LEFT corner, one from the bottom RIGHT corner. The organic leaves reach up to 32 percent of the canvas height on outer edges, taper quickly toward the middle so central 50% of the image is entirely clear. Flowers are only small accents. The rest including the whole upper two thirds and middle is pure transparent alpha. No backdrop, no mountains, no trees, no circles, no stone floor, no shadows, no border. Do not connect the two clumps.",
+        "transparentBackground": true,
+        "inputs": [
+          {
+            "path": "assets/source/g3/garden.png",
+            "sha256": "ff100459a5163247c5c8bb09ad3cdff8d0c300c8a29c6c3cacb7dbde3232fe79",
+            "bytes": 2367627
+          }
+        ],
+        "license": "生成服务条款和参考图使用许可待核实"
+      }
+    ],
+    "motionIndex": {
+      "path": "assets/motion-provenance.json",
+      "sha256": "2ad370836bbc78286139de7e2d1d867f6da66efa0bd4a5df8fdddc13e2147b97",
+      "bytes": 55955
+    }
+  },
+  "buildScripts": [
+    {
+      "path": "scripts/garden/stage.py",
+      "sha256": "1457099b0ce42949ecfc8afdbf125527c3ea6345c6e19cfedd35f733af14f395",
+      "bytes": 10132
+    },
+    {
+      "path": "scripts/garden/actors.py",
+      "sha256": "2c520e7738c574ff639e66af7bb81925d8282527b5a3d9210db58a6dbb18a4f7",
+      "bytes": 17319
+    },
+    {
+      "path": "scripts/garden/effects.py",
+      "sha256": "c03edcff003711c76eb4e362c70f969b6908ddbbeca686b6a287d5be46a2f667",
+      "bytes": 9456
+    },
+    {
+      "path": "scripts/garden/render.py",
+      "sha256": "74c7cb16b47bdf3cd51d66c476b49ca3466edde64372ce224de9b072c56e061a",
+      "bytes": 6030
+    },
+    {
+      "path": "scripts/garden/finish.py",
+      "sha256": "653eab3cbc577019250884fe94632caf03d8f5f7a8371b1d2433b5f53704ffe4",
+      "bytes": 8947
+    }
+  ],
+  "sequence": {
+    "frames": 360,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "sha256": "76d02ef5c149200f5a0d18ca60560840c4b879d69ca44795d73cfd41ed59148f",
+    "hashMethod": "SHA-256 of concatenated binary PNG SHA-256 digests in frame order"
+  },
+  "video": {
+    "path": "evidence/g3-garden.mp4",
+    "sha256": "873d8919d8ca63fc5fe24701e142710612f0b318b0c272f518194ef7da4fac5b",
+    "bytes": 12626015,
+    "probe": {
+      "codec_type": "video",
+      "codec_name": "h264",
+      "profile": "High",
+      "width": 1920,
+      "height": 1080,
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_frames": "360",
+      "durationSeconds": 12
+    },
+    "encoding": "H.264 High, CRF 16, yuv420p, faststart, no audio"
+  },
+  "preview": {
+    "path": "evidence/g3-garden.png",
+    "sha256": "158692620bfe38172486de0978de33b50ac3d9278af4358ddcae754880669102",
+    "bytes": 3765031,
+    "frame": 54,
+    "removedTextKeyword": "File"
+  }
+}

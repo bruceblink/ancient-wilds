@@ -38,3 +38,14 @@ Forge 处理后的批准原画位于 `intermediate/approved/`。
 这些资源处于动作评审阶段。来源和摘要由 `scripts/index_motion.py` 写入
 `motion-provenance.json`。宿主图像生成的模型标识和费用未知，许可待核实。
 生成步骤与检查结果见 [G3 动作实验记录](../experiments/g3-motion.md)。
+
+## 场景预演
+
+`source/garden/` 保存远景、石环、石板纹理和前景植物的宿主生成图。
+各图以定稿的 `source/g3/garden.png` 为输入。实际提示保存在
+`source/garden/requests.json`。模型标识、费用与商业许可状态仍待核实。
+
+`garden-provenance.json` 记录生成图、输入、提示、动作清单、构建脚本和预演
+输出的摘要。可编辑 Blender 文件保存在本地 `.tools/garden/`。
+项目保存构建代码和预览。构建与导出步骤见
+[G3 场景预演](../experiments/g3-garden.md)。

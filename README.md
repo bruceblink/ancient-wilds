@@ -5,7 +5,7 @@ Ancient Wilds 是独立的原创 HD-2D 奇幻动作冒险实验。第一阶段�
 ## 当前范围
 
 G0 和 G1 已开展。用户已确认 G2 卡通风格和 G3 的三张原画。
-G3 第二版主角与 Boss 动作已定稿。场景分层、光照和运行时资产仍待制作与评审。
+G3 第二版主角与 Boss 动作已定稿。穿岩庭场景预演已制作，等待用户评审。
 G4 尚未开始，完整游戏和人工试玩尚未验收。
 
 ## 项目结构
@@ -125,6 +125,13 @@ node scripts/check_motion_review.mjs
 ```
 
 详细流程和质量限制见 [G3 动作实验记录](experiments/g3-motion.md)。
+
+## G3 穿岩庭场景预演
+
+[观看 12 秒场景预演](evidence/g3-garden.mp4)或[查看预览帧](evidence/g3-garden.png)。
+预演包含角色动作、场景分层和光照。构建与导出步骤见
+[场景预演记录](experiments/g3-garden.md)，来源见
+[场景来源清单](assets/garden-provenance.json)。
 
 ## 公开快照
 

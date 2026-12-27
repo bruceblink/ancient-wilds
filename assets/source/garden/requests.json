@@ -1,0 +1,30 @@
+{
+  "landmark": {
+    "prompt": "HD-2D game environment layer for Ancient Wilds. Edit the attached approved game painting. Match its exact crisp, bold, playful hand-inked cartoon painting style, chunky shapes, subtle grain, cel shadows, plum tapered contours and summer sunset colors. No people, creatures, UI, logos, watermarks or text. Extract ONLY the left middle-ground island of the reference with its entire notched broken stone circle, the spiral root, windswept tree, the little golden sluice gate, two-tier waterfall, stones, flowers and bushes around its base, plus a low horizontal strip of turquoise pool and splash below. Keep every design, the camera angle, exact painted contours, proportions and lighting of the original. Preserve this landmark as a SINGLE FRONT-FACING isolated illustration like a beautifully intricate theatre cutout. Center it in a square PNG, fill the width and leave a small empty margin. Everything else transparent, including the negative spaces THROUGH the holes in the ring, between branches and around the edges of the leaves. Keep WATERFALL VISIBLE at center bottom. The shallow pool extends under the width of this cutout as a low organic rounded base. Exclude sky, sun, mountains, forest background, floor, all foreground leaves in lower corners and all other imagery. Real transparent alpha.",
+    "referenced_image_paths": [
+      "assets/source/g3/garden.png"
+    ],
+    "transparent_background": true
+  },
+  "far": {
+    "prompt": "HD-2D game environment layer for Ancient Wilds. Edit the attached approved game painting. Match its exact crisp, bold, playful hand-inked cartoon painting style, chunky shapes, subtle grain, cel shadows, plum tapered contours and summer sunset colors. No people, creatures, UI, logos, watermarks or text. Reconstruct ONLY the distant landscape as one seamless wide 16:9 complete background. Preserve the original salmon streaked summer sunset sky, sun at 14% across and 25% down, the violet and blue layers of receding mountains, the luminous pale green mist between hills. Paint in the missing part of the panorama. Remove the entire tree, ring, ruins, mechanism, waterfall, stones, flowers, bushes, ALL foreground, stone floor and terrace. Extend the receding hills and mint valley haze to a glimmering, distant turquoise lake in the bottom fifth. Nothing but distant scenery, no nearby objects at all. Full bleed.",
+    "referenced_image_paths": [
+      "assets/source/g3/garden.png"
+    ],
+    "transparent_background": false
+  },
+  "stone": {
+    "prompt": "HD-2D game environment layer for Ancient Wilds. Edit the attached approved game painting. Match its exact crisp, bold, playful hand-inked cartoon painting style, chunky shapes, subtle grain, cel shadows, plum tapered contours and summer sunset colors. No people, creatures, UI, logos, watermarks or text. A texture map for a 3D game floor. Paint ONLY the ochre sandstone terrace surface from the bottom of the image. Top-down orthographic flat lay, camera vertically above the ground. Fill every edge of the square image entirely with large sunlit honey apricot stone flagstones, 4 to 5 broad irregular polygonal slabs across. Thin hand-drawn warm muted reddish brown seams, restrained clusters of subtle chips and grain, simplified facets. Seamless tileable repeating material, no perspective, even diffuse light, no cast shadows, no leaves, no scenery, no text. Match the original's warm light ochre tones and cartoon brushwork.",
+    "referenced_image_paths": [
+      "assets/source/g3/garden.png"
+    ],
+    "transparent_background": false
+  },
+  "foliage": {
+    "prompt": "HD-2D game environment layer for Ancient Wilds. Edit the attached approved game painting. Match its exact crisp, bold, playful hand-inked cartoon painting style, chunky shapes, subtle grain, cel shadows, plum tapered contours and summer sunset colors. No people, creatures, UI, logos, watermarks or text. Extract and develop the two DARK foreground corner clusters of stylized deep petrol, indigo and teal spear leaves, tiny cream flowers with amber centers and occasional fern curls with warm rim light as a TRANSPARENT FOREGROUND OVERLAY for the original illustration. Wide 16:9 transparent PNG. Only two separated clusters, one coming into the frame from the bottom LEFT corner, one from the bottom RIGHT corner. The organic leaves reach up to 32 percent of the canvas height on outer edges, taper quickly toward the middle so central 50% of the image is entirely clear. Flowers are only small accents. The rest including the whole upper two thirds and middle is pure transparent alpha. No backdrop, no mountains, no trees, no circles, no stone floor, no shadows, no border. Do not connect the two clumps.",
+    "referenced_image_paths": [
+      "assets/source/g3/garden.png"
+    ],
+    "transparent_background": true
+  }
+}
