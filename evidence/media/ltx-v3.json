@@ -1,0 +1,19 @@
+{
+  "model": "Lightricks/LTX-Video-0.9.5",
+  "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+  "route": "local-diffusers-mps",
+  "inputSha256": "6f9a635156f6d879534a71b8bdaeccac0f4ebc703d730009f86ebb95f305678b",
+  "outputSha256": "33a6f5a3322ac9832a6e463b809ea7b9928fb16e7be8660be40f01e88071cfa6",
+  "prompt": "A smooth white 3D sculpted monkey head turns its face gently to the left. The camera stays still. The head floats in the center against a perfectly flat unchanging bright green chroma key background. Clean computer animation with soft studio lighting.",
+  "settings": {
+    "width": 640,
+    "height": 384,
+    "frames": 25,
+    "steps": 40,
+    "seed": 123,
+    "fps": 24
+  },
+  "torchVersion": "2.16.0",
+  "dtype": "bfloat16",
+  "inputFit": "center-crop"
+}

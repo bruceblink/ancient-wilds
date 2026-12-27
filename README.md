@@ -1,0 +1,139 @@
+# Ancient Wilds
+
+Ancient Wilds 是独立的原创 HD-2D 奇幻动作冒险实验。第一阶段目标是一场可完整游玩的巨型生物 Boss 战。项目先验证美术生产和浏览器实时战斗，再评估正式游戏引擎。
+
+## 当前范围
+
+G0 和 G1 已开展。用户已确认 G2 卡通风格和 G3 的三张原画。
+G3 第二版主角与 Boss 动作已定稿。场景分层、光照和运行时资产仍待制作与评审。
+G4 尚未开始，完整游戏和人工试玩尚未验收。
+
+## 项目结构
+
+| 路径 | 用途 |
+| --- | --- |
+| `references/` | 用户提供的参考图与来源说明 |
+| `docs/` | 产品、玩法、美术、架构、计划与验收标准 |
+| `assets/source/` | 原始生成资产和来源记录 |
+| `assets/intermediate/` | 抠图、对齐等处理产物 |
+| `assets/runtime/` | 通过检查的运行时资产 |
+| `experiments/` | 风格探索与实验记录 |
+| `scripts/` | 工具链检查与资产处理脚本 |
+| `src/`、`tests/` | 游戏实现与自动化测试 |
+| `evidence/` | 工具检查、测试与视觉证据 |
+| `dist/` | 构建产物 |
+
+## 开始使用
+
+工具链检查与运行方式见 [开发计划](docs/development-plan.md)。工具安装在项目本地。Forge 固定为 `dfdb45086a2a660443215f5780d73c1b0bae401a`，版本为 v1.0.2。仓库不包含 Forge 副本，安装后放在 `.tools/forge/`。
+
+在浏览器直接打开 [运行骨架](src/index.html)。页面显示穿岩庭初始化状态和逻辑步数。点击暂停或恢复按钮可控制逻辑时钟。无需安装前端依赖。
+
+在项目根目录运行以下测试。
+
+```sh
+node --test tests/*.test.mjs
+```
+
+当前仅有运行骨架。G3 正式资产和 G4 战斗尚未完成，游戏尚不可完整游玩。
+
+## 本地美术工具
+
+2026-12-27 本机通过 Homebrew 安装 Blender 5.3.1。Forge 检测到 Metal，
+Cycles 已在后台分别通过 CPU 和 Metal 的 320×192 小图渲染检查。
+正式场景烘焙尚未验收。
+
+本项目另设 LTX 图生视频环境，依赖和权重位于 `.tools/i2v/` 与
+`.tools/ltx/`。模型权重约 25.39 GB。Forge 原生视频路线仍显示 `no-route`。
+项目脚本在本机通过 Metal 离线运行，不调用付费媒体 API。
+
+```sh
+python3 scripts/setup_video.py
+python3 scripts/setup_video.py --verify-only
+.tools/i2v/bin/python scripts/local_video.py \
+  --image assets/source/g2/D.png --prompt "The creature gently shifts its front leg." \
+  --output evidence/ltx-test.mp4
+```
+
+输入图和提示词决定生成内容。输出必须使用新文件名。脚本同时写入同名
+JSON 来源记录。生成的视频可交给 Forge 处理，输出目录也必须是新目录。
+
+```sh
+PATH="$PWD/.venv/bin:$PATH" .venv/bin/python \
+  .tools/forge/skills/video2dsprite/scripts/video2dsprite.py triage \
+  --video evidence/ltx-test.mp4 --output-dir evidence/ltx-triage
+```
+
+本机已通过 LTX 离线推理和 Forge 视频处理的环境检查。三次测试均存在
+画面质量问题，尚未通过正式动作验收。第三次头部转动视频通过边缘检查，
+抠图质量仍有警告。详见 G0 实验记录。
+默认参数用于小尺寸环境检查。
+工具安装与许可说明见 [G0 实验记录](experiments/g0.md)。
+
+## 设计文档
+
+- [产品设计](docs/product-design.md)
+- [游戏设计](docs/game-design.md)
+- [美术设计规范](docs/art-direction.md)
+- [技术架构](docs/architecture.md)
+- [开发计划](docs/development-plan.md)
+- [验收标准](docs/acceptance-criteria.md)
+
+## G2 美术方向候选
+
+用户已确认第二轮卡通风格方向。定稿原画以 D 的圆润轮廓和暖色为起点。
+A、B、C 未采纳，保留原始记录。
+
+![G2 卡通风格候选对比](evidence/g2.png)
+
+| 候选 | 图片 |
+| --- | --- |
+| D | [圆润绘本卡通](assets/source/g2/D.png) |
+| E | [鲜明动作卡通](assets/source/g2/E.png) |
+| F | [奇幻森林卡通](assets/source/g2/F.png) |
+
+[候选图提示词与参考图记录](assets/source/g2/requests.json)
+
+## G3 原画与动作
+
+本轮选择 D 的圆润轮廓和暖色作为起点。岑、鸣帆与穿岩庭原画已定稿。
+原画与实际生成请求保存在 [原画请求](assets/source/g3/requests.json)。
+
+![穿岩庭原画静态合成预览](evidence/g3.png)
+
+| 原画 | 文件 |
+| --- | --- |
+| 岑 | [主角](assets/source/g3/cen.png) |
+| 鸣帆 | [Boss](assets/source/g3/mingfan.png) |
+| 穿岩庭 | [环境](assets/source/g3/garden.png) |
+
+动作审阅页见 [穿岩庭动作审阅](experiments/motion/index.html)。
+页面支持岑的动作和鸣帆完整、画面左箍已破、画面右箍已破三种状态。
+可观看 [第一版预览](evidence/g3-motion.mp4) 和 [第二版预览](evidence/g3-motion-v2.mp4)。
+岑包含待机、奔跑、攻击、闪避、受击和倒地。鸣帆包含待机、横扫、冲击、
+翅风、挣扎和离开。第二版增加奔跑、突刺、闪避姿势，以及单侧根箍破坏后的动作。
+动作按 60 Hz 时序播放。用户已确认提交 `1905e96` 中的第二版动作。
+来源清单仅对该版本的文件摘要标记定稿。文件变化后需重新评审。
+
+在项目根目录处理姿势图并更新审阅页和来源清单。
+
+```sh
+.venv/bin/python scripts/pack_motion.py
+node scripts/build_motion_review.mjs
+node scripts/check_motion_review.mjs
+.venv/bin/python scripts/index_motion.py
+```
+
+详细流程和质量限制见 [G3 动作实验记录](experiments/g3-motion.md)。
+
+## 公开快照
+
+公开仓库为 `bruceblink/ancient-wilds`。本地完整历史和参考原图不公开。
+在本地完成提交后，执行以下命令导出过滤后的快照。输出目录须位于 `.tools/` 下。
+
+```sh
+python3 scripts/export_public.py .tools/public-snapshot
+```
+
+脚本检查参考元数据、排除本地检查记录并扫描常见路径和凭据。发布时使用快照
+建立独立历史。原始参考图仅在本地保存，公开快照不提供该图。

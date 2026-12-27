@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "assets": [
+    {
+      "path": "references/bossfight-reference.json",
+      "role": "analysis-reference",
+      "source": "用户提供的 Bossfight illustration 参考图",
+      "sourceUrl": "https://www.behance.net/gallery/115150197/Bossfight-illustration",
+      "originalSha256": "35c4d965d4eac75dc730aab22ae47218c89ed17b9a7cbbd9cf4c9bc986a2e294",
+      "sha256": "5184b8424ae1f340fa0c9726467d02cd35e9f1a3880bd99a08a9fe4bc8c376f6",
+      "license": "用户提供供参考，未核实再利用许可",
+      "runtimeAllowed": false,
+      "localPngSha256": "aff50a90edbad9f1f0d5e684c4c27ba80371f338be19f60aeb4d8af02917f0e5",
+      "metadataOnly": true
+    },
+    {
+      "path": "assets/source/g2/A.png",
+      "role": "style-concept",
+      "source": "宿主 image_gen",
+      "route": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/g2/requests.json",
+      "promptKey": "A",
+      "inputReferences": [],
+      "sha256": "c3abd8c5d6960874c52682edd834d33b1d7eac97733b692902a5bc039ac0f460",
+      "size": [
+        1672,
+        941
+      ],
+      "review": "未采纳，卡通表现不足",
+      "license": "生成服务条款待核实",
+      "runtimeAllowed": false
+    },
+    {
+      "path": "assets/source/g2/B.png",
+      "role": "style-concept",
+      "source": "宿主 image_gen",
+      "route": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/g2/requests.json",
+      "promptKey": "B",
+      "inputReferences": [],
+      "sha256": "77e0511bda0987e7fcb1b3f9816f8c14e7ff8fcf5e008731e74bfcf47d908e96",
+      "size": [
+        1672,
+        941
+      ],
+      "review": "未采纳，卡通表现不足",
+      "license": "生成服务条款待核实",
+      "runtimeAllowed": false
+    },
+    {
+      "path": "assets/source/g2/C.png",
+      "role": "style-concept",
+      "source": "宿主 image_gen",
+      "route": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/g2/requests.json",
+      "promptKey": "C",
+      "inputReferences": [],
+      "sha256": "7250347b84a891da9109f3467166f1ec3f38a3b1fddb72adda9fd1cd72485290",
+      "size": [
+        1672,
+        941
+      ],
+      "review": "未采纳，卡通表现不足",
+      "license": "生成服务条款待核实",
+      "runtimeAllowed": false
+    },
+    {
+      "path": "assets/source/g2/D.png",
+      "role": "style-concept",
+      "source": "宿主 image_gen",
+      "route": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/g2/requests.json",
+      "promptKey": "D",
+      "inputReferences": [
+        "references/bossfight-reference.json"
+      ],
+      "sha256": "cf6d71d734000552131d4388010d790caebce8655ab780ba8e6791d92903bad4",
+      "size": [
+        1672,
+        941
+      ],
+      "review": "第二轮卡通方向已确认，D 为定稿原画的起点",
+      "license": "生成服务条款和参考图使用许可待核实",
+      "runtimeAllowed": false,
+      "originalInputReferences": [
+        "references/bossfight-reference.png"
+      ]
+    },
+    {
+      "path": "assets/source/g2/E.png",
+      "role": "style-concept",
+      "source": "宿主 image_gen",
+      "route": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/g2/requests.json",
+      "promptKey": "E",
+      "inputReferences": [
+        "references/bossfight-reference.json"
+      ],
+      "sha256": "176e68328918431661b5138d49fbc153f7b4c07aeb67c70ea63ccbb31b374f82",
+      "size": [
+        1672,
+        941
+      ],
+      "review": "第二轮卡通方向已确认，保留为风格参考",
+      "license": "生成服务条款和参考图使用许可待核实",
+      "runtimeAllowed": false,
+      "originalInputReferences": [
+        "references/bossfight-reference.png"
+      ]
+    },
+    {
+      "path": "assets/source/g2/F.png",
+      "role": "style-concept",
+      "source": "宿主 image_gen",
+      "route": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/g2/requests.json",
+      "promptKey": "F",
+      "inputReferences": [
+        "references/bossfight-reference.json"
+      ],
+      "sha256": "1131df0fd1b7d00ba9cdf4dfd3d48907e3511c479da7959d1bb61d4b224ad8d3",
+      "size": [
+        1672,
+        941
+      ],
+      "review": "第二轮卡通方向已确认，保留为风格参考",
+      "license": "生成服务条款和参考图使用许可待核实",
+      "runtimeAllowed": false,
+      "originalInputReferences": [
+        "references/bossfight-reference.png"
+      ]
+    },
+    {
+      "path": "assets/source/g3/cen.png",
+      "role": "master-concept",
+      "source": "宿主 image_gen",
+      "route": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/g3/requests.json",
+      "promptKey": "cen",
+      "inputReferences": [
+        "assets/source/g2/D.png"
+      ],
+      "sha256": "6ab5d200c2fe6f71ff77ac14b155ce2be3555b97be626098f14d09bac67610a6",
+      "size": [
+        1254,
+        1254
+      ],
+      "processing": "保存宿主生成的透明 PNG，未裁切",
+      "review": "用户已确认原画定稿",
+      "license": "生成服务条款和参考图使用许可待核实",
+      "runtimeAllowed": false
+    },
+    {
+      "path": "assets/source/g3/mingfan-v1.png",
+      "role": "rejected-master-concept",
+      "source": "宿主 image_gen",
+      "route": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/g3/requests.json",
+      "promptKey": "mingfan-v1",
+      "inputReferences": [
+        "assets/source/g2/D.png"
+      ],
+      "sha256": "bd4c9bdeadd028675f849843d103de375df9107d9119034dd8dac1acfef52a11",
+      "size": [
+        1254,
+        1254
+      ],
+      "processing": "保存宿主生成的透明 PNG，未裁切",
+      "review": "仅有五足，保留为修订输入",
+      "license": "生成服务条款和参考图使用许可待核实",
+      "runtimeAllowed": false
+    },
+    {
+      "path": "assets/source/g3/mingfan.png",
+      "role": "master-concept",
+      "source": "宿主 image_gen",
+      "route": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/g3/requests.json",
+      "promptKey": "mingfan",
+      "inputReferences": [
+        "assets/source/g3/mingfan-v1.png"
+      ],
+      "sha256": "7527016af896e27b9dce7ec8baf2f15bcfb190cd272f17ac30d1e3486559d989",
+      "size": [
+        1254,
+        1254
+      ],
+      "processing": "以首版为输入，使用宿主图像编辑补足第六足",
+      "review": "用户已确认原画定稿",
+      "license": "生成服务条款和参考图使用许可待核实",
+      "runtimeAllowed": false
+    },
+    {
+      "path": "assets/source/g3/garden.png",
+      "role": "master-concept",
+      "source": "宿主 image_gen",
+      "route": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/g3/requests.json",
+      "promptKey": "garden",
+      "inputReferences": [
+        "assets/source/g2/D.png"
+      ],
+      "sha256": "ff100459a5163247c5c8bb09ad3cdff8d0c300c8a29c6c3cacb7dbde3232fe79",
+      "size": [
+        1672,
+        941
+      ],
+      "processing": "保存宿主生成的宽幅 PNG",
+      "review": "用户已确认原画定稿",
+      "license": "生成服务条款和参考图使用许可待核实",
+      "runtimeAllowed": false
+    }
+  ]
+}

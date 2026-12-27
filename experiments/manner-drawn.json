@@ -1,0 +1,45 @@
+{
+  "schema": "generate2dmap.scene_words.v1",
+  "tool": {
+    "name": "scene_words",
+    "version": "1.0.2"
+  },
+  "drawn": [
+    {
+      "pixels": "Thin dark contours surround bright interiors, with sparse sharp corners and rounded volumes.",
+      "hand": "Tempera painting uses short opaque strokes, warm middle tones and sharply defined shadow planes."
+    },
+    {
+      "pixels": "Fine clustered marks describe rough surfaces, while dark edges break into short strokes.",
+      "hand": "Cut paper layers use flat areas of color, uneven edges and distinct overlapping silhouettes."
+    }
+  ],
+  "numbers": {
+    "pixels": [
+      5,
+      2
+    ],
+    "hand": [
+      4,
+      6
+    ]
+  },
+  "ideas": {
+    "pixels": [
+      "Broad blocks of closely related tones, with hard stepped edges and a few isolated highlights.",
+      "Fine clustered marks describe rough surfaces, while dark edges break into short strokes.",
+      "Large flat shapes overlap, with only three values per surface and no enclosing contour.",
+      "Small squares of contrasting color create gradual transitions between broad quiet planes.",
+      "Thin dark contours surround bright interiors, with sparse sharp corners and rounded volumes.",
+      "Irregular bands of color describe curved forms, with dense detail gathered at intersections."
+    ],
+    "hand": [
+      "Opaque gouache shapes with dry broken edges, broad matte planes and sparse fine strokes.",
+      "Transparent watercolor washes overlap at soft edges, with crisp ink accents at selected contours.",
+      "Woodcut shapes use strong dark silhouettes and angled carved marks in a limited palette.",
+      "Tempera painting uses short opaque strokes, warm middle tones and sharply defined shadow planes.",
+      "Colored pencil marks build layered crosshatched shadows around softly blended broad forms.",
+      "Cut paper layers use flat areas of color, uneven edges and distinct overlapping silhouettes."
+    ]
+  }
+}

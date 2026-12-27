@@ -1,0 +1,19 @@
+{
+  "model": "Lightricks/LTX-Video-0.9.5",
+  "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+  "route": "local-diffusers-mps",
+  "inputSha256": "185f0304586b38f50612dca9d30037dab2f06c23c7e19ea425e1110dd19216e5",
+  "outputSha256": "eb27e61ce124ebac97370da7ee7574ca93b3e7527b7e6bb185d12040d7ff7dd5",
+  "prompt": "The same giant cartoon cicada raises its wings high and beats them powerfully downward, crouching with all six feet in place, facing left. Same two gold cuffs. Stationary camera and flat magenta background.",
+  "settings": {
+    "width": 576,
+    "height": 576,
+    "frames": 33,
+    "steps": 36,
+    "seed": 123,
+    "fps": 24
+  },
+  "torchVersion": "2.16.0",
+  "dtype": "bfloat16",
+  "inputFit": "center-crop"
+}

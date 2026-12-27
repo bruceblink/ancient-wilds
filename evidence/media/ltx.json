@@ -1,0 +1,19 @@
+{
+  "model": "Lightricks/LTX-Video-0.9.5",
+  "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+  "route": "local-diffusers-mps",
+  "inputSha256": "8c61d527796379062f69ece0e41f663272f095d290c75e2d687ed8a22eeb6035",
+  "outputSha256": "7729a8733163b4fb5d8223745fd3f642508433a7573face4518976279fde4792",
+  "prompt": "A blue cube spins slowly clockwise around its vertical axis in the center of the frame, a studio turntable shot. Uniform bright magenta background. Fixed camera. The sharp edges and flat blue faces of the cube remain clearly visible.",
+  "settings": {
+    "width": 320,
+    "height": 192,
+    "frames": 25,
+    "steps": 24,
+    "seed": 42,
+    "fps": 12
+  },
+  "torchVersion": "2.16.0",
+  "dtype": "bfloat16",
+  "inputFit": "center-crop"
+}

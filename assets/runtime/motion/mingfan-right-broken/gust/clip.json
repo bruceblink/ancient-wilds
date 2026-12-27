@@ -1,0 +1,185 @@
+{
+  "cols": 2,
+  "rows": 2,
+  "height": 720,
+  "loop": false,
+  "timeline": [
+    [
+      0,
+      15
+    ],
+    [
+      1,
+      60
+    ],
+    [
+      2,
+      18
+    ],
+    [
+      3,
+      19
+    ],
+    [
+      4,
+      23
+    ]
+  ],
+  "phases": [
+    [
+      0,
+      "前摇"
+    ],
+    [
+      75,
+      "命中"
+    ],
+    [
+      93,
+      "恢复"
+    ]
+  ],
+  "crops": [
+    [
+      0,
+      0,
+      600,
+      625
+    ],
+    [
+      600,
+      0,
+      654,
+      625
+    ],
+    [
+      0,
+      625,
+      625,
+      629
+    ],
+    [
+      625,
+      625,
+      629,
+      629
+    ]
+  ],
+  "adjust": {
+    "1": [
+      0.159,
+      0.021,
+      1
+    ],
+    "2": [
+      0.026,
+      0.003,
+      1
+    ],
+    "3": [
+      0.087,
+      0.01,
+      1
+    ],
+    "4": [
+      0.118,
+      0.034,
+      1
+    ]
+  },
+  "frames": [
+    {
+      "file": "0.webp",
+      "width": 887,
+      "height": 744,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 2,
+        "y": 1,
+        "width": 802,
+        "height": 718
+      }
+    },
+    {
+      "file": "1.webp",
+      "width": 887,
+      "height": 744,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 147,
+        "y": 17,
+        "width": 738,
+        "height": 716
+      }
+    },
+    {
+      "file": "2.webp",
+      "width": 887,
+      "height": 744,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 15,
+        "y": 274,
+        "width": 812,
+        "height": 446
+      }
+    },
+    {
+      "file": "3.webp",
+      "width": 887,
+      "height": 744,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 96,
+        "y": 287,
+        "width": 737,
+        "height": 438
+      }
+    },
+    {
+      "file": "4.webp",
+      "width": 887,
+      "height": 744,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 121,
+        "y": 27,
+        "width": 732,
+        "height": 715
+      }
+    }
+  ],
+  "sources": {
+    "originalClip": {
+      "path": "assets/runtime/motion/mingfan/gust/clip.json",
+      "sha256": "e2b8a9732d14aeda15a1242d10dd79759e14cb58040b00bf41c709be9f61e748"
+    },
+    "originalSheet": {
+      "path": "assets/source/motion/mingfan/gust.png",
+      "sha256": "bd1e15190c8fab08bc9df0d29ff4bd003b2f47c5c340e6aea781de0788568046"
+    },
+    "editedSheet": {
+      "path": "assets/source/motion-v2/mingfan/gust.png",
+      "sha256": "13df52c70fa872d7d721d98076fb48efea0b79d59a84a86b953f83133da63aac"
+    },
+    "master": {
+      "path": "assets/source/g3/mingfan.png",
+      "sha256": "7527016af896e27b9dce7ec8baf2f15bcfb190cd272f17ac30d1e3486559d989"
+    },
+    "editedMaster": {
+      "path": "assets/source/motion-v2/mingfan/master.png",
+      "sha256": "4da01d3fcc259affee42206c722214ebd4d3474371c44ee69f526080d32a76da"
+    }
+  },
+  "branch": {
+    "brokenCuff": "right",
+    "fallback": {
+      "slam": "struggle"
+    }
+  }
+}

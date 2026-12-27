@@ -1,0 +1,844 @@
+{
+  "schema": "video2dsprite.matte_report.v1",
+  "mode": "soft",
+  "key": [
+    1,
+    252,
+    2
+  ],
+  "key_request": "auto",
+  "key_declared": "green",
+  "key_mode": "auto",
+  "despill_mode": "auto",
+  "despill_applied": "all",
+  "opaque_key_px": 0,
+  "outer_ring_spill_fraction": 0.0,
+  "semitransparent_fraction": 0.07385441727745762,
+  "enclosed_key_pockets": 0,
+  "pockets": "remove",
+  "pockets_removed": 0,
+  "key_hued_px": 0,
+  "key_estimate": {
+    "declared": "green",
+    "declared_rgb": [
+      0,
+      255,
+      0
+    ],
+    "key": [
+      1.0,
+      252.0,
+      2.0
+    ],
+    "source": "border_median",
+    "valid": true,
+    "ring_share": 1.0,
+    "coverage": 0.920732,
+    "distance_from_declared": 3.74,
+    "spread": 2.0,
+    "frames_estimated": 25,
+    "invalid_frames": [],
+    "detected": {
+      "frames": [
+        0,
+        6,
+        12,
+        18,
+        24
+      ],
+      "ring_share": {
+        "magenta": 0.0,
+        "green": 5.0,
+        "blue": 0.0
+      }
+    }
+  },
+  "local_background": 0,
+  "erode": 0,
+  "unmix": true,
+  "temporal": {
+    "mode": "alpha",
+    "requested": "auto",
+    "band": [
+      0.4,
+      0.6
+    ],
+    "max_step": 0.25,
+    "loop": false,
+    "active": true,
+    "flips_before": 18.5417,
+    "flips_after": 11.8333
+  },
+  "frames_total": 25,
+  "passthrough_frames": [],
+  "warnings": [],
+  "flips_per_frame_pair": 11.8333,
+  "interior_despill": {
+    "rule": "reference still and clip median key-material share <= 0.5%",
+    "clip_sample_frames": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      8,
+      10,
+      11,
+      13,
+      14,
+      16,
+      18,
+      19,
+      21,
+      22,
+      24
+    ],
+    "clip_median_share": 0.0,
+    "clip_max_share": 0.006077795786061589,
+    "interior_despill": true,
+    "sampled_from": "keyed frames"
+  },
+  "params": {
+    "w_chroma": 0.2,
+    "t_bg": 18.0,
+    "t_fg": 40.0,
+    "keylike": 0.5,
+    "r_a": 3,
+    "r_c": 6,
+    "radius": 4,
+    "tau": 6.0,
+    "kappa": 0.6,
+    "temp": 0.4,
+    "a_lo": 0.04,
+    "a_hi": 0.96,
+    "unmix_from": 0.0,
+    "excess_slack": 3.0,
+    "ref_r": 10,
+    "speck_steps": 3,
+    "monotone": true,
+    "interior_despill": true,
+    "snap": "ramp",
+    "refine": "none",
+    "gf_r": 2,
+    "gf_eps": 0.004
+  },
+  "frames": [
+    {
+      "index": 0,
+      "key": [
+        1,
+        253,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.05950594482280965,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 17326,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 1,
+      "key": [
+        1,
+        253,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.0647693817468106,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 17323,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 2,
+      "key": [
+        1,
+        253,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.06595622119815668,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 17360,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 3,
+      "key": [
+        1,
+        252,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.06955425690386158,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 17454,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 4,
+      "key": [
+        1,
+        252,
+        0
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.06668573062625108,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 17485,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 5,
+      "key": [
+        1,
+        252,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.07036320163953091,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 17566,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 6,
+      "key": [
+        1,
+        252,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.07260258444797098,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 17644,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 7,
+      "key": [
+        1,
+        252,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.07289139633286319,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 17725,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 8,
+      "key": [
+        1,
+        252,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.0660966417280756,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 17777,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 9,
+      "key": [
+        1,
+        252,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.07385441727745762,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 17873,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 10,
+      "key": [
+        1,
+        252,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.07234753550543024,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 17955,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 11,
+      "key": [
+        1,
+        252,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.07056406839884521,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 18012,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 12,
+      "key": [
+        1,
+        252,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.06707957750373279,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 18083,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 13,
+      "key": [
+        1,
+        251,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.07012800706245861,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 18124,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 14,
+      "key": [
+        1,
+        251,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.06785812482815508,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 18185,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 15,
+      "key": [
+        1,
+        251,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.06970244944928489,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 18249,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 16,
+      "key": [
+        1,
+        251,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.06653534690304225,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 18276,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 17,
+      "key": [
+        1,
+        251,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.07138958628970636,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 18322,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 18,
+      "key": [
+        1,
+        251,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.06839237057220708,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 18350,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 19,
+      "key": [
+        1,
+        251,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.06778283485045514,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 18456,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 20,
+      "key": [
+        1,
+        251,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.06736842105263158,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 18525,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 21,
+      "key": [
+        1,
+        251,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.06881570478438104,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 18644,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 22,
+      "key": [
+        1,
+        251,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.06739292961657588,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 18726,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 23,
+      "key": [
+        1,
+        251,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.06833555259653795,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 18775,
+      "pockets_removed": 0,
+      "protected_px": 0
+    },
+    {
+      "index": 24,
+      "key": [
+        1,
+        252,
+        2
+      ],
+      "passthrough": false,
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.0,
+      "semitransparent_fraction": 0.06571549803755171,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 18854,
+      "pockets_removed": 0,
+      "protected_px": 0
+    }
+  ],
+  "status": "warn",
+  "method": "forge_matte.matte_qa on every frame against that frame's key: opaque key px (alpha >= 128 within RGB 48 of the key), enclosed key-coloured regions of >= 16 px and key-hued px are counted after the matte, pockets, erosion and hysteresis but before any despill pass (which could hide residue as an opaque grey blob); the outer visible ring's share with key dominance > 20 and the semi-transparent share are measured on the published frame. Flips are pixels whose alpha changes by more than 0.25 while the raw colour changes by at most 20 (forge_matte.flip_count). Counts are sums over frames, fractions the worst frame.",
+  "notProven": [
+    "Matte QA counts key residue only; edge quality, colour fidelity and identity need a visual review over light and dark backgrounds.",
+    "The soft matte and these thresholds were tuned and verified on one clip (report v2 section 7); other keys, outline-free art and codecs are covered by synthetic tests only.",
+    "Light colours within the video matte's reach of the key (for example #b43cc8 against magenta) are keyed out unless protected; clean residue numbers do not show they were kept.",
+    "Alpha hysteresis lags in-band alpha changes by up to one frame."
+  ],
+  "checks": [
+    {
+      "id": "opaque_key_px",
+      "status": "pass",
+      "value": 0,
+      "threshold": 0
+    },
+    {
+      "id": "enclosed_key_pockets",
+      "status": "pass",
+      "value": 0,
+      "threshold": 0
+    },
+    {
+      "id": "outer_ring_spill_fraction",
+      "status": "pass",
+      "value": 0.0,
+      "threshold": 0.01
+    },
+    {
+      "id": "flips_per_frame_pair",
+      "status": "warn",
+      "value": 11.8333,
+      "threshold": 5.7
+    }
+  ],
+  "inputs": [
+    {
+      "path": "../frames-raw/frame_000000.png",
+      "sha256": "abec5d5f19c34667c602cd9114c9371b0511954f60e62af7479007484f6c76a8",
+      "bytes": 29481
+    },
+    {
+      "path": "../frames-raw/frame_000001.png",
+      "sha256": "fc90106eda09df9d2a7193f582d71194a4ea0c1c11dcb9672be0dd4ae5530fc0",
+      "bytes": 32536
+    },
+    {
+      "path": "../frames-raw/frame_000002.png",
+      "sha256": "1917001372b2b6afbf9e4861ebf506b0086d40b22290fe3e8340280cfd9feecf",
+      "bytes": 32895
+    },
+    {
+      "path": "../frames-raw/frame_000003.png",
+      "sha256": "fa71232b9ac53de37442e5610a0eed3cd9c73193df9034015319ddf77f02e415",
+      "bytes": 33952
+    },
+    {
+      "path": "../frames-raw/frame_000004.png",
+      "sha256": "2817350fbead99cb265cb5008506ae6538206197799e197026346c4d8b2ac67c",
+      "bytes": 34167
+    },
+    {
+      "path": "../frames-raw/frame_000005.png",
+      "sha256": "fc1b247051dd83ce48a5913685c07e5781669f0d8faa6248a32d6144100a7c7f",
+      "bytes": 36832
+    },
+    {
+      "path": "../frames-raw/frame_000006.png",
+      "sha256": "a23455c44d655061fa15e360e3259727deaf619c93960c211da1d289999f6abf",
+      "bytes": 37325
+    },
+    {
+      "path": "../frames-raw/frame_000007.png",
+      "sha256": "6bcbf764833440919ceb8dd4100f2a44bbddc3888ee458b332f408cd5c918bab",
+      "bytes": 37971
+    },
+    {
+      "path": "../frames-raw/frame_000008.png",
+      "sha256": "abd098a9f3de68582358629733886da32c33c0ea97e81aee04661ef451cec72f",
+      "bytes": 37888
+    },
+    {
+      "path": "../frames-raw/frame_000009.png",
+      "sha256": "b227f78ccb9b80ddd735bd605b4032aeb34597fab4b40167d0c8944f75a24a09",
+      "bytes": 39908
+    },
+    {
+      "path": "../frames-raw/frame_000010.png",
+      "sha256": "769a109f2a0c76d7279ee7be36a96706367356d27d467a56514309f8ccabf204",
+      "bytes": 40537
+    },
+    {
+      "path": "../frames-raw/frame_000011.png",
+      "sha256": "aef0e6e8539f409efdbc5561b45b7bf2840c42dfd6fd89638603592655c348a3",
+      "bytes": 41077
+    },
+    {
+      "path": "../frames-raw/frame_000012.png",
+      "sha256": "cb62c8cfdca1a2403e9aebba475acd9a411256e5a1cb3fe43b91242d2827cd27",
+      "bytes": 40348
+    },
+    {
+      "path": "../frames-raw/frame_000013.png",
+      "sha256": "ac9f9a010072881966f473c8341bdbef385df8c0eae0951a44fdad68d7734de2",
+      "bytes": 42591
+    },
+    {
+      "path": "../frames-raw/frame_000014.png",
+      "sha256": "7a000563ff78947b65e09a47295af65e28a2cbd5bc0e52094c02ab89f7ace154",
+      "bytes": 42911
+    },
+    {
+      "path": "../frames-raw/frame_000015.png",
+      "sha256": "ef6afbf08720dc1574c6b9a5420bf08ae3b7a6e0c192679d30c405c465c263d7",
+      "bytes": 42812
+    },
+    {
+      "path": "../frames-raw/frame_000016.png",
+      "sha256": "32289f007727744231e94c8e6650f08af8781f226e69df5b60b282ff90df378e",
+      "bytes": 41905
+    },
+    {
+      "path": "../frames-raw/frame_000017.png",
+      "sha256": "ad00cd34928db0cc6f38b3dcad99aeb7f08d39ea0562e314d10f513b92780aaa",
+      "bytes": 43164
+    },
+    {
+      "path": "../frames-raw/frame_000018.png",
+      "sha256": "e44430ad66c56a597ff3c67a64ec2fc351640354e8b06121c8dbc39058063526",
+      "bytes": 43537
+    },
+    {
+      "path": "../frames-raw/frame_000019.png",
+      "sha256": "97c2c453604e8291b2eb3cc57363e960e8aad3bb0ea656c72f24eb6eabf08d24",
+      "bytes": 43394
+    },
+    {
+      "path": "../frames-raw/frame_000020.png",
+      "sha256": "5bbaf655c44ef8c3b58cb9b7a05bf65e48c0cd1ff6309976617d0c06cb9666a8",
+      "bytes": 42475
+    },
+    {
+      "path": "../frames-raw/frame_000021.png",
+      "sha256": "41aa66eaa54cba5281037a1d860ba49533d8bbc946c6da8cfdcc3891acdd5d32",
+      "bytes": 44162
+    },
+    {
+      "path": "../frames-raw/frame_000022.png",
+      "sha256": "a7e00289d67ac3f395fd7277ecb576b44e27b2ca53a358969317f1d688a1effa",
+      "bytes": 43590
+    },
+    {
+      "path": "../frames-raw/frame_000023.png",
+      "sha256": "3fb60684fc9bbd50df70b488edabd2e08796784394110431663f6d7175e4abd4",
+      "bytes": 43806
+    },
+    {
+      "path": "../frames-raw/frame_000024.png",
+      "sha256": "73bead19ff959c00bc92501f241f1ab1daa4ea979f9799753b414c9ec15028a2",
+      "bytes": 41982
+    }
+  ],
+  "outputs": [
+    {
+      "path": "clean_0000.png",
+      "sha256": "e05d1250e594ab00bc46d61063c97f2f408140c9a9efe781aa5cfca004950871",
+      "bytes": 23643
+    },
+    {
+      "path": "clean_0001.png",
+      "sha256": "8ccb3706115c667cd80b486aa2ca76c75bdae441bf657c279e79c3975a7f0619",
+      "bytes": 24790
+    },
+    {
+      "path": "clean_0002.png",
+      "sha256": "3d3d5b411174474aad1773980a268534d0cf628dc24d41a6e329d8256d9db7d5",
+      "bytes": 24960
+    },
+    {
+      "path": "clean_0003.png",
+      "sha256": "4b59854803764e4c5f7b2bab83678c87efe712c0e10ba4acb44a8b1e9a5da6af",
+      "bytes": 25567
+    },
+    {
+      "path": "clean_0004.png",
+      "sha256": "45fdafe85108fd3caf74be401601ff3ce2fb2f15520d58f53f51e0a6240642a9",
+      "bytes": 25702
+    },
+    {
+      "path": "clean_0005.png",
+      "sha256": "5d9ffe4881c7d630a3920a9fae1621ff2bcfba6ecdc10416417179dd4684c38d",
+      "bytes": 26261
+    },
+    {
+      "path": "clean_0006.png",
+      "sha256": "c8ff242f8aa51a859aea82bf98e19910eaf6ac4bfefa179577d9cd96e91a2baf",
+      "bytes": 26612
+    },
+    {
+      "path": "clean_0007.png",
+      "sha256": "842d5d69a982362f05899ff8e233a8ff71d4e453935d17b79478596a4cdb1782",
+      "bytes": 26960
+    },
+    {
+      "path": "clean_0008.png",
+      "sha256": "c6452fedda19ee506b47a5898c7a49ee406bca7949ed04997afe2f7052e6e354",
+      "bytes": 27488
+    },
+    {
+      "path": "clean_0009.png",
+      "sha256": "eda31a0dc1d88a29551f3be8560055e8cf81fcded84be671a48072e3a4abfec4",
+      "bytes": 27746
+    },
+    {
+      "path": "clean_0010.png",
+      "sha256": "9b0180eae822ec2ccb0a4d5331b5b5cf6a0654e88303cb8b78b191ae8d75a1df",
+      "bytes": 28157
+    },
+    {
+      "path": "clean_0011.png",
+      "sha256": "26c3a819aeeb8946bc8f95bc656bdc3b6bec21423756dbaf8750529d2dc5d06c",
+      "bytes": 28295
+    },
+    {
+      "path": "clean_0012.png",
+      "sha256": "ce0bed9b1763119b8817d4700e2d5b2544ae41f15b4707de9338d95f2bf5b6ba",
+      "bytes": 28461
+    },
+    {
+      "path": "clean_0013.png",
+      "sha256": "8d8d9d0296495c8b7a2fc9931209dfccd4f91ab94e92e6b7144cb7a397a28cdd",
+      "bytes": 28644
+    },
+    {
+      "path": "clean_0014.png",
+      "sha256": "4879db1215aef8ffa9ca83420a7e4b13fab32f290466840ff770f89cefb7af45",
+      "bytes": 28612
+    },
+    {
+      "path": "clean_0015.png",
+      "sha256": "6ab8652d9bd75c868ae97ce7da020c58b3a4e7916db2a08a1a9f5b90d4bee253",
+      "bytes": 28306
+    },
+    {
+      "path": "clean_0016.png",
+      "sha256": "96d6751f2f1a6aae63282968e46c489c829f05b8d668a477c8a14f3f27917dff",
+      "bytes": 28330
+    },
+    {
+      "path": "clean_0017.png",
+      "sha256": "2bba1ea3d616a9ff9b44c036da42c41c568859cf5fd6b5a3e94781ac14cf99a7",
+      "bytes": 28267
+    },
+    {
+      "path": "clean_0018.png",
+      "sha256": "3a14c7f0d297286b6ae1954ccaa5fb109755ebae291e0f1f5ee26944c1332235",
+      "bytes": 28628
+    },
+    {
+      "path": "clean_0019.png",
+      "sha256": "17b84379fdd36b0cc3432fe570a4cb42374902b86f7e6f851a227ab847b7de1e",
+      "bytes": 28532
+    },
+    {
+      "path": "clean_0020.png",
+      "sha256": "dc8e77c724bd2b0169aa5dc75364f7d9dd474f0d862f543bba11b0fcd92b99d9",
+      "bytes": 28427
+    },
+    {
+      "path": "clean_0021.png",
+      "sha256": "d8c7bd2ca6591df8904f38da51b2039fd565beaf2e5b7c32efc2ee1db1da69d7",
+      "bytes": 28768
+    },
+    {
+      "path": "clean_0022.png",
+      "sha256": "67fc9373e43c561440c43f8c21ed72f8d30af58cdb7fbec5a371d29a449deec9",
+      "bytes": 28822
+    },
+    {
+      "path": "clean_0023.png",
+      "sha256": "b3f81aaaed004d95c83c5b3dbf6bd7d1124426344d059b0d065a1e55be3d68b0",
+      "bytes": 28600
+    },
+    {
+      "path": "clean_0024.png",
+      "sha256": "60bd4e249ea75a393f42ebd96ac4480a3d6107e019ab4c97208dbbd1791e6774",
+      "bytes": 28320
+    }
+  ],
+  "tool": {
+    "name": "video2dsprite.py process",
+    "version": "1.0.2"
+  }
+}

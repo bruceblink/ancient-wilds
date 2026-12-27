@@ -1,0 +1,11 @@
+{
+  "role": "analysis-reference",
+  "source": "用户提供的 Bossfight illustration 参考图",
+  "sourceUrl": "https://www.behance.net/gallery/115150197/Bossfight-illustration",
+  "originalSha256": "35c4d965d4eac75dc730aab22ae47218c89ed17b9a7cbbd9cf4c9bc986a2e294",
+  "localPngSha256": "aff50a90edbad9f1f0d5e684c4c27ba80371f338be19f60aeb4d8af02917f0e5",
+  "originalPath": "references/bossfight-reference.png",
+  "imageIncluded": false,
+  "license": "用户提供供参考，未核实再利用许可",
+  "note": "原图仅保存在本地。此文件只记录来源，不能作为图像生成输入。"
+}

@@ -1,0 +1,197 @@
+{
+  "schema": "video2dsprite.raw_triage.v1",
+  "size": [
+    320,
+    192
+  ],
+  "fps": "12/1",
+  "frames": 25,
+  "audioStreams": 0,
+  "borderTouchFrames": [
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24
+  ],
+  "codec": "h264",
+  "pixFmt": "yuv420p",
+  "duration": 2.083333,
+  "hasAlpha": false,
+  "nativeAlphaFrames": 0,
+  "attachedPics": 0,
+  "audio": [],
+  "nbFramesContainer": 25,
+  "border": {
+    "ringPx": 1,
+    "minPx": 4,
+    "touches": [
+      {
+        "index": 18,
+        "px": 8,
+        "edges": {
+          "bottom": 8
+        }
+      },
+      {
+        "index": 19,
+        "px": 20,
+        "edges": {
+          "bottom": 20
+        }
+      },
+      {
+        "index": 20,
+        "px": 20,
+        "edges": {
+          "bottom": 20
+        }
+      },
+      {
+        "index": 21,
+        "px": 20,
+        "edges": {
+          "bottom": 20
+        }
+      },
+      {
+        "index": 22,
+        "px": 20,
+        "edges": {
+          "bottom": 20
+        }
+      },
+      {
+        "index": 23,
+        "px": 20,
+        "edges": {
+          "bottom": 20
+        }
+      },
+      {
+        "index": 24,
+        "px": 21,
+        "edges": {
+          "bottom": 21
+        }
+      }
+    ]
+  },
+  "rule": "If the raw clip crops a limb, weapon or prop inside the action you need, regenerate it; padding cannot restore missing pixels.",
+  "status": "warn",
+  "method": "ffprobe stream listing (forge_av.probe), then every decoded frame (forge_av.iter_rgba): subject pixels on the outer 1 px ring are alpha >= 16 on transparent frames, else farther than 48 RGB from the frame's border-ring key estimate (forge_matte.estimate_key) and leaning less than half as far to the key's channels; a frame touches when 4 or more ring pixels are subject. Key drift compares the per-frame estimates with the declared key.",
+  "notProven": [
+    "A clean border does not prove the subject is complete, on-model or that its motion is usable.",
+    "Border touches are judged by colour on the outer ring; key-coloured props or haze at the border can hide or fake a touch.",
+    "Audio and cover art are only reported; extract and process drop them."
+  ],
+  "checks": [
+    {
+      "id": "border_touch_frames",
+      "status": "warn",
+      "value": [
+        18,
+        19,
+        20,
+        21,
+        22,
+        23,
+        24
+      ],
+      "threshold": []
+    },
+    {
+      "id": "audio_streams",
+      "status": "pass",
+      "value": 0,
+      "threshold": 0
+    },
+    {
+      "id": "frame_count",
+      "status": "pass",
+      "value": {
+        "decoded": 25,
+        "container": 25
+      },
+      "threshold": "decoded == container"
+    },
+    {
+      "id": "key_drift",
+      "status": "pass",
+      "value": {
+        "distance": 6.4,
+        "spread": 5.1,
+        "invalidFrames": 0
+      },
+      "threshold": {
+        "spread": 24.0,
+        "invalidFrames": 0
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "path": "../ltx.mp4",
+      "sha256": "7729a8733163b4fb5d8223745fd3f642508433a7573face4518976279fde4792",
+      "bytes": 26440
+    }
+  ],
+  "outputs": [
+    {
+      "path": "triage-sheet.png",
+      "sha256": "566d6a622459b76759e1867a584fb77ad5c8dedf1dfd1d0c34c1324918d88ac0",
+      "bytes": 357396
+    }
+  ],
+  "tool": {
+    "name": "video2dsprite.py triage",
+    "version": "1.0.2"
+  },
+  "keyDrift": {
+    "declared": "magenta",
+    "declaredRgb": [
+      255,
+      0,
+      255
+    ],
+    "estimated": [
+      254,
+      6,
+      253
+    ],
+    "distance": 6.4,
+    "spread": 5.1,
+    "framesEstimated": 25,
+    "invalidFrames": [],
+    "detected": {
+      "frames": [
+        0
+      ],
+      "ring_share": {
+        "magenta": 1.0,
+        "green": 0.0,
+        "blue": 0.0
+      },
+      "found": true
+    }
+  },
+  "overview": {
+    "file": "triage-sheet.png",
+    "frames": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      20,
+      22,
+      24
+    ]
+  }
+}

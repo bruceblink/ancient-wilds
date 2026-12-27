@@ -1,0 +1,107 @@
+{
+  "schema": "generate2dmap.scene_words.v1",
+  "tool": {
+    "name": "scene_words",
+    "version": "1.0.2"
+  },
+  "drawn": [
+    {
+      "reason": "A mountain garden built to study roots growing through rock.",
+      "matter": "Grey granite, amber resin and cracked soil.",
+      "today": "An explorer tries to reopen a path blocked by a migrating creature.",
+      "hour": "Dusk in summer with blue skylight and the last warm sunlight."
+    },
+    {
+      "reason": "A broken road across a plain once used for seasonal animal migrations.",
+      "matter": "Warm limestone, fired ceramic and river silt.",
+      "today": "An explorer returns after a landslide wakes the creature beneath the ruin.",
+      "hour": "Early evening in winter with long shadows across the ground."
+    },
+    {
+      "reason": "A ridge crossing that once connected two settlements by suspended walkways.",
+      "matter": "Green slate, twisted wood and rough cobbles.",
+      "today": "A lone explorer arrives as a huge creature breaks through a retaining wall.",
+      "hour": "Midmorning in autumn with moving patches of cloud."
+    }
+  ],
+  "numbers": {
+    "reason": [
+      9,
+      12,
+      4
+    ],
+    "matter": [
+      7,
+      8,
+      9
+    ],
+    "today": [
+      11,
+      6,
+      1
+    ],
+    "hour": [
+      11,
+      8,
+      9
+    ]
+  },
+  "ideas": {
+    "reason": [
+      "A basin where an extinct city diverted seasonal floods into stone reservoirs.",
+      "A stepped ruin built to measure the migration of enormous grazing beasts.",
+      "An abandoned terrace where people once cultivated medicinal reeds.",
+      "A ridge crossing that once connected two settlements by suspended walkways.",
+      "A flooded hall where an ancient community stored seeds for winter.",
+      "A circular quarry whose cut walls collect mineral-rich seepage.",
+      "A coastal enclosure built to shelter young tidal creatures.",
+      "A dry canal junction that once divided water between orchards.",
+      "A mountain garden built to study roots growing through rock.",
+      "A broad ceremonial approach to a buried communal meeting chamber.",
+      "A woodland reservoir whose terraces filter the runoff of a high plateau.",
+      "A broken road across a plain once used for seasonal animal migrations."
+    ],
+    "matter": [
+      "Layered limestone, fibrous roots and shallow clear water.",
+      "Dark slate, weathered bronze and compacted earth.",
+      "Pale sandstone, brittle reeds and reddish clay.",
+      "Basalt columns, porous stone and fine sand.",
+      "Chalky stone, woven plant fiber and damp loam.",
+      "Iron stained rock, salt crust and smooth gravel.",
+      "Grey granite, amber resin and cracked soil.",
+      "Warm limestone, fired ceramic and river silt.",
+      "Green slate, twisted wood and rough cobbles.",
+      "Smooth marble, fern litter and dark mud.",
+      "Red sandstone, pumice and pale roots.",
+      "Granite slabs, clay seams and dense moss."
+    ],
+    "today": [
+      "A lone explorer arrives as a huge creature breaks through a retaining wall.",
+      "An explorer crosses the site while an enormous animal feeds nearby.",
+      "A traveler finds the ancient structure disturbed by a territorial beast.",
+      "A scout enters as floodwater exposes the sleeping animal below.",
+      "A solitary traveler approaches when the animal begins to shed its armor.",
+      "An explorer returns after a landslide wakes the creature beneath the ruin.",
+      "A traveler discovers a beast sheltering its young among the broken walls.",
+      "A scout arrives as the guardian animal moves away from its resting place.",
+      "An explorer steps inside while falling stones reveal a buried nest.",
+      "A lone traveler interrupts a huge animal feeding on mineral deposits.",
+      "An explorer tries to reopen a path blocked by a migrating creature.",
+      "A scout enters when the giant creature emerges from the water."
+    ],
+    "hour": [
+      "Early morning in spring, thin cloud with pale light from the east.",
+      "Late afternoon in summer, dry air and low warm light from the west.",
+      "Midday in autumn under a bright overcast sky.",
+      "Dawn in winter, cold mist and a narrow band of sunlight.",
+      "Morning in summer just after rain, diffuse light through broken cloud.",
+      "Sunset in autumn with high cloud lit from below.",
+      "Noon in spring under a heavy but luminous cloud cover.",
+      "Early evening in winter with long shadows across the ground.",
+      "Midmorning in autumn with moving patches of cloud.",
+      "Late morning in spring with scattered rain and clear light.",
+      "Dusk in summer with blue skylight and the last warm sunlight.",
+      "Midday in winter with low sunlight and clear dry air."
+    ]
+  }
+}

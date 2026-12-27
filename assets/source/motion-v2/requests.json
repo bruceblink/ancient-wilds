@@ -1,0 +1,72 @@
+{
+  "cen/run-a": {
+    "prompt": "Draw an HD hand-inked animation key pose plate, landscape EXACTLY THREE columns by TWO rows, six evenly spaced whole poses. Transparent alpha background. No text, shadows, lines between cells, marks, effects, or clipping. Preserve the EXACT original chibi adult character, face, three cream tufts, short indigo tunic, belt jewel, cape, brown cuffed boots and gold two-prong spear. Same scale, side profile facing RIGHT. Each full figure centered in own equal square, leave transparent margins even around spear. A SINGLE HALF step of a sprint to the right in six smooth inbetween poses, read across then down. Torso leaning forward, cape flies LEFT, hair bobs, both hands hold weapon steady. Important: The NEAR leg in foreground is warm LIGHT caramel leather and its knee and boot overlap in front of the other. The FAR leg and boot are always in a DEEP PURPLE BROWN SHADOW. One light and one dark! TOP row: 1. Flying long split stride: NEAR bright caramel leg fully extended FORWARD to screen RIGHT, FAR dark plum-brown leg reaching BACK left. 2. NEAR bright caramel front foot touches down with knee slightly bent and rear heel up. 3. NEAR bright caramel boot flat under waist supporting crouched weight, FAR dark plum-brown boot curled up behind. BOTTOM row: 4. passing pose, NEAR bright caramel foot directly under hips, the other knee crossing. 5. FAR dark plum-brown knee driving high forward to RIGHT with shin folded, NEAR bright caramel leg straightening back to left. 6. NEAR bright caramel foot far BACK at push-off on toes, FAR dark plum-brown leg unfolds forward to RIGHT in the air. The first and final poses have OPPOSITE LEG COLORS in front.",
+    "referenced_image_paths": [
+      "assets/source/g3/cen.png"
+    ],
+    "transparent_background": true
+  },
+  "cen/run-b": {
+    "prompt": "Draw an HD hand-inked animation key pose plate, landscape EXACTLY THREE columns by TWO rows, six evenly spaced whole poses. Transparent alpha background. No text, shadows, lines between cells, marks, effects, or clipping. Preserve the EXACT original chibi adult character, face, three cream tufts, short indigo tunic, belt jewel, cape, brown cuffed boots and gold two-prong spear. Same scale, side profile facing RIGHT. Each full figure centered in own equal square, leave transparent margins even around spear. A SINGLE HALF step of a sprint to the right in six smooth inbetween poses, read across then down. Torso leaning forward, cape flies LEFT, hair bobs, both hands hold weapon steady. Important: The NEAR leg in foreground is warm LIGHT caramel leather and its knee and boot overlap in front of the other. The FAR leg and boot are always in a DEEP PURPLE BROWN SHADOW. One light and one dark! TOP row: 1. Flying long split stride: FAR dark plum-brown leg fully extended FORWARD to screen RIGHT, NEAR bright caramel leg reaching BACK left. 2. FAR dark plum-brown front foot touches down with knee slightly bent and rear heel up. 3. FAR dark plum-brown boot flat under waist supporting crouched weight, NEAR bright caramel boot curled up behind. BOTTOM row: 4. passing pose, FAR dark plum-brown foot directly under hips, the other knee crossing. 5. NEAR bright caramel knee driving high forward to RIGHT with shin folded, FAR dark plum-brown leg straightening back to left. 6. FAR dark plum-brown foot far BACK at push-off on toes, NEAR bright caramel leg unfolds forward to RIGHT in the air. The first and final poses have OPPOSITE LEG COLORS in front.",
+    "referenced_image_paths": [
+      "assets/source/g3/cen.png"
+    ],
+    "transparent_background": true
+  },
+  "cen/attack": {
+    "prompt": "Draw an HD hand-inked animation key pose plate, square two columns by two rows, four whole poses. Transparent alpha background. No text, shadows, lines between cells, marks, effects, or clipping. Preserve the EXACT original chibi adult character, face, three cream tufts, short indigo tunic, belt jewel, cape, brown cuffed boots and gold two-prong spear. Same scale, side profile facing RIGHT. Each full figure centered in own equal square, leave transparent margins even around spear. Four different intermediate poses in a horizontal two-handed spear thrust. 1 lower weapon from diagonal toward waist while pulling arms back. 2 leaning slightly toward right, spear horizontal, elbows half extended, front knee bent. 3 after full extension, retracting weapon to waist level, knees low and arms bent, back boot stretched behind. 4 lifting the tip diagonally again, rising upright, elbows tucked and ready.",
+    "referenced_image_paths": [
+      "assets/source/g3/cen.png"
+    ],
+    "transparent_background": true
+  },
+  "cen/dodge": {
+    "prompt": "Draw an HD hand-inked animation key pose plate, square two columns by two rows, four whole poses. Transparent alpha background. No text, shadows, lines between cells, marks, effects, or clipping. Preserve the EXACT original chibi adult character, face, three cream tufts, short indigo tunic, belt jewel, cape, brown cuffed boots and gold two-prong spear. Same scale, side profile facing RIGHT. Each full figure centered in own equal square, leave transparent margins even around spear. Four different intermediate poses of a low sliding dodge. 1 starts bending both knees, leaning forward. 2 deep sprinter crouch with rear leg halfway extended back, head low, cape flying back. 3 rising from slide in a very deep squat with one boot straight forward to right. 4 regaining balance in a higher crouch, raises weapon diagonally. Keep both hands gripping the same fork.",
+    "referenced_image_paths": [
+      "assets/source/g3/cen.png"
+    ],
+    "transparent_background": true
+  },
+  "mingfan/master": {
+    "prompt": "Precise LOCAL retouch for a game animation. Reproduce this EXACT transparent PNG with exactly the same pixel layout, dimensions, framing, scale, poses and colors. Keep one character exactly as shown. ONLY change: REMOVE ALL glowing orange-gold bracelets from BOTH front wrists of this insect. Replace just the bracelet material by the bare continuous dark green forelegs underneath, same thick outline and green cel shading as adjacent leg, meeting the SAME brown toes. NO ring, cuff, bands, jewels or gold on any feet. Keep all original feet and their silhouettes. Leave orange back shells, wings, faces, antennae, collars, poses and everything outside the wrist areas pixel-identical. Preserve transparent alpha, no borders, no text, no shadow.",
+    "referenced_image_paths": [
+      "assets/source/g3/mingfan.png"
+    ],
+    "transparent_background": true
+  },
+  "mingfan/idle": {
+    "prompt": "Precise LOCAL retouch for a game animation. Reproduce this EXACT transparent PNG with exactly the same pixel layout, dimensions, framing, scale, poses and colors. Keep all four poses EXACTLY in their current positions on this 2 x 2 sheet. ONLY change: REMOVE ALL glowing orange-gold bracelets from BOTH front wrists of EACH of the four insects. Replace just the bracelet material by the bare continuous dark green forelegs underneath, same thick outline and green cel shading as adjacent leg, meeting the SAME brown toes. NO ring, cuff, bands, jewels or gold on any feet. Keep all original feet and their silhouettes. Leave orange back shells, wings, faces, antennae, collars, poses and everything outside the wrist areas pixel-identical. Preserve transparent alpha, no borders, no text, no shadow.",
+    "referenced_image_paths": [
+      "assets/source/motion/mingfan/idle.png"
+    ],
+    "transparent_background": true
+  },
+  "mingfan/struggle": {
+    "prompt": "Precise LOCAL retouch for a game animation. Reproduce this EXACT transparent PNG with exactly the same pixel layout, dimensions, framing, scale, poses and colors. Keep all four poses EXACTLY in their current positions on this 2 x 2 sheet. ONLY change: REMOVE ALL glowing orange-gold bracelets from BOTH front wrists of EACH of the four insects. Replace just the bracelet material by the bare continuous dark green forelegs underneath, same thick outline and green cel shading as adjacent leg, meeting the SAME brown toes. NO ring, cuff, bands, jewels or gold on any feet. Keep all original feet and their silhouettes. Leave orange back shells, wings, faces, antennae, collars, poses and everything outside the wrist areas pixel-identical. Preserve transparent alpha, no borders, no text, no shadow.",
+    "referenced_image_paths": [
+      "assets/source/motion/mingfan/struggle.png"
+    ],
+    "transparent_background": true
+  },
+  "mingfan/sweep": {
+    "prompt": "Precise LOCAL retouch for a game animation. Reproduce this EXACT transparent PNG with exactly the same pixel layout, dimensions, framing, scale, poses and colors. Keep all four poses EXACTLY in their current positions on this 2 x 2 sheet. ONLY change: REMOVE ALL glowing orange-gold bracelets from BOTH front wrists of EACH of the four insects. Replace just the bracelet material by the bare continuous dark green forelegs underneath, same thick outline and green cel shading as adjacent leg, meeting the SAME brown toes. NO ring, cuff, bands, jewels or gold on any feet. Keep all original feet and their silhouettes. Leave orange back shells, wings, faces, antennae, collars, poses and everything outside the wrist areas pixel-identical. Preserve transparent alpha, no borders, no text, no shadow.",
+    "referenced_image_paths": [
+      "assets/source/motion/mingfan/sweep.png"
+    ],
+    "transparent_background": true
+  },
+  "mingfan/slam": {
+    "prompt": "Precise LOCAL retouch for a game animation. Reproduce this EXACT transparent PNG with exactly the same pixel layout, dimensions, framing, scale, poses and colors. Keep all four poses EXACTLY in their current positions on this 2 x 2 sheet. ONLY change: REMOVE ALL glowing orange-gold bracelets from BOTH front wrists of EACH of the four insects. Replace just the bracelet material by the bare continuous dark green forelegs underneath, same thick outline and green cel shading as adjacent leg, meeting the SAME brown toes. NO ring, cuff, bands, jewels or gold on any feet. Keep all original feet and their silhouettes. Leave orange back shells, wings, faces, antennae, collars, poses and everything outside the wrist areas pixel-identical. Preserve transparent alpha, no borders, no text, no shadow.",
+    "referenced_image_paths": [
+      "assets/source/motion/mingfan/slam.png"
+    ],
+    "transparent_background": true
+  },
+  "mingfan/gust": {
+    "prompt": "Precise LOCAL retouch for a game animation. Reproduce this EXACT transparent PNG with exactly the same pixel layout, dimensions, framing, scale, poses and colors. Keep all four poses EXACTLY in their current positions on this 2 x 2 sheet. ONLY change: REMOVE ALL glowing orange-gold bracelets from BOTH front wrists of EACH of the four insects. Replace just the bracelet material by the bare continuous dark green forelegs underneath, same thick outline and green cel shading as adjacent leg, meeting the SAME brown toes. NO ring, cuff, bands, jewels or gold on any feet. Keep all original feet and their silhouettes. Leave orange back shells, wings, faces, antennae, collars, poses and everything outside the wrist areas pixel-identical. Preserve transparent alpha, no borders, no text, no shadow.",
+    "referenced_image_paths": [
+      "assets/source/motion/mingfan/gust.png"
+    ],
+    "transparent_background": true
+  }
+}

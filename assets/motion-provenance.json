@@ -1,0 +1,2002 @@
+{
+  "schemaVersion": 1,
+  "approvedStills": [
+    {
+      "path": "assets/intermediate/approved/cen/master.json",
+      "sha256": "055538780eca8c4b796920572ea7790831a1cbc022d56aef38138b0b70c69545",
+      "bytes": 4441
+    },
+    {
+      "path": "assets/intermediate/approved/cen/master.png",
+      "sha256": "33f4d5f7914c3f98f1f4a30b25fac4c5be0e70996ef96281d83bc491342de98f",
+      "bytes": 564946,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "assets/intermediate/approved/cen/master_rgba.png",
+      "sha256": "ae52fc9b5584b8dcfaf19540e0868c328264fbec1e8c136bf9810cc98a2ad798",
+      "bytes": 667254,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "assets/intermediate/approved/cen/prompt.txt",
+      "sha256": "f3c4e68d274171782d08ea36c1e3d2366784dcbe82c4f8e9ceb1704b78ed4115",
+      "bytes": 1696
+    },
+    {
+      "path": "assets/intermediate/approved/cen/source.png",
+      "sha256": "6ab5d200c2fe6f71ff77ac14b155ce2be3555b97be626098f14d09bac67610a6",
+      "bytes": 1143203,
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "assets/intermediate/approved/cen/spec.json",
+      "sha256": "b70d575ab3091d26e97ff8ddfecb64d3c49e531df7988a0e7a1b3bfd83050732",
+      "bytes": 1012
+    },
+    {
+      "path": "assets/intermediate/approved/mingfan/master.json",
+      "sha256": "a653a55837cbcb65ff661ec0150bcab9cc5181e71ff368ff7969b8ad0590be3d",
+      "bytes": 4456
+    },
+    {
+      "path": "assets/intermediate/approved/mingfan/master.png",
+      "sha256": "185f0304586b38f50612dca9d30037dab2f06c23c7e19ea425e1110dd19216e5",
+      "bytes": 720512,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "assets/intermediate/approved/mingfan/master_rgba.png",
+      "sha256": "3c447dfa1c64ce07c51be7baef2c64d0ce3fc0e9b45c4ea10a1983f7bef5e413",
+      "bytes": 841381,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    {
+      "path": "assets/intermediate/approved/mingfan/prompt.txt",
+      "sha256": "5436c6c618743276e3bbe27c017fffd6526c6b16758ae8aec71a946afa8c9a16",
+      "bytes": 1694
+    },
+    {
+      "path": "assets/intermediate/approved/mingfan/source.png",
+      "sha256": "7527016af896e27b9dce7ec8baf2f15bcfb190cd272f17ac30d1e3486559d989",
+      "bytes": 1678553,
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    {
+      "path": "assets/intermediate/approved/mingfan/spec.json",
+      "sha256": "a09cd3b23959fcd272089bf6c5b72b6ca6d86274f77e0b25c0f082fc6eee6533",
+      "bytes": 1008
+    }
+  ],
+  "studies": [
+    {
+      "video": {
+        "path": "assets/source/motion/studies/cen.mp4",
+        "sha256": "6728404eabc4499bf442cdae0e4c7c3a567d164d2bb4a3496bc544789ea74f9a",
+        "bytes": 397167
+      },
+      "record": {
+        "path": "assets/source/motion/studies/cen.json",
+        "sha256": "08aa6f27cfe61cf5a70fc4012d38e8731bdb267d2c9d90b6f34b93600e280008",
+        "bytes": 742
+      },
+      "input": {
+        "path": "assets/intermediate/approved/cen/master.png",
+        "sha256": "33f4d5f7914c3f98f1f4a30b25fac4c5be0e70996ef96281d83bc491342de98f",
+        "bytes": 564946,
+        "size": [
+          1024,
+          1024
+        ]
+      },
+      "triage": {
+        "path": "experiments/motion/ltx-triage-cen.json",
+        "sha256": "41d2efa3d89029c4542e500a2a621daffd840d585840a2082f42c3da9b94ec6f",
+        "bytes": 3860
+      },
+      "route": "local-diffusers-mps",
+      "model": "Lightricks/LTX-Video-0.9.5",
+      "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+      "review": "试片未采用"
+    },
+    {
+      "video": {
+        "path": "assets/source/motion/studies/mingfan.mp4",
+        "sha256": "eb27e61ce124ebac97370da7ee7574ca93b3e7527b7e6bb185d12040d7ff7dd5",
+        "bytes": 257017
+      },
+      "record": {
+        "path": "assets/source/motion/studies/mingfan.json",
+        "sha256": "de26149b9fe8c85d4c643dd5da34772c6660be7bac8a44275853202e5ea61e86",
+        "bytes": 733
+      },
+      "input": {
+        "path": "assets/intermediate/approved/mingfan/master.png",
+        "sha256": "185f0304586b38f50612dca9d30037dab2f06c23c7e19ea425e1110dd19216e5",
+        "bytes": 720512,
+        "size": [
+          1024,
+          1024
+        ]
+      },
+      "triage": {
+        "path": "experiments/motion/ltx-triage-mingfan.json",
+        "sha256": "faf5e09e8032545975387e5bbde4fe785b17663e73cf26e7b3315b71a2f3d17b",
+        "bytes": 5355
+      },
+      "route": "local-diffusers-mps",
+      "model": "Lightricks/LTX-Video-0.9.5",
+      "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+      "review": "试片未采用"
+    }
+  ],
+  "poseSheets": [
+    {
+      "path": "assets/source/motion/cen/idle.png",
+      "sha256": "449f703f8e8850476059e85143a40f18a2e55a06f5ce6268d65a0fd4febf4646",
+      "bytes": 1306628,
+      "size": [
+        1254,
+        1254
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion/requests.json",
+      "promptKey": "cen/idle",
+      "inputs": [
+        {
+          "path": "assets/source/g3/cen.png",
+          "sha256": "6ab5d200c2fe6f71ff77ac14b155ce2be3555b97be626098f14d09bac67610a6",
+          "bytes": 1143203,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "第一版留档",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion/cen/run.png",
+      "sha256": "7e0652490523e4fa892011266f64837287cf19d8b6ce405951d14d077acc4a57",
+      "bytes": 2057143,
+      "size": [
+        1536,
+        1024
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion/requests.json",
+      "promptKey": "cen/run",
+      "inputs": [
+        {
+          "path": "assets/source/g3/cen.png",
+          "sha256": "6ab5d200c2fe6f71ff77ac14b155ce2be3555b97be626098f14d09bac67610a6",
+          "bytes": 1143203,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "第一版留档",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion/cen/attack.png",
+      "sha256": "48275f3bfbcdcf40ae502af6ddd08e424f265772fb3e81a5b1aa9d572881177f",
+      "bytes": 1159280,
+      "size": [
+        1254,
+        1254
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion/requests.json",
+      "promptKey": "cen/attack",
+      "inputs": [
+        {
+          "path": "assets/source/g3/cen.png",
+          "sha256": "6ab5d200c2fe6f71ff77ac14b155ce2be3555b97be626098f14d09bac67610a6",
+          "bytes": 1143203,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "第一版留档",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion/cen/dodge.png",
+      "sha256": "8d71936083a37ac6863ab12e9951f51b0ae8df80e32c3e7d9901c0fc05c5320c",
+      "bytes": 1128460,
+      "size": [
+        1254,
+        1254
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion/requests.json",
+      "promptKey": "cen/dodge",
+      "inputs": [
+        {
+          "path": "assets/source/g3/cen.png",
+          "sha256": "6ab5d200c2fe6f71ff77ac14b155ce2be3555b97be626098f14d09bac67610a6",
+          "bytes": 1143203,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "第一版留档",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion/cen/hurt.png",
+      "sha256": "09f894a90e15f6543f3a7a670756c438bf168cf0a6e9d0fdd1c67ca1afda0a86",
+      "bytes": 1339251,
+      "size": [
+        1254,
+        1254
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion/requests.json",
+      "promptKey": "cen/hurt",
+      "inputs": [
+        {
+          "path": "assets/source/g3/cen.png",
+          "sha256": "6ab5d200c2fe6f71ff77ac14b155ce2be3555b97be626098f14d09bac67610a6",
+          "bytes": 1143203,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "第一版留档",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion/cen/defeat.png",
+      "sha256": "fb079cb04ac61ed1eb8744f5214770f61814171c06736a940df115b076e93ddc",
+      "bytes": 1286985,
+      "size": [
+        1254,
+        1254
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion/requests.json",
+      "promptKey": "cen/defeat",
+      "inputs": [
+        {
+          "path": "assets/source/g3/cen.png",
+          "sha256": "6ab5d200c2fe6f71ff77ac14b155ce2be3555b97be626098f14d09bac67610a6",
+          "bytes": 1143203,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "第一版留档",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion/mingfan/idle.png",
+      "sha256": "1816410f91ddb7b600605e42e8a9e113a19a309ed81ba0009e3968f38c95b09f",
+      "bytes": 1830849,
+      "size": [
+        1254,
+        1254
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion/requests.json",
+      "promptKey": "mingfan/idle",
+      "inputs": [
+        {
+          "path": "assets/source/g3/mingfan.png",
+          "sha256": "7527016af896e27b9dce7ec8baf2f15bcfb190cd272f17ac30d1e3486559d989",
+          "bytes": 1678553,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "第一版留档",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion/mingfan/sweep.png",
+      "sha256": "bbb549f9fc57145f9a25f5a994dee69ccb31515b39ca440db7413eaf3f4d9c27",
+      "bytes": 1643811,
+      "size": [
+        1254,
+        1254
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion/requests.json",
+      "promptKey": "mingfan/sweep",
+      "inputs": [
+        {
+          "path": "assets/source/g3/mingfan.png",
+          "sha256": "7527016af896e27b9dce7ec8baf2f15bcfb190cd272f17ac30d1e3486559d989",
+          "bytes": 1678553,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "第一版留档",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion/mingfan/slam.png",
+      "sha256": "c9406d4997c1a84caa54fb490256f1d57fce84435986cf6d05cd527b681824a2",
+      "bytes": 1807640,
+      "size": [
+        1254,
+        1254
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion/requests.json",
+      "promptKey": "mingfan/slam",
+      "inputs": [
+        {
+          "path": "assets/source/g3/mingfan.png",
+          "sha256": "7527016af896e27b9dce7ec8baf2f15bcfb190cd272f17ac30d1e3486559d989",
+          "bytes": 1678553,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "第一版留档",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion/mingfan/gust.png",
+      "sha256": "bd1e15190c8fab08bc9df0d29ff4bd003b2f47c5c340e6aea781de0788568046",
+      "bytes": 1622825,
+      "size": [
+        1254,
+        1254
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion/requests.json",
+      "promptKey": "mingfan/gust",
+      "inputs": [
+        {
+          "path": "assets/source/g3/mingfan.png",
+          "sha256": "7527016af896e27b9dce7ec8baf2f15bcfb190cd272f17ac30d1e3486559d989",
+          "bytes": 1678553,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "第一版留档",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion/mingfan/struggle.png",
+      "sha256": "ae87595ab53dadc81d569f6385c6a3fb34c6e7aa1c8691093cc6b1365e1a04ec",
+      "bytes": 1856528,
+      "size": [
+        1254,
+        1254
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion/requests.json",
+      "promptKey": "mingfan/struggle",
+      "inputs": [
+        {
+          "path": "assets/source/g3/mingfan.png",
+          "sha256": "7527016af896e27b9dce7ec8baf2f15bcfb190cd272f17ac30d1e3486559d989",
+          "bytes": 1678553,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "第一版留档",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion/mingfan/release.png",
+      "sha256": "ed2aa93622116fe0752af912ad75c61748d11471c6a447c6fa37cd5dba6427d7",
+      "bytes": 1379155,
+      "size": [
+        1254,
+        1254
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion/requests.json",
+      "promptKey": "mingfan/release",
+      "inputs": [
+        {
+          "path": "assets/source/g3/mingfan.png",
+          "sha256": "7527016af896e27b9dce7ec8baf2f15bcfb190cd272f17ac30d1e3486559d989",
+          "bytes": 1678553,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "第一版留档",
+      "license": "生成服务条款和参考图使用许可待核实"
+    }
+  ],
+  "poseSheetsV2": [
+    {
+      "path": "assets/source/motion-v2/cen/run-a.png",
+      "sha256": "9133ba01553bbd3e124a26fee938b68345069eef43be418b1c97b70f459dfbee",
+      "bytes": 2226838,
+      "size": [
+        1536,
+        1024
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion-v2/requests.json",
+      "promptKey": "cen/run-a",
+      "inputs": [
+        {
+          "path": "assets/source/g3/cen.png",
+          "sha256": "6ab5d200c2fe6f71ff77ac14b155ce2be3555b97be626098f14d09bac67610a6",
+          "bytes": 1143203,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "用户已确认第二版动作",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion-v2/cen/run-b.png",
+      "sha256": "ec230f274ef08c9c4a6e2c6ea47b2a18a0e0d2b6219ec67ad6e4020a4379282f",
+      "bytes": 2176348,
+      "size": [
+        1536,
+        1024
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion-v2/requests.json",
+      "promptKey": "cen/run-b",
+      "inputs": [
+        {
+          "path": "assets/source/g3/cen.png",
+          "sha256": "6ab5d200c2fe6f71ff77ac14b155ce2be3555b97be626098f14d09bac67610a6",
+          "bytes": 1143203,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "用户已确认第二版动作",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion-v2/cen/attack.png",
+      "sha256": "118194d4074c1c9c45092fa25af6d665acb66ed8ed65224d1aaf35cf4fcb0290",
+      "bytes": 1327459,
+      "size": [
+        1254,
+        1254
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion-v2/requests.json",
+      "promptKey": "cen/attack",
+      "inputs": [
+        {
+          "path": "assets/source/g3/cen.png",
+          "sha256": "6ab5d200c2fe6f71ff77ac14b155ce2be3555b97be626098f14d09bac67610a6",
+          "bytes": 1143203,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "用户已确认第二版动作",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion-v2/cen/dodge.png",
+      "sha256": "aa5e96ac354ebeeec4e3cdffb6f3d8ee3bdd425a97a2a03b8c0b8b07aa4cbbba",
+      "bytes": 1279001,
+      "size": [
+        1254,
+        1254
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion-v2/requests.json",
+      "promptKey": "cen/dodge",
+      "inputs": [
+        {
+          "path": "assets/source/g3/cen.png",
+          "sha256": "6ab5d200c2fe6f71ff77ac14b155ce2be3555b97be626098f14d09bac67610a6",
+          "bytes": 1143203,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "用户已确认第二版动作",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion-v2/mingfan/master.png",
+      "sha256": "4da01d3fcc259affee42206c722214ebd4d3474371c44ee69f526080d32a76da",
+      "bytes": 1549410,
+      "size": [
+        1254,
+        1254
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion-v2/requests.json",
+      "promptKey": "mingfan/master",
+      "inputs": [
+        {
+          "path": "assets/source/g3/mingfan.png",
+          "sha256": "7527016af896e27b9dce7ec8baf2f15bcfb190cd272f17ac30d1e3486559d989",
+          "bytes": 1678553,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "用户已确认第二版动作",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion-v2/mingfan/idle.png",
+      "sha256": "046ce48fd7cb1b50b17679cae725d981206d6acfabf46354d1d245c8ea9aaaad",
+      "bytes": 1738599,
+      "size": [
+        1254,
+        1254
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion-v2/requests.json",
+      "promptKey": "mingfan/idle",
+      "inputs": [
+        {
+          "path": "assets/source/motion/mingfan/idle.png",
+          "sha256": "1816410f91ddb7b600605e42e8a9e113a19a309ed81ba0009e3968f38c95b09f",
+          "bytes": 1830849,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "用户已确认第二版动作",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion-v2/mingfan/struggle.png",
+      "sha256": "63fb156991268704ddd9f889235767d0941980486bc05c1e7f907f043e9fbb97",
+      "bytes": 1820013,
+      "size": [
+        1254,
+        1254
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion-v2/requests.json",
+      "promptKey": "mingfan/struggle",
+      "inputs": [
+        {
+          "path": "assets/source/motion/mingfan/struggle.png",
+          "sha256": "ae87595ab53dadc81d569f6385c6a3fb34c6e7aa1c8691093cc6b1365e1a04ec",
+          "bytes": 1856528,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "用户已确认第二版动作",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion-v2/mingfan/sweep.png",
+      "sha256": "89cd30793e5972bc97322b46e927ecf258b29fc61536ca0f1796e43d4ce04703",
+      "bytes": 1558368,
+      "size": [
+        1254,
+        1254
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion-v2/requests.json",
+      "promptKey": "mingfan/sweep",
+      "inputs": [
+        {
+          "path": "assets/source/motion/mingfan/sweep.png",
+          "sha256": "bbb549f9fc57145f9a25f5a994dee69ccb31515b39ca440db7413eaf3f4d9c27",
+          "bytes": 1643811,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "用户已确认第二版动作",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion-v2/mingfan/slam.png",
+      "sha256": "5e3e666ca8df9d5b7e84ea0f05208fe5808c233f40632406a3dd7961d6376dc1",
+      "bytes": 1784421,
+      "size": [
+        1254,
+        1254
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion-v2/requests.json",
+      "promptKey": "mingfan/slam",
+      "inputs": [
+        {
+          "path": "assets/source/motion/mingfan/slam.png",
+          "sha256": "c9406d4997c1a84caa54fb490256f1d57fce84435986cf6d05cd527b681824a2",
+          "bytes": 1807640,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "用户已确认第二版动作",
+      "license": "生成服务条款和参考图使用许可待核实"
+    },
+    {
+      "path": "assets/source/motion-v2/mingfan/gust.png",
+      "sha256": "13df52c70fa872d7d721d98076fb48efea0b79d59a84a86b953f83133da63aac",
+      "bytes": 1553583,
+      "size": [
+        1254,
+        1254
+      ],
+      "art_source": "host_image",
+      "model": null,
+      "estimateUsd": null,
+      "promptFile": "assets/source/motion-v2/requests.json",
+      "promptKey": "mingfan/gust",
+      "inputs": [
+        {
+          "path": "assets/source/motion/mingfan/gust.png",
+          "sha256": "bd1e15190c8fab08bc9df0d29ff4bd003b2f47c5c340e6aea781de0788568046",
+          "bytes": 1622825,
+          "size": [
+            1254,
+            1254
+          ]
+        }
+      ],
+      "review": "用户已确认第二版动作",
+      "license": "生成服务条款和参考图使用许可待核实"
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "path": "assets/runtime/motion/cen/attack/0.webp",
+      "sha256": "ddaa796d42287b8fffa60566c8e614fb4c01271983a7187b2d3c66ab73e3df63",
+      "bytes": 27492,
+      "size": [
+        252,
+        158
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/attack/1.webp",
+      "sha256": "c16b290b49c7121d5075e7d50b65e06f8586d0feff6a367f833001e4be6410f2",
+      "bytes": 26660,
+      "size": [
+        252,
+        158
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/attack/2.webp",
+      "sha256": "a62cc5a0d3155138b7e08d4d5ad8712e1459a816b759490dc107faa5218c10f5",
+      "bytes": 26546,
+      "size": [
+        252,
+        158
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/attack/3.webp",
+      "sha256": "9fc818974a44eddc8c176a4510ebb757089ff12133f5f1f5e73c089cc14dd108",
+      "bytes": 27938,
+      "size": [
+        252,
+        158
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/attack/4.webp",
+      "sha256": "cbcff87cc297d9bea7da6c03d63c37e8f14933d85f4367213764d8d05c46fb36",
+      "bytes": 28616,
+      "size": [
+        252,
+        158
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/attack/5.webp",
+      "sha256": "c1429ac2812a5382879a27005c1df610279fa4ebdeda8f352f262c0cf900d806",
+      "bytes": 26730,
+      "size": [
+        252,
+        158
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/attack/6.webp",
+      "sha256": "7cef9cba5db1f1b38b7ded5c2de6f0f6bd02f3360a2b2a3688d17645b30f7990",
+      "bytes": 31520,
+      "size": [
+        252,
+        158
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/attack/7.webp",
+      "sha256": "e7443d4cbdde7905fa04fd449137a1e6708e9681af4d5807b91d2a87ab4ab765",
+      "bytes": 29946,
+      "size": [
+        252,
+        158
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/attack/8.webp",
+      "sha256": "3a98acd7f0d8686658fd29d09275df155409773d7806dc39c477f760a4133968",
+      "bytes": 31054,
+      "size": [
+        252,
+        158
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/attack/clip.json",
+      "sha256": "d6a5f9404a171058b5d8c699714a2fe6ba2164005df3b96c30d431d791a057db",
+      "bytes": 4340
+    },
+    {
+      "path": "assets/runtime/motion/cen/defeat/0.webp",
+      "sha256": "764e24a4bdb1d7a963a5ed81312761c381a866c94b7a7d0b6da789e724699db2",
+      "bytes": 27538,
+      "size": [
+        161,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/defeat/1.webp",
+      "sha256": "6b715273ad42061134e4c7e6fea485e89ce5e599d9e0a576007be8a58a470057",
+      "bytes": 25120,
+      "size": [
+        161,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/defeat/2.webp",
+      "sha256": "8ea67168937e94ed939fa0fce1fee5525ca0575189617547a6ccd224d6e3cdcc",
+      "bytes": 21938,
+      "size": [
+        161,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/defeat/3.webp",
+      "sha256": "559d5bf81c4c1ab34419970bbb705940b352bbba179569c6911252fe1aa9d97e",
+      "bytes": 21076,
+      "size": [
+        161,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/defeat/4.webp",
+      "sha256": "0812efc3c5e26dd062a5787fdfb54a303ae7a1c898c484b0d6ad60016c5ad032",
+      "bytes": 20204,
+      "size": [
+        161,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/defeat/clip.json",
+      "sha256": "cf995139fd906054cb3f1dc9e4d3e760a15f9e63d1737276219694c37843f161",
+      "bytes": 2268
+    },
+    {
+      "path": "assets/runtime/motion/cen/dodge/0.webp",
+      "sha256": "0954ba13fa4b222e05e150e0f4e7fdd459995721d5963ff396260e67266e793b",
+      "bytes": 27526,
+      "size": [
+        219,
+        146
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/dodge/1.webp",
+      "sha256": "74a38f35107ed133dc9e2eccecd5d1df4f8c4a3969bf1d3e55507dd774bfd4d9",
+      "bytes": 26208,
+      "size": [
+        219,
+        146
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/dodge/2.webp",
+      "sha256": "170a6a9ec76db15d316f06d0178e0af61bd8143403aab56c1e0d18b30aa5d584",
+      "bytes": 23838,
+      "size": [
+        219,
+        146
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/dodge/3.webp",
+      "sha256": "91bb42ce7cafcdf473d7b5d2cf9a4a7a8965f7b36d4717a895c6889252d9e5ed",
+      "bytes": 25458,
+      "size": [
+        219,
+        146
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/dodge/4.webp",
+      "sha256": "0ec422803b65f65d287cba17172410057340a5bfeae6b400d224be93dc63af3e",
+      "bytes": 27760,
+      "size": [
+        219,
+        146
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/dodge/5.webp",
+      "sha256": "75f0e3e27592850d59e42d1d09aae5c019d20a0d678a89e6e863c8b74240c94d",
+      "bytes": 26044,
+      "size": [
+        219,
+        146
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/dodge/6.webp",
+      "sha256": "14b8c33d4f464f4a7b9e614cbcd2da1b99fc6c86f98a657403d5256b6d470656",
+      "bytes": 29820,
+      "size": [
+        219,
+        146
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/dodge/7.webp",
+      "sha256": "70e61d0409fc51aea44ccdee51666e124b16a0ea962718c163a1fb6d8574e22d",
+      "bytes": 26902,
+      "size": [
+        219,
+        146
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/dodge/8.webp",
+      "sha256": "28cf2da343013d346668105855ac50b1f3df2bcdb07cc430b68f2045db728dc9",
+      "bytes": 28324,
+      "size": [
+        219,
+        146
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/dodge/clip.json",
+      "sha256": "35ad746035d5396554e4ce1e58e74f072ff3f8b51836ea6e7089554c034fa525",
+      "bytes": 4356
+    },
+    {
+      "path": "assets/runtime/motion/cen/hurt/0.webp",
+      "sha256": "1fbcbb342c50d508e3c2c8d51136627823d19f47a73641244ba3c40341c9a2f5",
+      "bytes": 27596,
+      "size": [
+        179,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/hurt/1.webp",
+      "sha256": "6c53e5f2d02f37fb59edcd7402fb5b7162f0120369479767e8fb27751afa9a26",
+      "bytes": 24600,
+      "size": [
+        179,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/hurt/2.webp",
+      "sha256": "3736a6bda7a4d6631a3395bb0ee2b805bdd2f10f961612470684b06e0f8f4f39",
+      "bytes": 26360,
+      "size": [
+        179,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/hurt/3.webp",
+      "sha256": "b8ecb55cec42eb85b2166ca779b7cd7696fe2435165c4dbd8a46764d54d4baee",
+      "bytes": 24444,
+      "size": [
+        179,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/hurt/4.webp",
+      "sha256": "ce5a094de776ab3dfad0afa4cccbc14b5c188a7c68327304df6a095ce4183c11",
+      "bytes": 27212,
+      "size": [
+        179,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/hurt/clip.json",
+      "sha256": "ab44c1d76587e97882b2c1c39ea360ff8cffeb2ef1b707b7bbec356c5ad574bc",
+      "bytes": 2231
+    },
+    {
+      "path": "assets/runtime/motion/cen/idle/0.webp",
+      "sha256": "764e24a4bdb1d7a963a5ed81312761c381a866c94b7a7d0b6da789e724699db2",
+      "bytes": 27538,
+      "size": [
+        161,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/idle/1.webp",
+      "sha256": "2e81a7bae2233fab746625d7cafc8e300adeeae61f222207ca31e190bab0322c",
+      "bytes": 24678,
+      "size": [
+        161,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/idle/2.webp",
+      "sha256": "2fd66957778090563c903997b84c91ab1640f1b1cf7a6371e93d0aa1ada90543",
+      "bytes": 24096,
+      "size": [
+        161,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/idle/3.webp",
+      "sha256": "3c28ad2e0217fdc9320331961df04280fd4908b048073f160937392c9c235e00",
+      "bytes": 25244,
+      "size": [
+        161,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/idle/4.webp",
+      "sha256": "f4e02f0ef4bf21a3adadfbbf2ee25e7e898e61dcae2bd9bd3007a53439c06f99",
+      "bytes": 25456,
+      "size": [
+        161,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/idle/clip.json",
+      "sha256": "9cdb0ae158a83180aa216d30a691b6acb671921b08036b3bac6549d2fc893a57",
+      "bytes": 1959
+    },
+    {
+      "path": "assets/runtime/motion/cen/run/1.webp",
+      "sha256": "b8355a7a0ac1f839d08402176050d09b68ce22ed000a7848e84140e758326cf4",
+      "bytes": 26632,
+      "size": [
+        160,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/run/10.webp",
+      "sha256": "5fa6e05a4a29e9c29519532d90a698ac910941f1a46c9e641cd0422024472632",
+      "bytes": 21752,
+      "size": [
+        160,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/run/11.webp",
+      "sha256": "732efe61d4abc7370c5fe2950da6559138bedcb2afcb53a13efa60eb6be92d52",
+      "bytes": 22656,
+      "size": [
+        160,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/run/12.webp",
+      "sha256": "070dbefd13dabd3a84f37bdc96fd660be7d0d45ab2a5cae1a7028afd73377551",
+      "bytes": 23426,
+      "size": [
+        160,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/run/2.webp",
+      "sha256": "e914ea4c7696be041062cb041edd93624aedbc819d05e2845fb056e16bb566bd",
+      "bytes": 25160,
+      "size": [
+        160,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/run/3.webp",
+      "sha256": "9a235378f68423e76eae1a1784616268f9a414f052a35fe270378c7d2ebfca11",
+      "bytes": 23510,
+      "size": [
+        160,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/run/4.webp",
+      "sha256": "34458332635783330bff98731b66cf8d8e9c5dc5674d7f7cee985479622ce03c",
+      "bytes": 24000,
+      "size": [
+        160,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/run/5.webp",
+      "sha256": "84adbf7765bfe5a908009df0d5eceba11c4c91117822a0558d3d00b599a89204",
+      "bytes": 24976,
+      "size": [
+        160,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/run/6.webp",
+      "sha256": "30bd7390abc965583543ac89c183946f8059d09fdecabc11b76fcb07822a4092",
+      "bytes": 24854,
+      "size": [
+        160,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/run/7.webp",
+      "sha256": "2db921ed5c40c120d65e38971d862e82e57924b3d9dd44792015aa2eb89ed9b9",
+      "bytes": 24846,
+      "size": [
+        160,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/run/8.webp",
+      "sha256": "c5a233f7c25cd498beda281757bdc9328868ffc0423599f14970e85a555e375a",
+      "bytes": 23540,
+      "size": [
+        160,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/run/9.webp",
+      "sha256": "6039bba2124711a888df42fa17e4ab4f3626cef0b9138e802474107aac0a407c",
+      "bytes": 22316,
+      "size": [
+        160,
+        144
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/cen/run/clip.json",
+      "sha256": "88d9131b3a4373f1948f9e832954ccacef3d65baddecdc52c1426de8b2a7482d",
+      "bytes": 5131
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/gust/0.webp",
+      "sha256": "d829f0374a91b7787a57c006074da434f781e7a3db193d8ab56089f00e19be8f",
+      "bytes": 563796,
+      "size": [
+        887,
+        744
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/gust/1.webp",
+      "sha256": "d9c0e869e9983b7c10de74e0a661ccefbd4752a5f3ed799cd9d2cf5dc565eceb",
+      "bytes": 482782,
+      "size": [
+        887,
+        744
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/gust/2.webp",
+      "sha256": "914e9913f6e7b49b09bac874be84865caa4b67de0b0a8c1744d1e8103e6e5ed6",
+      "bytes": 357568,
+      "size": [
+        887,
+        744
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/gust/3.webp",
+      "sha256": "80eb42c691bb0f0ef207a24e2427102bb90f5ac8b1d7efb5590a09980fe3a060",
+      "bytes": 329322,
+      "size": [
+        887,
+        744
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/gust/4.webp",
+      "sha256": "742d19e9639e9a9073718d507cedbcdc29595f2b9f1adeda807801ce15afc103",
+      "bytes": 491474,
+      "size": [
+        887,
+        744
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/gust/clip.json",
+      "sha256": "e2b8a9732d14aeda15a1242d10dd79759e14cb58040b00bf41c709be9f61e748",
+      "bytes": 2308
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/idle/0.webp",
+      "sha256": "f07dc917c878fd998cb399cc24826a19628a537953340763491ff7194a67e65e",
+      "bytes": 558576,
+      "size": [
+        805,
+        721
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/idle/1.webp",
+      "sha256": "c3741a659c99700cbf64e75d686878165a927652c682f22f54249e817afb55ac",
+      "bytes": 486198,
+      "size": [
+        805,
+        721
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/idle/2.webp",
+      "sha256": "d90775597f67556ce7037d6350df9925602762b9fb4efe91eea62de39779eb39",
+      "bytes": 460650,
+      "size": [
+        805,
+        721
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/idle/3.webp",
+      "sha256": "c1e255c3ad7bc559f36b5b14068f6a822a8aab1d54587d9f6b2edd699c38f004",
+      "bytes": 487398,
+      "size": [
+        805,
+        721
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/idle/4.webp",
+      "sha256": "fd15a3a85b88b24f629ae4ef0fbed00261efd77c4a02e5df4490bde1e15eb702",
+      "bytes": 525718,
+      "size": [
+        805,
+        721
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/idle/clip.json",
+      "sha256": "89afe2a5ed027647d4f55a86f8daea19ffbb68adb7fa7341466c3e7b7a7ff400",
+      "bytes": 2232
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/release/1.webp",
+      "sha256": "d4a49190a8f8dcdc9ed6262e150d03b3ebe89401d4f5e99f866c9e4deec7ceb2",
+      "bytes": 299396,
+      "size": [
+        853,
+        772
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/release/2.webp",
+      "sha256": "b20780c792a7a892bb517a74957ecbcb2960baf0890f6136a55f49eeb8ce9eae",
+      "bytes": 497472,
+      "size": [
+        853,
+        772
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/release/3.webp",
+      "sha256": "fb825adc89649007c296839e5606adb9a47119e3d23617df931b1762a17115e9",
+      "bytes": 377478,
+      "size": [
+        853,
+        772
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/release/4.webp",
+      "sha256": "d52c1557c981ce229505e488c3ca08dd549bce4365bca703511531f20d481c72",
+      "bytes": 452898,
+      "size": [
+        853,
+        772
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/release/clip.json",
+      "sha256": "04a94fa345d4cf6e4264411a9568ec6c926c01a5306dc257a191bbdd30e4ee86",
+      "bytes": 1829
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/slam/0.webp",
+      "sha256": "3dde5eb66a6e7fb18b4198d58a62e6800510a522fe1dd05f1a7c5a1441b9586f",
+      "bytes": 559054,
+      "size": [
+        841,
+        769
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/slam/1.webp",
+      "sha256": "c3e2bf6202446f9b26ec655fa3b50384a7f26c8f0b26e37c3c6837a1ff22272f",
+      "bytes": 433458,
+      "size": [
+        841,
+        769
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/slam/2.webp",
+      "sha256": "3c2226008791bc956dbeeda123564ae9764c79c213e1f4b8f9870ad4d6d2dd39",
+      "bytes": 490260,
+      "size": [
+        841,
+        769
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/slam/3.webp",
+      "sha256": "0da9e02d73f0c68e267dccedd5374f3fe14b45ec61d8bb77f5f9184e568e3dea",
+      "bytes": 394620,
+      "size": [
+        841,
+        769
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/slam/4.webp",
+      "sha256": "8d5279d3aadbd2cb0139137f22f3a7b3aceb3f6b950c83a85211c2addd2120fd",
+      "bytes": 495704,
+      "size": [
+        841,
+        769
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/slam/clip.json",
+      "sha256": "6282112e0cc5a0b8edcdb0e28964e2123d4970dbc352af32177677cc7beb0e92",
+      "bytes": 2306
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/struggle/0.webp",
+      "sha256": "0da00dd450d636db544f9309ad2b5f65ecaf358a6d1dd84825c8d21f3011b557",
+      "bytes": 559468,
+      "size": [
+        813,
+        723
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/struggle/1.webp",
+      "sha256": "6c8c79fb32c434e8d0d9762c706bce8348e65a4c7a7a97c9832251cb7027b534",
+      "bytes": 475310,
+      "size": [
+        813,
+        723
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/struggle/2.webp",
+      "sha256": "c34f2179fcab9d043bc975342306c8af6b256436c67e1700a62fcc98ecfe6063",
+      "bytes": 434638,
+      "size": [
+        813,
+        723
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/struggle/3.webp",
+      "sha256": "7b2a0d78d929012d2c9e91f3cb4f7110514029b0a14d14c5f3b1c602eeff7e72",
+      "bytes": 457700,
+      "size": [
+        813,
+        723
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/struggle/4.webp",
+      "sha256": "6ea5e642138e181d72e3378f777da87725bcf3785203fccfb844b2bde47395b4",
+      "bytes": 474990,
+      "size": [
+        813,
+        723
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/struggle/clip.json",
+      "sha256": "ea096623f64690832fb2717321bfcca67753a975fb35a3a43bc97a53608114a1",
+      "bytes": 2035
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/sweep/0.webp",
+      "sha256": "4e011970bda9bc67d4a623f71a5f4485c8e26fdfcfbe4f5bd4ac6d582a0590b6",
+      "bytes": 565798,
+      "size": [
+        946,
+        729
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/sweep/1.webp",
+      "sha256": "d41a218da786c3742deeeb10682193f36fd31b57b1de529a687f624d94347efb",
+      "bytes": 488800,
+      "size": [
+        946,
+        729
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/sweep/2.webp",
+      "sha256": "034cda97c799b5a54796d362a70890d4f3266e1bdeb47ab2b3d204c2996a9d70",
+      "bytes": 533786,
+      "size": [
+        946,
+        729
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/sweep/3.webp",
+      "sha256": "0b3716c1f3ea8c8b9fa977dc6559c0cd030f73198d4356be226464c63e55aab4",
+      "bytes": 515636,
+      "size": [
+        946,
+        729
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/sweep/4.webp",
+      "sha256": "5a6d901c89bccbf59ea65d78d54c32bcfa7db922f2a840d60a2ed5162be31fb2",
+      "bytes": 531558,
+      "size": [
+        946,
+        729
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan/sweep/clip.json",
+      "sha256": "dc5fb100a44bb33421440e0cadad1551c9de11035e5802e3976b827d5b75d5a2",
+      "bytes": 2310
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/break/0.webp",
+      "sha256": "f8277eab75339cc17277845e5540ae89a455cb81ce9639819af003180d834428",
+      "bytes": 559364,
+      "size": [
+        813,
+        724
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/break/1.webp",
+      "sha256": "cec9a7eb3eca7aea72ec1f29955d3003f76c33ea6ae4d5b2cfedeccc23a51422",
+      "bytes": 548314,
+      "size": [
+        813,
+        724
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/break/2.webp",
+      "sha256": "050d4467e6ee0306f21f271a8687c11b416bcc97c8be18e1c4162499846c2477",
+      "bytes": 466760,
+      "size": [
+        813,
+        724
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/break/3.webp",
+      "sha256": "b55fb9d8010945ffbb2a812942f8aead3c84473a900aa622d72cb37729d81c81",
+      "bytes": 428234,
+      "size": [
+        813,
+        724
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/break/4.webp",
+      "sha256": "e4aeb570b79191fd41eb88c4d6045a0a49817301b8d1e72e56350616f87c16c4",
+      "bytes": 449810,
+      "size": [
+        813,
+        724
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/break/5.webp",
+      "sha256": "6ffa47b2d394d56f19b55b06c7966130c9ba4db5073a569d8264a2db0991b720",
+      "bytes": 468302,
+      "size": [
+        813,
+        724
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/break/clip.json",
+      "sha256": "cb856aafcafbef3300b88ffea26d09f3c32f50363794e56af8e779466876af0d",
+      "bytes": 2216
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/gust/0.webp",
+      "sha256": "593dbef00770dc48454e7b7db184e1f94dd913b745d6ec5aa304c60f585c45de",
+      "bytes": 552092,
+      "size": [
+        887,
+        744
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/gust/1.webp",
+      "sha256": "929876f930f53121cc381688cce12470f70677edea5110ba0c8def0f688d2b08",
+      "bytes": 468648,
+      "size": [
+        887,
+        744
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/gust/2.webp",
+      "sha256": "aec658033ffd5be096063acf5700dbaa1504ae061cc10d3eadc3306ce72358bd",
+      "bytes": 351790,
+      "size": [
+        887,
+        744
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/gust/3.webp",
+      "sha256": "8e7c19ee86ceb2c6097d355644af1730d7c2f36ebf885e018dd01b2c3dce79e6",
+      "bytes": 322476,
+      "size": [
+        887,
+        744
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/gust/4.webp",
+      "sha256": "c4d0f2e84a16b21a9cc4fb907932de75f92dbd65173582ba4ccdd03f017ba9d4",
+      "bytes": 480414,
+      "size": [
+        887,
+        744
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/gust/clip.json",
+      "sha256": "6d287a59acc5b3784d6b85cc0f01f0a3a39fbfc9aaeb7ea8992c383e886dc537",
+      "bytes": 2926
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/idle/0.webp",
+      "sha256": "a42ff89b153f4231cef2ea0aaaa37b25e90f16fa23a4a165a146ff6f100ca0d3",
+      "bytes": 547768,
+      "size": [
+        805,
+        721
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/idle/1.webp",
+      "sha256": "6913baa45e01877ef2dd17052a0f3c9f4ec20bde744a451310d0ab250d32df8f",
+      "bytes": 474448,
+      "size": [
+        805,
+        721
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/idle/2.webp",
+      "sha256": "2ae8299a387bde48aeff304f5ef8c54d5b5b4cbb1a6a9cb0483123559f124346",
+      "bytes": 448982,
+      "size": [
+        805,
+        721
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/idle/3.webp",
+      "sha256": "c1cf38cb7b70b5ed8ba33d64e8159fd7031df24e7c6dba371c9adf092c6e5434",
+      "bytes": 474810,
+      "size": [
+        805,
+        721
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/idle/4.webp",
+      "sha256": "76919ecfc289f347b6e64bf0aac2ab5e5ecd662bdc5aa3f134a9aaab3a172e4d",
+      "bytes": 514998,
+      "size": [
+        805,
+        721
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/idle/clip.json",
+      "sha256": "8f3c90e2f6feeea95b1013be8ab72c3dd6bf227b751cd0f2a732319ea0c63c08",
+      "bytes": 2850
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/slam/0.webp",
+      "sha256": "20653c8c5362068d74306e396003c0bdc0ca2195b300df1fe1859c5eaa06451d",
+      "bytes": 548420,
+      "size": [
+        841,
+        769
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/slam/1.webp",
+      "sha256": "df2951bd0c4d209ee2459692d699b97c4497868dfd5977879ef1b629f16b1fdb",
+      "bytes": 424906,
+      "size": [
+        841,
+        769
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/slam/2.webp",
+      "sha256": "a3c4f6d615d5171e6047c11709434c276a5c07514f4adf881bfb10e5f22ad592",
+      "bytes": 482824,
+      "size": [
+        841,
+        769
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/slam/3.webp",
+      "sha256": "70e0bd4d52373c7567deaeb7e39cde921842575e6710130bd9b04d7eaab1f125",
+      "bytes": 387980,
+      "size": [
+        841,
+        769
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/slam/4.webp",
+      "sha256": "038e313d23fde3759a6407a9228fa73f784521e1000e463cbd726f3220286831",
+      "bytes": 488174,
+      "size": [
+        841,
+        769
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/slam/clip.json",
+      "sha256": "7d776600d796e50ac21494c95bdde9d0fba38e5d0e98455194aad90e44906251",
+      "bytes": 2924
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/struggle/0.webp",
+      "sha256": "d2fdab0e97c8d5941e2d2ff35bc3854a1ada729774e41ab0dfa637a4b070b5b3",
+      "bytes": 542478,
+      "size": [
+        813,
+        723
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/struggle/1.webp",
+      "sha256": "da260588303246ec4879e3090c173eed9fb531e09aedbd044ae6795926709569",
+      "bytes": 466488,
+      "size": [
+        813,
+        723
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/struggle/2.webp",
+      "sha256": "e9dd709ffc50a978f1462cff6193854ecb3d59855382c09bf85f63c992920e4f",
+      "bytes": 428214,
+      "size": [
+        813,
+        723
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/struggle/3.webp",
+      "sha256": "dd41f01304c7a44cc89ba831a7a62c4cc9c0f37412d1f9ee3eeb5b127031d9f2",
+      "bytes": 449156,
+      "size": [
+        813,
+        723
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/struggle/4.webp",
+      "sha256": "d1b68ab64a510f88dc372e64a9a850b3f900d16880c5d4ced81c49ee4c33cc28",
+      "bytes": 468612,
+      "size": [
+        813,
+        723
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-left-broken/struggle/clip.json",
+      "sha256": "8372aa376c2d2414f5cd97b847328ad0b9f59741bf470f860105c879644ee1af",
+      "bytes": 2661
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/break/0.webp",
+      "sha256": "f8277eab75339cc17277845e5540ae89a455cb81ce9639819af003180d834428",
+      "bytes": 559364,
+      "size": [
+        813,
+        724
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/break/1.webp",
+      "sha256": "9eed81886a8c1f1d5c2a48af1725ec037ed8165c0bd752131ef010261bc67e99",
+      "bytes": 545244,
+      "size": [
+        813,
+        724
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/break/2.webp",
+      "sha256": "0294c3ba5c9ab1eb5f698e87f12ca382fcd0b2bf80eacd37ad1801cf7724f0ca",
+      "bytes": 463794,
+      "size": [
+        813,
+        724
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/break/3.webp",
+      "sha256": "331cc01b838df94e8a315e270917f83a6ba1054359c2389e11936c8d3b3a3402",
+      "bytes": 428048,
+      "size": [
+        813,
+        724
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/break/4.webp",
+      "sha256": "a1e902395613f0e676c7c2b43de34cf50cff7913bf32cd3424af5bc62d10be58",
+      "bytes": 449086,
+      "size": [
+        813,
+        724
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/break/5.webp",
+      "sha256": "de67354397aa48d73d393ff7a2c64629a61f46663459a5db3085a7a3a8d709e7",
+      "bytes": 464690,
+      "size": [
+        813,
+        724
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/break/clip.json",
+      "sha256": "273af9ac96e5fed80b574a6fc5caec27072435b371eb22783422bcf9aa951066",
+      "bytes": 2217
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/gust/0.webp",
+      "sha256": "2a88fa8350692b9ead60405fb2d71da1e898a8ecb41ede5c3ad6f6e98f57fbfb",
+      "bytes": 550948,
+      "size": [
+        887,
+        744
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/gust/1.webp",
+      "sha256": "ebfb6968993b8d8d9974e19ee0a0bf90aa24524fd838ec08b5e950fd15976f29",
+      "bytes": 472404,
+      "size": [
+        887,
+        744
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/gust/2.webp",
+      "sha256": "935a48cc2a793a721618ed71340cc0b478304d3a0a6b408d6d58d3b19b0942c3",
+      "bytes": 350046,
+      "size": [
+        887,
+        744
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/gust/3.webp",
+      "sha256": "cde7c61d99d49fec5541b4855b8ad10bbaa521ae78e00ba66f9c3f0e6b9bc83e",
+      "bytes": 321548,
+      "size": [
+        887,
+        744
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/gust/4.webp",
+      "sha256": "220a76c84ea02dac8f0b41e6555c16bb46c954c913327375c46602f318626620",
+      "bytes": 481474,
+      "size": [
+        887,
+        744
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/gust/clip.json",
+      "sha256": "b14faf5e45c7ca4442504b021cf4ac90c35fd00f743476c04c5babfa1f877bd8",
+      "bytes": 2926
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/idle/0.webp",
+      "sha256": "9871ca9ff5e1aa473d051efd1566590d9647fe3a6247e0ff8330b7cf02504b60",
+      "bytes": 545378,
+      "size": [
+        805,
+        721
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/idle/1.webp",
+      "sha256": "76fe964b4ce8cef7364bdd11bc7b3d490a947919be01f2469b35e5007ca847f9",
+      "bytes": 471518,
+      "size": [
+        805,
+        721
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/idle/2.webp",
+      "sha256": "e127c2d6b165b135da2ba6ace18f7c09cf408e665d1fbac1305d9e6cc4a3d4a9",
+      "bytes": 446594,
+      "size": [
+        805,
+        721
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/idle/3.webp",
+      "sha256": "66a446e5beb07344ee00466f1e2ddb0dc69cf1da3c6d0c35e6633dc4e5812b66",
+      "bytes": 473072,
+      "size": [
+        805,
+        721
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/idle/4.webp",
+      "sha256": "6c00d754e5cb5fe8435cd0aa1ef3f7c8a64c15ab4ecce17d01e2f6eaddbab6ce",
+      "bytes": 511318,
+      "size": [
+        805,
+        721
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/idle/clip.json",
+      "sha256": "44ded94358150efeea79517b010c70a68aa81d333fa4cfe976fa6e1a705e18d8",
+      "bytes": 2850
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/struggle/0.webp",
+      "sha256": "2e06e2aee6fda950296917a4cd6583f2559913e10b9aab5916360f2481e9b0a3",
+      "bytes": 545574,
+      "size": [
+        813,
+        723
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/struggle/1.webp",
+      "sha256": "f4c2bceb3f81a9c6696a70f8ac113530dcc832dc9777e59a1f7ab55b2257c0cf",
+      "bytes": 463684,
+      "size": [
+        813,
+        723
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/struggle/2.webp",
+      "sha256": "40985f2c07fe2a907c39d6e511a963033540011e81a41dbe37ea384705e464b5",
+      "bytes": 427738,
+      "size": [
+        813,
+        723
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/struggle/3.webp",
+      "sha256": "3f003ba960ee1d1a4a7bf973a2e600a7763d20546d5fab38eb9bc6e3e38cc840",
+      "bytes": 448968,
+      "size": [
+        813,
+        723
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/struggle/4.webp",
+      "sha256": "6c9a71da0d082feb4642afcf846e289c314ccc3c8b4b178b76abc84d4e7087e8",
+      "bytes": 464826,
+      "size": [
+        813,
+        723
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/struggle/clip.json",
+      "sha256": "85e137bea835ef6522b5f74af44ed11ba5414a9a58cdd201ea85fca9aeaf1527",
+      "bytes": 2661
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/sweep/0.webp",
+      "sha256": "19d1a9b77b784b9a7e4794120a6e4359aba68a8506039bbb66a979782f56887b",
+      "bytes": 551496,
+      "size": [
+        946,
+        729
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/sweep/1.webp",
+      "sha256": "a72c1703d9dec65866773345063035a2cfa7cda46ce3953f5947984f8a527b92",
+      "bytes": 477670,
+      "size": [
+        946,
+        729
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/sweep/2.webp",
+      "sha256": "8d19bf22d26c33f4b5e1c1a415efe89aae69aeb5c04e575fd5a142af4ead974d",
+      "bytes": 523314,
+      "size": [
+        946,
+        729
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/sweep/3.webp",
+      "sha256": "f541879c2baf31f0d365747447955281978b76dd3a8206dadd965eddceab1aad",
+      "bytes": 503620,
+      "size": [
+        946,
+        729
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/sweep/4.webp",
+      "sha256": "0e87cb6de2e194fc3df790148817504da3b35a984d09f45bf6c5ac567a26e761",
+      "bytes": 519842,
+      "size": [
+        946,
+        729
+      ]
+    },
+    {
+      "path": "assets/runtime/motion/mingfan-right-broken/sweep/clip.json",
+      "sha256": "89857fff5c7381f00d8804bb402772dc12dc8df12eec7aaf68de62864eea5cec",
+      "bytes": 2930
+    }
+  ],
+  "processing": "scripts/pack_motion.py 读取 scripts/motion.json，清理透明杂点，统一缩放并导出 WebP 和 clip.json",
+  "approval": {
+    "commit": "1905e96ef097b6058e7363c1e5aee008c7f6ca8f",
+    "fingerprint": "37ecee6e169ccf256c27953d93d9dc8bffe8f6bb5f28fd38ee9de295d1bb6000",
+    "matchesCurrent": true
+  },
+  "status": "第二版动作已定稿"
+}

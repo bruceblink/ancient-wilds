@@ -1,0 +1,37 @@
+{
+  "schema": "generate2dsprite.master_run.v1",
+  "tool": {
+    "name": "master_still",
+    "version": "1.0.2"
+  },
+  "command": "prompt",
+  "created": "2026-12-27T10:12:55.845Z",
+  "name": "cen",
+  "class": "hero",
+  "finish": "hd",
+  "facing": "right",
+  "key": "#FF00FF",
+  "prompt": {
+    "path": "prompt.txt",
+    "sha256": "f3c4e68d274171782d08ea36c1e3d2366784dcbe82c4f8e9ceb1704b78ed4115",
+    "bytes": 1696
+  },
+  "spec": {
+    "path": "spec.json",
+    "sha256": "83c03cb982d0b4ab15936fc6872cfb50f43137ab9ff325a26c0083126ceeea35",
+    "bytes": 811
+  },
+  "references": [
+    {
+      "role": "identity",
+      "ordinal": "FIRST",
+      "path": "../../../source/g2/D.png",
+      "sha256": "cf6d71d734000552131d4388010d790caebce8655ab780ba8e6791d92903bad4",
+      "bytes": 2474537
+    }
+  ],
+  "media": null,
+  "takes": [],
+  "status": "ok",
+  "warnings": []
+}

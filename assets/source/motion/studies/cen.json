@@ -1,0 +1,19 @@
+{
+  "model": "Lightricks/LTX-Video-0.9.5",
+  "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+  "route": "local-diffusers-mps",
+  "inputSha256": "33f4d5f7914c3f98f1f4a30b25fac4c5be0e70996ef96281d83bc491342de98f",
+  "outputSha256": "6728404eabc4499bf442cdae0e4c7c3a567d164d2bb4a3496bc544789ea74f9a",
+  "prompt": "The same cartoon ranger sprints in place facing right in a bouncy side-view game run cycle. Boots alternate in wide running strides, hair bounces, hands hold the fork steady. Camera locked, solid magenta background.",
+  "settings": {
+    "width": 576,
+    "height": 576,
+    "frames": 33,
+    "steps": 36,
+    "seed": 123,
+    "fps": 24
+  },
+  "torchVersion": "2.16.0",
+  "dtype": "bfloat16",
+  "inputFit": "center-crop"
+}

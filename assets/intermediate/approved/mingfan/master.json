@@ -1,0 +1,182 @@
+{
+  "schema": "generate2dsprite.master.v1",
+  "tool": {
+    "name": "master_still",
+    "version": "1.0.2"
+  },
+  "created": "2026-12-27T10:19:25.586Z",
+  "name": "mingfan",
+  "subject": "Mingfan, the colossal fantasy cicada on the right, full body",
+  "identity_recap": "Mingfan, the colossal fantasy cicada on the right, full body (Deep teal bean-shaped body, cream ruff, orange carapace, honey fan wings, six articulated legs and two amber cuffs on the front legs)",
+  "facing": "left",
+  "view": "side view (profile to three-quarter)",
+  "finish": "hd",
+  "class": "boss",
+  "framing": {
+    "canvas": [
+      1024,
+      1024
+    ],
+    "subject_height_px": 728,
+    "top_margin_px": 221,
+    "lead_px": 0,
+    "preset": "boss",
+    "subject_bbox": [
+      106,
+      221,
+      918,
+      949
+    ],
+    "anchor": [
+      436.5,
+      949.0
+    ],
+    "opaque_area_px": 395761,
+    "width_limited": false
+  },
+  "key": "#FF00FF",
+  "files": {
+    "master": {
+      "path": "master.png",
+      "sha256": "185f0304586b38f50612dca9d30037dab2f06c23c7e19ea425e1110dd19216e5",
+      "bytes": 720512,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "cutout": {
+      "path": "master_rgba.png",
+      "sha256": "3c447dfa1c64ce07c51be7baef2c64d0ce3fc0e9b45c4ea10a1983f7bef5e413",
+      "bytes": 841381,
+      "size": [
+        1024,
+        1024
+      ]
+    },
+    "source": {
+      "path": "source.png",
+      "sha256": "7527016af896e27b9dce7ec8baf2f15bcfb190cd272f17ac30d1e3486559d989",
+      "bytes": 1678553,
+      "size": [
+        1254,
+        1254
+      ]
+    },
+    "spec": {
+      "path": "spec.json",
+      "sha256": "a09cd3b23959fcd272089bf6c5b72b6ca6d86274f77e0b25c0f082fc6eee6533",
+      "bytes": 1008
+    },
+    "prompt": {
+      "path": "prompt.txt",
+      "sha256": "5436c6c618743276e3bbe27c017fffd6526c6b16758ae8aec71a946afa8c9a16",
+      "bytes": 1694
+    }
+  },
+  "references": [
+    {
+      "role": "identity",
+      "path": "../../../source/g2/D.png",
+      "sha256": "cf6d71d734000552131d4388010d790caebce8655ab780ba8e6791d92903bad4",
+      "bytes": 2474537,
+      "what": "Mingfan, the colossal fantasy cicada on the right, full body"
+    }
+  ],
+  "transform": {
+    "mapping": "master = scale * source + offset (continuous pixel coordinates: pixel i spans [i, i + 1))",
+    "source_size": [
+      1254,
+      1254
+    ],
+    "source_subject_bbox": [
+      30,
+      64,
+      1222,
+      1132
+    ],
+    "crop_box": [
+      24,
+      58,
+      1228,
+      1138
+    ],
+    "crop_margin_px": 6,
+    "scale": 0.6816479400749064,
+    "offset": [
+      85.2883895131086,
+      177.374531835206
+    ],
+    "canvas": [
+      1024,
+      1024
+    ],
+    "resampler": "lanczos",
+    "premultiplied": true,
+    "alpha_floor_px": 8422,
+    "subject_parts": 1,
+    "ignored_parts": 0,
+    "ignored_px": 0,
+    "source_touches": [],
+    "key_rgb": [
+      255,
+      0,
+      255
+    ]
+  },
+  "route": "host-image_gen",
+  "provenance": {
+    "command": "prompt",
+    "run": "../../g3/mingfan",
+    "take": null,
+    "source_name": "mingfan.png",
+    "source_sha256": "7527016af896e27b9dce7ec8baf2f15bcfb190cd272f17ac30d1e3486559d989",
+    "media": null,
+    "media_cli_source": null,
+    "edit": null
+  },
+  "matte": {
+    "requested": "soft",
+    "key_estimate": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "source": "native_alpha",
+      "valid": false,
+      "ring_share": 0.0,
+      "coverage": 0.0,
+      "distance_from_declared": 0.0
+    },
+    "quality": "native_alpha",
+    "qa": {
+      "key": [
+        255.0,
+        0.0,
+        255.0
+      ],
+      "opaque_key_px": 0,
+      "outer_ring_spill_fraction": 0.03305382215288612,
+      "semitransparent_fraction": 0.9974154362332199,
+      "enclosed_key_pockets": 0,
+      "key_hued_px": 0,
+      "visible_px": 879839,
+      "outer_ring_px": 20512,
+      "thresholds": {
+        "key_tolerance": 48.0,
+        "spill_threshold": 20.0,
+        "min_pocket_area": 16,
+        "opaque_alpha": 128,
+        "spill_hue_balance": 0.5
+      },
+      "method": "forge_matte.matte_qa v1: straight-colour key distance and dominance on the keyed image; two-channel keys count spill only where the key channels are balanced"
+    },
+    "key_choice": {
+      "status": "ok",
+      "overlap_share": 0.0,
+      "rule": "reject a key when more than 0.5% of subject pixels have key dominance >= 40; first acceptable candidate wins"
+    }
+  },
+  "warnings": []
+}

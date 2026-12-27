@@ -1,0 +1,19 @@
+{
+  "model": "Lightricks/LTX-Video-0.9.5",
+  "revision": "e58e28c39631af4d1468ee57a853764e11c1d37e",
+  "route": "local-diffusers-mps",
+  "inputSha256": "8c61d527796379062f69ece0e41f663272f095d290c75e2d687ed8a22eeb6035",
+  "outputSha256": "563d35fa6e548ceafa4b56c011fb908554a41759b342e499da34a6308f375eaa",
+  "prompt": "A single sharp blue 3D geometric cube floating in midair, centered on a flat solid pink background. The cube turns slightly to the right in place. Clean animation, one rigid cube, perfectly straight edges, smooth faces. Locked camera.",
+  "settings": {
+    "width": 512,
+    "height": 320,
+    "frames": 17,
+    "steps": 36,
+    "seed": 7,
+    "fps": 24
+  },
+  "torchVersion": "2.16.0",
+  "dtype": "bfloat16",
+  "inputFit": "center-crop"
+}

@@ -1,0 +1,26 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "cen",
+  "subject": "Cen, the little adult ranger on the left, full body",
+  "identity": "Deep brown skin, three ivory fan locks in a high ponytail, indigo short tunic, big brown boots, long two-pronged tuning fork blade held in both hands.",
+  "pose": null,
+  "recap": null,
+  "facing": "right",
+  "facing_parts": null,
+  "view": null,
+  "class": "hero",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": null,
+  "pronoun": "they",
+  "identity_ref": {
+    "path": "../../../source/g2/D.png",
+    "sha256": "cf6d71d734000552131d4388010d790caebce8655ab780ba8e6791d92903bad4",
+    "what": "Cen, the little adult ranger on the left, full body"
+  },
+  "style_ref": null,
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

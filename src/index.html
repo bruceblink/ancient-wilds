@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ancient Wilds · 穿岩庭</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: system-ui, -apple-system, "PingFang SC", sans-serif;
+      color: #f5e9d9;
+      background: #201e28;
+    }
+    body { margin: 0; min-height: 100vh; display: grid; place-items: center; }
+    main {
+      width: min(32rem, calc(100% - 4rem));
+      padding: 2rem;
+      border: 1px solid #615460;
+      border-radius: 1rem;
+      background: #2b2834;
+    }
+    h1 { margin: 0; font-size: clamp(2rem, 6vw, 3rem); }
+    h2 { margin: .4rem 0 1.5rem; font-weight: 500; color: #e4bc83; }
+    dl { display: grid; grid-template-columns: auto 1fr; gap: .7rem 1rem; }
+    dt { color: #c5b8c7; }
+    dd { margin: 0; font-variant-numeric: tabular-nums; }
+    button {
+      margin-top: 1rem;
+      padding: .7rem 1.5rem;
+      border: 0;
+      border-radius: .5rem;
+      color: #211d26;
+      background: #e4bc83;
+      font: inherit;
+      cursor: pointer;
+    }
+    button:focus-visible { outline: 3px solid #fff1cf; outline-offset: 3px; }
+    p { color: #c5b8c7; line-height: 1.6; }
+  </style>
+  <script defer src="clock.js"></script>
+  <script defer src="simulation.js"></script>
+  <script defer src="render.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Ancient Wilds</h1>
+    <h2 id="location">穿岩庭</h2>
+    <dl>
+      <dt>运行状态</dt>
+      <dd id="status" aria-live="polite">正在初始化</dd>
+      <dt>逻辑步数</dt>
+      <dd id="ticks">0</dd>
+      <dt>逻辑频率</dt>
+      <dd>60 Hz</dd>
+    </dl>
+    <button id="pause" type="button" aria-pressed="false">暂停</button>
+    <p>浏览器运行骨架。正式场景与战斗尚未实现。</p>
+  </main>
+</body>
+</html>

@@ -1,0 +1,140 @@
+{
+  "height": 720,
+  "loop": false,
+  "timeline": [
+    [
+      0,
+      8
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      4,
+      8
+    ],
+    [
+      5,
+      10
+    ]
+  ],
+  "phases": [
+    [
+      0,
+      "双箍受力"
+    ],
+    [
+      8,
+      "根箍破坏"
+    ],
+    [
+      12,
+      "挣扎"
+    ]
+  ],
+  "frames": [
+    {
+      "file": "0.webp",
+      "width": 813,
+      "height": 724,
+      "anchorX": 402,
+      "anchorY": 721,
+      "bounds": {
+        "x": 2,
+        "y": 2,
+        "width": 802,
+        "height": 718
+      }
+    },
+    {
+      "file": "1.webp",
+      "width": 813,
+      "height": 724,
+      "anchorX": 402,
+      "anchorY": 721,
+      "bounds": {
+        "x": 2,
+        "y": 2,
+        "width": 802,
+        "height": 718
+      }
+    },
+    {
+      "file": "2.webp",
+      "width": 813,
+      "height": 724,
+      "anchorX": 402,
+      "anchorY": 721,
+      "bounds": {
+        "x": 55,
+        "y": 21,
+        "width": 730,
+        "height": 688
+      }
+    },
+    {
+      "file": "3.webp",
+      "width": 813,
+      "height": 724,
+      "anchorX": 402,
+      "anchorY": 721,
+      "bounds": {
+        "x": 77,
+        "y": 6,
+        "width": 734,
+        "height": 716
+      }
+    },
+    {
+      "file": "4.webp",
+      "width": 813,
+      "height": 724,
+      "anchorX": 402,
+      "anchorY": 721,
+      "bounds": {
+        "x": 80,
+        "y": 61,
+        "width": 700,
+        "height": 654
+      }
+    },
+    {
+      "file": "5.webp",
+      "width": 813,
+      "height": 724,
+      "anchorX": 402,
+      "anchorY": 721,
+      "bounds": {
+        "x": 69,
+        "y": 56,
+        "width": 711,
+        "height": 657
+      }
+    }
+  ],
+  "sources": {
+    "intact": {
+      "path": "assets/runtime/motion/mingfan/idle/clip.json",
+      "sha256": "89afe2a5ed027647d4f55a86f8daea19ffbb68adb7fa7341466c3e7b7a7ff400"
+    },
+    "broken": {
+      "path": "assets/runtime/motion/mingfan-right-broken/struggle/clip.json",
+      "sha256": "85e137bea835ef6522b5f74af44ed11ba5414a9a58cdd201ea85fca9aeaf1527"
+    }
+  },
+  "branch": {
+    "brokenCuff": "right",
+    "fallback": {
+      "slam": "struggle"
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schema": "video2dsprite.raw_triage.v1",
+  "size": [
+    640,
+    384
+  ],
+  "fps": "24/1",
+  "frames": 25,
+  "audioStreams": 0,
+  "borderTouchFrames": [],
+  "codec": "h264",
+  "pixFmt": "yuv420p",
+  "duration": 1.041667,
+  "hasAlpha": false,
+  "nativeAlphaFrames": 0,
+  "attachedPics": 0,
+  "audio": [],
+  "nbFramesContainer": 25,
+  "border": {
+    "ringPx": 1,
+    "minPx": 4,
+    "touches": []
+  },
+  "rule": "If the raw clip crops a limb, weapon or prop inside the action you need, regenerate it; padding cannot restore missing pixels.",
+  "status": "needs-visual-review",
+  "method": "ffprobe stream listing (forge_av.probe), then every decoded frame (forge_av.iter_rgba): subject pixels on the outer 1 px ring are alpha >= 16 on transparent frames, else farther than 48 RGB from the frame's border-ring key estimate (forge_matte.estimate_key) and leaning less than half as far to the key's channels; a frame touches when 4 or more ring pixels are subject. Key drift compares the per-frame estimates with the declared key.",
+  "notProven": [
+    "A clean border does not prove the subject is complete, on-model or that its motion is usable.",
+    "Border touches are judged by colour on the outer ring; key-coloured props or haze at the border can hide or fake a touch.",
+    "Audio and cover art are only reported; extract and process drop them."
+  ],
+  "checks": [
+    {
+      "id": "border_touch_frames",
+      "status": "pass",
+      "value": [],
+      "threshold": []
+    },
+    {
+      "id": "audio_streams",
+      "status": "pass",
+      "value": 0,
+      "threshold": 0
+    },
+    {
+      "id": "frame_count",
+      "status": "pass",
+      "value": {
+        "decoded": 25,
+        "container": 25
+      },
+      "threshold": "decoded == container"
+    },
+    {
+      "id": "key_drift",
+      "status": "pass",
+      "value": {
+        "distance": 3.74,
+        "spread": 2.0,
+        "invalidFrames": 0
+      },
+      "threshold": {
+        "spread": 24.0,
+        "invalidFrames": 0
+      }
+    }
+  ],
+  "inputs": [
+    {
+      "path": "../ltx-v3.mp4",
+      "sha256": "33a6f5a3322ac9832a6e463b809ea7b9928fb16e7be8660be40f01e88071cfa6",
+      "bytes": 25438
+    }
+  ],
+  "outputs": [
+    {
+      "path": "triage-sheet.png",
+      "sha256": "055941f184cbfb0ac9d330f5ce926bbdf0c0a53450743ad524b419e216088003",
+      "bytes": 137090
+    }
+  ],
+  "tool": {
+    "name": "video2dsprite.py triage",
+    "version": "1.0.2"
+  },
+  "keyDrift": {
+    "declared": "green",
+    "declaredRgb": [
+      0,
+      255,
+      0
+    ],
+    "estimated": [
+      1,
+      252,
+      2
+    ],
+    "distance": 3.74,
+    "spread": 2.0,
+    "framesEstimated": 25,
+    "invalidFrames": [],
+    "detected": {
+      "frames": [
+        0
+      ],
+      "ring_share": {
+        "magenta": 0.0,
+        "green": 1.0,
+        "blue": 0.0
+      },
+      "found": true
+    }
+  },
+  "overview": {
+    "file": "triage-sheet.png",
+    "frames": [
+      0,
+      2,
+      4,
+      7,
+      9,
+      11,
+      13,
+      15,
+      17,
+      20,
+      22,
+      24
+    ]
+  }
+}

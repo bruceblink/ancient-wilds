@@ -1,0 +1,26 @@
+{
+  "schema": "generate2dsprite.master_spec.v1",
+  "name": "mingfan",
+  "subject": "Mingfan, the colossal fantasy cicada on the right, full body",
+  "identity": "Deep teal bean-shaped body, cream ruff, orange carapace, honey fan wings, six articulated legs and two amber cuffs on the front legs.",
+  "pose": null,
+  "recap": null,
+  "facing": "left",
+  "facing_parts": null,
+  "view": null,
+  "class": "boss",
+  "finish": "hd",
+  "key": "#FF00FF",
+  "genre": null,
+  "pronoun": "they",
+  "identity_ref": {
+    "path": "../../../source/g2/D.png",
+    "sha256": "cf6d71d734000552131d4388010d790caebce8655ab780ba8e6791d92903bad4",
+    "what": "Mingfan, the colossal fantasy cicada on the right, full body"
+  },
+  "style_ref": null,
+  "allowed_text": null,
+  "extra_bans": [],
+  "opaque_parts": null,
+  "extra": null
+}

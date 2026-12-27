@@ -1,0 +1,345 @@
+{
+  "cols": 3,
+  "rows": 2,
+  "height": 144,
+  "loop": true,
+  "sheets": [
+    {
+      "path": "assets/source/motion-v2/cen/run-a.png",
+      "cols": 3,
+      "rows": 2,
+      "crops": [
+        [
+          0,
+          0,
+          521,
+          490
+        ],
+        [
+          521,
+          0,
+          499,
+          490
+        ],
+        [
+          1020,
+          0,
+          516,
+          490
+        ],
+        [
+          0,
+          490,
+          526,
+          534
+        ],
+        [
+          526,
+          490,
+          494,
+          534
+        ],
+        [
+          1020,
+          490,
+          516,
+          534
+        ]
+      ]
+    },
+    {
+      "path": "assets/source/motion-v2/cen/run-b.png",
+      "cols": 3,
+      "rows": 2,
+      "crops": [
+        [
+          0,
+          0,
+          515,
+          500
+        ],
+        [
+          515,
+          0,
+          505,
+          500
+        ],
+        [
+          1020,
+          0,
+          516,
+          500
+        ],
+        [
+          0,
+          500,
+          515,
+          524
+        ],
+        [
+          515,
+          500,
+          505,
+          524
+        ],
+        [
+          1020,
+          500,
+          516,
+          524
+        ]
+      ]
+    }
+  ],
+  "timeline": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      2
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      4,
+      2
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      7,
+      2
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      10,
+      2
+    ],
+    [
+      11,
+      2
+    ],
+    [
+      12,
+      1
+    ]
+  ],
+  "phases": [
+    [
+      0,
+      "奔跑"
+    ]
+  ],
+  "adjust": {
+    "1": [
+      0,
+      -0.065,
+      1.03
+    ],
+    "6": [
+      0,
+      0,
+      0.97
+    ],
+    "7": [
+      0,
+      -0.075,
+      1.03
+    ],
+    "12": [
+      0,
+      -0.06,
+      0.98
+    ]
+  },
+  "frames": [
+    null,
+    {
+      "file": "1.webp",
+      "width": 160,
+      "height": 144,
+      "anchorX": 80,
+      "anchorY": 144,
+      "bounds": {
+        "x": 0,
+        "y": 2,
+        "width": 160,
+        "height": 133
+      }
+    },
+    {
+      "file": "2.webp",
+      "width": 160,
+      "height": 144,
+      "anchorX": 80,
+      "anchorY": 144,
+      "bounds": {
+        "x": 3,
+        "y": 7,
+        "width": 154,
+        "height": 137
+      }
+    },
+    {
+      "file": "3.webp",
+      "width": 160,
+      "height": 144,
+      "anchorX": 80,
+      "anchorY": 144,
+      "bounds": {
+        "x": 4,
+        "y": 10,
+        "width": 152,
+        "height": 134
+      }
+    },
+    {
+      "file": "4.webp",
+      "width": 160,
+      "height": 144,
+      "anchorX": 80,
+      "anchorY": 144,
+      "bounds": {
+        "x": 3,
+        "y": 0,
+        "width": 154,
+        "height": 144
+      }
+    },
+    {
+      "file": "5.webp",
+      "width": 160,
+      "height": 144,
+      "anchorX": 80,
+      "anchorY": 144,
+      "bounds": {
+        "x": 4,
+        "y": 0,
+        "width": 151,
+        "height": 144
+      }
+    },
+    {
+      "file": "6.webp",
+      "width": 160,
+      "height": 144,
+      "anchorX": 80,
+      "anchorY": 144,
+      "bounds": {
+        "x": 4,
+        "y": 6,
+        "width": 152,
+        "height": 138
+      }
+    },
+    {
+      "file": "7.webp",
+      "width": 160,
+      "height": 144,
+      "anchorX": 80,
+      "anchorY": 144,
+      "bounds": {
+        "x": 4,
+        "y": 4,
+        "width": 152,
+        "height": 129
+      }
+    },
+    {
+      "file": "8.webp",
+      "width": 160,
+      "height": 144,
+      "anchorX": 80,
+      "anchorY": 144,
+      "bounds": {
+        "x": 7,
+        "y": 7,
+        "width": 146,
+        "height": 137
+      }
+    },
+    {
+      "file": "9.webp",
+      "width": 160,
+      "height": 144,
+      "anchorX": 80,
+      "anchorY": 144,
+      "bounds": {
+        "x": 6,
+        "y": 8,
+        "width": 147,
+        "height": 136
+      }
+    },
+    {
+      "file": "10.webp",
+      "width": 160,
+      "height": 144,
+      "anchorX": 80,
+      "anchorY": 144,
+      "bounds": {
+        "x": 7,
+        "y": 3,
+        "width": 146,
+        "height": 141
+      }
+    },
+    {
+      "file": "11.webp",
+      "width": 160,
+      "height": 144,
+      "anchorX": 80,
+      "anchorY": 144,
+      "bounds": {
+        "x": 6,
+        "y": 5,
+        "width": 147,
+        "height": 139
+      }
+    },
+    {
+      "file": "12.webp",
+      "width": 160,
+      "height": 144,
+      "anchorX": 80,
+      "anchorY": 144,
+      "bounds": {
+        "x": 8,
+        "y": 1,
+        "width": 145,
+        "height": 134
+      }
+    }
+  ],
+  "sources": {
+    "master": {
+      "path": "assets/source/g3/cen.png",
+      "sha256": "6ab5d200c2fe6f71ff77ac14b155ce2be3555b97be626098f14d09bac67610a6"
+    },
+    "sheet": {
+      "path": "assets/source/motion-v2/cen/run-a.png",
+      "sha256": "9133ba01553bbd3e124a26fee938b68345069eef43be418b1c97b70f459dfbee"
+    },
+    "sheet2": {
+      "path": "assets/source/motion-v2/cen/run-b.png",
+      "sha256": "ec230f274ef08c9c4a6e2c6ea47b2a18a0e0d2b6219ec67ad6e4020a4379282f"
+    }
+  }
+}

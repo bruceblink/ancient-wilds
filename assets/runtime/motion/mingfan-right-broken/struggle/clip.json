@@ -1,0 +1,155 @@
+{
+  "cols": 2,
+  "rows": 2,
+  "height": 720,
+  "loop": false,
+  "timeline": [
+    [
+      0,
+      4
+    ],
+    [
+      1,
+      20
+    ],
+    [
+      2,
+      9
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      4,
+      8
+    ]
+  ],
+  "phases": [
+    [
+      0,
+      "挣扎"
+    ],
+    [
+      24,
+      "恢复"
+    ]
+  ],
+  "adjust": {
+    "1": [
+      0.025,
+      -0.014,
+      1
+    ],
+    "2": [
+      0.057,
+      0.004,
+      1
+    ],
+    "3": [
+      0.04,
+      -0.005,
+      1
+    ],
+    "4": [
+      0.031,
+      -0.008,
+      1
+    ]
+  },
+  "frames": [
+    {
+      "file": "0.webp",
+      "width": 813,
+      "height": 723,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 2,
+        "y": 1,
+        "width": 802,
+        "height": 718
+      }
+    },
+    {
+      "file": "1.webp",
+      "width": 813,
+      "height": 723,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 55,
+        "y": 20,
+        "width": 730,
+        "height": 688
+      }
+    },
+    {
+      "file": "2.webp",
+      "width": 813,
+      "height": 723,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 77,
+        "y": 5,
+        "width": 734,
+        "height": 716
+      }
+    },
+    {
+      "file": "3.webp",
+      "width": 813,
+      "height": 723,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 80,
+        "y": 60,
+        "width": 700,
+        "height": 654
+      }
+    },
+    {
+      "file": "4.webp",
+      "width": 813,
+      "height": 723,
+      "anchorX": 402,
+      "anchorY": 720,
+      "bounds": {
+        "x": 69,
+        "y": 55,
+        "width": 711,
+        "height": 657
+      }
+    }
+  ],
+  "sources": {
+    "originalClip": {
+      "path": "assets/runtime/motion/mingfan/struggle/clip.json",
+      "sha256": "ea096623f64690832fb2717321bfcca67753a975fb35a3a43bc97a53608114a1"
+    },
+    "originalSheet": {
+      "path": "assets/source/motion/mingfan/struggle.png",
+      "sha256": "ae87595ab53dadc81d569f6385c6a3fb34c6e7aa1c8691093cc6b1365e1a04ec"
+    },
+    "editedSheet": {
+      "path": "assets/source/motion-v2/mingfan/struggle.png",
+      "sha256": "63fb156991268704ddd9f889235767d0941980486bc05c1e7f907f043e9fbb97"
+    },
+    "master": {
+      "path": "assets/source/g3/mingfan.png",
+      "sha256": "7527016af896e27b9dce7ec8baf2f15bcfb190cd272f17ac30d1e3486559d989"
+    },
+    "editedMaster": {
+      "path": "assets/source/motion-v2/mingfan/master.png",
+      "sha256": "4da01d3fcc259affee42206c722214ebd4d3474371c44ee69f526080d32a76da"
+    }
+  },
+  "branch": {
+    "brokenCuff": "right",
+    "fallback": {
+      "slam": "struggle"
+    }
+  }
+}
