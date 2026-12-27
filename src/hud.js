@@ -102,6 +102,7 @@
   function groundMark(ctx, x, y, color, t, active, triangle = true) {
     const pulse = (Math.sin(t * 3) + 1) / 2;
     ctx.save();
+    ctx.globalAlpha = active ? 1 : .72;
     ctx.beginPath();
     ctx.ellipse(x, y, 35 + pulse * 3, 11, 0, 0, Math.PI * 2);
     ctx.fillStyle = '#302439b8';
@@ -124,9 +125,21 @@
     ctx.restore();
   }
 
-  function canReach(player, target) {
-    const distance = (target.x - player.x) * player.facing;
-    return distance >= -25 && distance <= 130 && Math.abs(target.y - player.y) <= 48;
+  const TARGET_NAMES = { left: '左箍', right: '右箍', weak: '弱点', body: '躯干' };
+
+  // The simulation selects the target. Guidance only describes how to reach it.
+  function aimHint(s) {
+    if (s.status !== 'fight' || !s.aim) return null;
+    const aim = s.aim;
+    if (aim.kind) return { mode: 'ready', text: `J · ${TARGET_NAMES[aim.kind]}` };
+    const dx = aim.x - s.player.x;
+    const dy = aim.y - s.player.y;
+    if (!Number.isFinite(dx) || Math.abs(dx) > aim.reach + 90) return null;
+    if (dx * s.player.facing < -25) return { mode: 'turn', text: '转向目标' };
+    if (Math.abs(dy) > aim.depth && Math.abs(dx) <= aim.reach + 70) {
+      return { mode: 'depth', text: dy < 0 ? '向上靠近' : '向下靠近' };
+    }
+    return { mode: 'closer', text: '再靠近一点' };
   }
 
   function targetLabel(ctx, x, y, text, color) {
@@ -158,19 +171,18 @@
   function drawMarkers(ctx, s, t) {
     if (s.status === 'won' || s.status === 'lost') return;
     if (s.status === 'fight') {
-      for (const [side, name] of [['left', '左箍'], ['right', '右箍']]) {
+      for (const side of ['left', 'right']) {
         if (!s.boss[side]) continue;
         const target = s.targets[side];
-        const active = canReach(s.player, target);
+        const active = s.aim?.kind === side;
         groundMark(ctx, target.x, target.y, GOLD, t, active);
-        if (active) targetLabel(ctx, target.x, target.y + 19, `J · ${name}`, GOLD);
       }
       if (s.gate.open > 0) {
         const target = s.targets.weak;
-        const active = canReach(s.player, target);
+        const active = s.aim?.kind === 'weak';
         groundMark(ctx, target.x, target.y, MINT, t, active);
-        if (active && !s.boss.right) targetLabel(ctx, target.x, target.y + 19, 'J · 弱点', MINT);
       }
+      if (s.aim?.kind === 'body') groundMark(ctx, s.aim.x, s.aim.y, MINT, t, true);
     }
     gateMark(ctx, s.gate, t);
     if (s.gate.near) {
@@ -178,6 +190,35 @@
       const text = s.gate.open > 0 ? `开启 ${Math.ceil(s.gate.open / 60)} 秒`
         : s.gate.cooldown > 0 ? `冷却 ${Math.ceil(s.gate.cooldown / 60)} 秒` : 'E · 开启闸门';
       label(ctx, text, 700, 893, 22, '#a2e9f8', 'center');
+    }
+  }
+
+  function drawAimGuide(ctx, s) {
+    const hint = aimHint(s);
+    if (!hint) return;
+    const p = s.player;
+    const color = hint.mode === 'ready' ? GOLD : '#a9e4dc';
+    const tip = p.x + p.facing * s.aim.reach;
+    ctx.save();
+    ctx.globalAlpha = hint.mode === 'ready' ? .95 : .7;
+    ctx.strokeStyle = '#38283e';
+    ctx.lineWidth = 6;
+    ctx.beginPath();
+    ctx.moveTo(p.x + p.facing * 20, p.y + 11);
+    ctx.lineTo(tip, p.y + 11);
+    ctx.stroke();
+    ctx.strokeStyle = color;
+    ctx.lineWidth = 3;
+    ctx.setLineDash([10, 7]);
+    ctx.stroke();
+    ctx.setLineDash([]);
+    polygon(ctx, [[tip, p.y + 11], [tip - p.facing * 12, p.y + 4],
+      [tip - p.facing * 12, p.y + 18]]);
+    ctx.fillStyle = color;
+    ctx.fill();
+    ctx.restore();
+    if (!s.gate.near || hint.mode === 'ready') {
+      targetLabel(ctx, Math.max(70, Math.min(1850, p.x)), p.y + 26, hint.text, color);
     }
   }
 
@@ -210,5 +251,7 @@
     }
   }
 
-  root.AWHud = { drawWarning, drawMarkers, drawHud, label, polygon };
+  const api = { drawWarning, drawMarkers, drawAimGuide, drawHud, label, polygon, aimHint };
+  if (typeof module !== 'undefined' && module.exports) module.exports = api;
+  else root.AWHud = api;
 })(globalThis);

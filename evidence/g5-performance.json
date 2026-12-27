@@ -1,0 +1,74 @@
+{
+  "recordedAt": "2026-12-27T11:56:32.254Z",
+  "mode": "headless Chrome, native requestAnimationFrame, keyboard input",
+  "browserVersion": "159.0.8154.113",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "requestedSeconds": 90,
+  "rounds": [
+    {
+      "result": "won",
+      "seconds": 25.92,
+      "requestedFirst": "left",
+      "breakOrder": [
+        "left",
+        "right"
+      ],
+      "playerHp": 100
+    },
+    {
+      "result": "won",
+      "seconds": 27.18,
+      "requestedFirst": "right",
+      "breakOrder": [
+        "right",
+        "left"
+      ],
+      "playerHp": 100
+    },
+    {
+      "result": "won",
+      "seconds": 26.22,
+      "requestedFirst": "left",
+      "breakOrder": [
+        "left",
+        "right"
+      ],
+      "playerHp": 100
+    }
+  ],
+  "restarted": 3,
+  "unfinished": "fight",
+  "elapsedSeconds": 90.01760000014305,
+  "frameMetrics": {
+    "frames": 5392,
+    "fps": 59.91,
+    "p95Ms": 16.7,
+    "slowFrames": 1,
+    "maxMs": 150
+  },
+  "slowFrameThresholdMs": 33.333333333333336,
+  "resources": {
+    "responses": 157,
+    "failed": 0
+  },
+  "errors": [],
+  "content": {
+    "src": {
+      "sha256": "512fb9f853f37ffb2fc9ab98d060e724e2ab61a20384a1441247ac874f02d253",
+      "files": 15
+    },
+    "runtimeAssets": {
+      "sha256": "b3d10b0171986eb0f786a9e1dccb68ff726b6a77e1fac0706198bcbdabe52cad",
+      "files": 170
+    }
+  },
+  "checks": {
+    "completedWin": true,
+    "restarted": true,
+    "noErrors": true,
+    "collectedFrames": true
+  }
+}

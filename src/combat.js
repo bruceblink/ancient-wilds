@@ -12,6 +12,8 @@
   const DODGE_TICKS = 27;
   const ATTACK_START = 9;
   const ATTACK_END = 15;
+  const REACH = 170;
+  const DEPTH = 48;
   const MOVES = {
     sweep: { warn: 42, hit: 9, recover: 33, damage: 22, cuff: 'left' },
     slam: { warn: 57, hit: 7, recover: 39, damage: 28, cuff: 'right' },
@@ -29,17 +31,38 @@
         action: 'idle', stage: 'idle', age: 0, duration: 0, zone: null, breakSide: null, breakAge: 0,
       },
       gate: { x: 700, y: 850, open: 0, cooldown: 0, near: false },
-      events: [], endAge: 0,
-      previous: { dodge: false, interact: false, restart: false },
+      events: [], endAge: 0, introSafe: 0,
+      previous: { dodge: false, interact: false, restart: false, attack: false, x: 0, y: 0 },
       attackHit: false, dodgeDirection: 1, dodgeBuffered: false, bossHit: false, moveIndex: 0,
+      attackCooldown: 0, attackBuffered: false,
     };
+  }
+
+  // Choose the full reach target first, so a nearby body cannot steal a later thrust.
+  function findAim(player, boss, gate) {
+    const candidates = ['left', 'right'].filter(side => boss[side] > 0)
+      .map(side => ({ kind: side, ...TARGETS[side], radius: 25 }));
+    if (gate.open) candidates.push({ kind: 'weak', ...TARGETS.weak, radius: 35 });
+    const bodyX = Math.max(1060, Math.min(1500, player.x + player.facing * 125));
+    const body = { kind: 'body', x: bodyX, y: 850, radius: 40 };
+    const distance = target => (target.x - player.x) * player.facing;
+    const inReach = target => distance(target) >= -target.radius &&
+      distance(target) <= REACH - 25 + target.radius && Math.abs(target.y - player.y) <= DEPTH;
+    const cuffs = candidates.filter(target => target.kind !== 'weak' && inReach(target))
+      .sort((a, b) => Math.abs(a.x - player.x) - Math.abs(b.x - player.x));
+    const weak = candidates.find(target => target.kind === 'weak' && inReach(target));
+    const chosen = cuffs[0] || weak || (inReach(body) ? body : null);
+    const nearest = [...candidates, body]
+      .sort((a, b) => Math.abs(a.x - player.x) - Math.abs(b.x - player.x))[0];
+    const point = chosen || nearest;
+    return { kind: chosen ? chosen.kind : null, x: point.x, y: point.y, reach: REACH, depth: DEPTH };
   }
 
   function createGame() {
     let state = initialState();
 
-    function emit(type, x, y, value = 0) {
-      state.events.push({ type, x, y, value });
+    function emit(type, x, y, value = 0, kind) {
+      state.events.push({ type, x, y, value, ...(kind ? { kind } : {}) });
     }
 
     function setBossMove(action) {
@@ -78,6 +101,9 @@
 
     function updatePlayer(input) {
       const player = state.player;
+      if (state.attackCooldown > 0) state.attackCooldown -= 1;
+      const pressed = input.attack && !state.previous.attack;
+      if (pressed && state.attackCooldown > 0 && state.attackCooldown <= 6) state.attackBuffered = true;
       if (player.action === 'dodge' && player.age >= DODGE_TICKS ||
           player.action === 'attack' && player.age >= ATTACK_TICKS ||
           player.action === 'hurt' && player.age >= 18) {
@@ -86,6 +112,17 @@
       }
       const x = Math.max(-1, Math.min(1, input.x || 0));
       const y = Math.max(-1, Math.min(1, input.y || 0));
+      const moving = Boolean(x || y);
+      const cuffAhead = x && ['left', 'right'].some(side => state.boss[side] > 0 &&
+        (TARGETS[side].x - player.x) * Math.sign(x) > 0);
+      const aim = findAim({ ...player, facing: x ? Math.sign(x) : player.facing }, state.boss, state.gate);
+      const advancing = moving && input.attack && !pressed &&
+        (!aim.kind || aim.kind === 'body' && cuffAhead);
+      if (player.action === 'attack' && player.age >= ATTACK_END && moving &&
+          (!input.attack || !state.attackHit || cuffAhead && aim.kind === 'body')) {
+        player.action = 'run';
+        player.age = 0;
+      }
       if (input.dodge && !state.previous.dodge && player.action !== 'hurt') state.dodgeBuffered = true;
       const canDodge = player.action === 'idle' || player.action === 'run' ||
         player.action === 'attack' && player.age >= ATTACK_END;
@@ -99,13 +136,15 @@
       }
       if (player.action === 'idle' || player.action === 'run') {
         if (x) player.facing = x > 0 ? 1 : -1;
-        if (input.attack) {
+        if (!state.attackCooldown && (state.attackBuffered || input.attack && !advancing)) {
           player.action = 'attack';
           player.age = 0;
           state.attackHit = false;
+          state.attackCooldown = ATTACK_TICKS;
+          state.attackBuffered = false;
           emit('attack', player.x, player.y);
         } else {
-          const action = x || y ? 'run' : 'idle';
+          const action = moving ? 'run' : 'idle';
           if (player.action !== action) player.age = 0;
           player.action = action;
         }
@@ -125,32 +164,33 @@
       const player = state.player;
       if (state.status !== 'fight' || player.action !== 'attack' || state.attackHit ||
           player.age < ATTACK_START || player.age >= ATTACK_END) return;
-      function overlaps(target, radius = 25) {
-        const dx = (target.x - player.x) * player.facing;
-        return dx >= -radius && dx <= 105 + radius && Math.abs(target.y - player.y) <= 48;
-      }
       const boss = state.boss;
-      const cuffs = ['left', 'right'].filter(side => boss[side] > 0 && overlaps(TARGETS[side]));
-      cuffs.sort((a, b) => Math.abs(TARGETS[a].x - player.x) - Math.abs(TARGETS[b].x - player.x));
-      if (cuffs.length) {
-        const side = cuffs[0];
-        const target = TARGETS[side];
+      const aim = findAim(player, boss, state.gate);
+      if (!aim.kind) return;
+      const radius = aim.kind === 'weak' ? 35 : aim.kind === 'body' ? 40 : 25;
+      const reach = player.age < ATTACK_START + 3 ? 105 : 145;
+      if ((aim.x - player.x) * player.facing > reach + radius) return;
+      if (aim.kind === 'left' || aim.kind === 'right') {
+        const side = aim.kind;
         boss[side] = Math.max(0, boss[side] - 15);
-        emit('cuff', target.x, target.y, 15);
+        emit('cuff', aim.x, aim.y, 15, side);
         if (boss[side] === 0) {
           boss.breakSide = side;
           boss.breakAge = 0;
-          emit('break', target.x, target.y);
+          emit('break', aim.x, aim.y);
+          const heal = Math.min(20, 100 - player.hp);
+          if (heal > 0) {
+            player.hp += heal;
+            emit('heal', player.x, player.y, heal);
+          }
           if (MOVES[boss.action]?.cuff === side) setBossMove('struggle');
         }
       } else {
-        const weak = state.gate.open > 0 && overlaps(TARGETS.weak, 35);
-        const body = { x: Math.max(1060, Math.min(1500, player.x + player.facing * 90)), y: 850 };
-        if (!weak && !overlaps(body, 40)) return;
-        const damage = weak ? 24 : 6;
+        const damage = aim.kind === 'weak' ? 24 : 6;
         const floor = boss.left || boss.right ? 1 : 0;
+        const before = boss.hp;
         boss.hp = Math.max(floor, boss.hp - damage);
-        emit('hit', weak ? TARGETS.weak.x : body.x, 850, damage);
+        emit('hit', aim.x, aim.y, before - boss.hp, aim.kind);
       }
       state.attackHit = true;
       if (boss.phase === 1 && boss.hp <= 120) {
@@ -172,7 +212,7 @@
         const inside = player.x + 18 >= zone.x && player.x - 18 <= zone.x + zone.w &&
           player.y + 12 >= zone.y && player.y - 12 <= zone.y + zone.h;
         const invincible = player.action === 'dodge' && player.age >= 5 && player.age < 18;
-        if (inside && !invincible) {
+        if (inside && !invincible && !state.introSafe) {
           player.hp = Math.max(0, player.hp - move.damage);
           player.action = player.hp ? 'hurt' : 'down';
           player.age = 0;
@@ -221,7 +261,22 @@
         gate.cooldown = 600;
         emit('gate', gate.x, gate.y);
       }
-      if (state.status === 'explore' && player.x >= 550) state.status = 'fight';
+      if (state.status === 'explore' && player.x >= 550) {
+        state.status = 'fight';
+        state.introSafe = input.attack || input.dodge ? 0 : 60;
+      } else if (state.introSafe > 0) {
+        const previous = state.previous;
+        const x = input.x || 0;
+        const y = input.y || 0;
+        const newMovement = (x || y) && (x !== previous.x || y !== previous.y);
+        if (newMovement || input.attack && !previous.attack || input.dodge && !previous.dodge) {
+          // Finish an attack already in its hit stage without surprise damage.
+          if (state.boss.stage === 'hit') state.bossHit = true;
+          state.introSafe = 0;
+        } else {
+          state.introSafe -= 1;
+        }
+      }
       playerAttack();
       if (state.status === 'fight') updateBoss();
       if (player.hp <= 0) {
@@ -234,15 +289,19 @@
       player.age += 1;
       state.previous.dodge = Boolean(input.dodge);
       state.previous.interact = Boolean(input.interact);
+      state.previous.attack = Boolean(input.attack);
+      state.previous.x = input.x || 0;
+      state.previous.y = input.y || 0;
     }
 
     function snapshot() {
       const boss = state.boss;
       return {
-        ticks: state.ticks, status: state.status, endAge: state.endAge,
+        ticks: state.ticks, status: state.status, endAge: state.endAge, introSafe: state.introSafe,
         player: { ...state.player },
         boss: { ...boss, zone: boss.zone ? { ...boss.zone } : null },
         gate: { ...state.gate },
+        aim: findAim(state.player, boss, state.gate),
         targets: { left: { ...TARGETS.left }, right: { ...TARGETS.right }, weak: { ...TARGETS.weak } },
         events: state.events.map(event => ({ ...event })),
       };

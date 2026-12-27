@@ -6,13 +6,16 @@
   const overlay = el('overlay');
   const primary = el('primary');
   const secondary = el('secondary');
-  let game, input, clock, renderer, audio;
+  let game, input, clock, renderer, audio, ctx, guide, hitStop;
   let ready = false;
   let paused = false;
   let time = 0;
   let lastFrame = null;
+  let frameTimestamp = 0;
   let terminalAt = null;
   let dialog = 'loading';
+  let soundChoice = 'auto';
+  let activating = false;
 
   function showDialog(kind, tag, title, text, action, second) {
     dialog = kind;
@@ -31,18 +34,8 @@
     overlay.hidden = true;
   }
 
-  function objective(s) {
-    if (s.status === 'explore') return '向右进入穿岩庭，靠近闸门可按 E 开启';
-    if (s.status === 'won') return '鸣帆已脱困，穿岩庭恢复平静';
-    if (s.status === 'lost') return '按 R 重新开始';
-    if (s.boss.left && s.boss.right) return '靠近金色标记，攻击并破坏两枚根箍';
-    if (s.boss.left || s.boss.right) return '继续破坏剩余根箍，留意地面预警';
-    if (s.gate.open) return '弱点已暴露，靠近绿色标记攻击';
-    return '攻击鸣帆躯干降低挣扎值，或回到闸门开启弱点';
-  }
-
   function updateObjective(s) {
-    const text = objective(s);
+    const text = AWGuide.guideFor(s).objective;
     if (el('objective').textContent !== text) el('objective').textContent = text;
   }
 
@@ -53,6 +46,8 @@
     time = 0;
     terminalAt = null;
     paused = false;
+    hitStop.clear();
+    guide.reset();
     clock.resume();
     lastFrame = null;
     el('pause').textContent = '暂停';
@@ -65,10 +60,13 @@
     if (!ready || ['won', 'lost'].includes(game.snapshot().status)) return;
     paused = !paused;
     input.clear();
+    hitStop.clear();
     lastFrame = null;
     if (paused) {
       clock.pause();
-      showDialog('pause', '穿岩庭', '游戏已暂停', '准备好后继续探索。', '继续游戏', '重新开始');
+      showDialog('pause', '穿岩庭', '游戏已暂停',
+        '1. 按 D 向右，靠近金色标记按住 J。\n2. 看见斜纹，用 W / S 移动或按 K 闪避。\n3. 破箍最多恢复 20 点生命，开闸可暴露弱点。',
+        '继续游戏', '重新开始');
     } else {
       clock.resume();
       hideDialog();
@@ -88,6 +86,7 @@
     renderer.advance(1 / 60);
     renderer.events(s.events, s);
     audio.play(s.events);
+    if (hitStop.begin(s.events, frameTimestamp)) clock.pause();
     updateObjective(s);
     if ((s.status === 'won' || s.status === 'lost') && terminalAt === null) terminalAt = time;
   }
@@ -101,16 +100,22 @@
   }
 
   function frame(timestamp) {
-    const dt = lastFrame === null ? 0 : Math.min(.25, (timestamp - lastFrame) / 1000);
+    frameTimestamp = timestamp;
+    const previous = lastFrame;
     lastFrame = timestamp;
     if (!paused && !document.hidden) {
-      time += dt;
-      clock.advance(dt);
+      const timing = hitStop.frame(timestamp, previous);
+      if (timing.resumed) clock.resume();
+      if (!timing.stopped) {
+        time += timing.seconds;
+        clock.advance(timing.seconds);
+      }
     }
     const s = game.snapshot();
     const endingReady = s.status === 'won' ? s.endAge >= 175 : time - terminalAt >= 1.8;
     if (terminalAt !== null && endingReady && !dialog) showTerminal(s);
     renderer.render(s, time);
+    if (!paused && !dialog) guide.draw(ctx, s);
     requestAnimationFrame(frame);
   }
 
@@ -127,7 +132,10 @@
         if (!event.repeat) resetGame();
         return;
       }
-      if (!paused && input.press(event.code)) event.preventDefault();
+      if (!paused && input.press(event.code)) {
+        event.preventDefault();
+        if (!event.repeat) activateSound();
+      }
     });
     window.addEventListener('keyup', event => input.release(event.code));
     window.addEventListener('blur', () => { if (input) input.clear(); });
@@ -145,9 +153,11 @@
     secondary.addEventListener('click', resetGame);
     el('sound').addEventListener('click', async () => {
       if (!audio) return;
-      const enabled = await audio.toggle();
-      el('sound').textContent = enabled ? '音效开' : '音效关';
-      el('sound').setAttribute('aria-pressed', String(enabled));
+      soundChoice = audio.enabled ? 'off' : 'on';
+      try { localStorage.setItem('ancient-wilds-sound', soundChoice); } catch (_) {}
+      if (soundChoice === 'off') audio.enabled = false;
+      else await audio.activate();
+      updateSound();
     });
     el('fullscreen').addEventListener('click', async () => {
       try {
@@ -162,17 +172,38 @@
     });
   }
 
+  function updateSound() {
+    el('sound').textContent = audio.enabled ? '音效开' : soundChoice === 'auto' ? '音效自动' : '音效关';
+    el('sound').setAttribute('aria-pressed', String(audio.enabled));
+  }
+
+  async function activateSound() {
+    if (!audio || audio.enabled || soundChoice === 'off' || activating) return;
+    activating = true;
+    await audio.activate();
+    if (soundChoice === 'off') audio.enabled = false;
+    activating = false;
+    updateSound();
+  }
+
   async function start() {
     try {
       game = AWCombat.createGame();
       input = new AWInput.GameInput();
       audio = new AWAudio.GameAudio();
       clock = new AWClock.FixedClock(step);
+      hitStop = new AWFeedback.HitStop();
+      guide = new AWGuide.Guide();
+      try {
+        const saved = localStorage.getItem('ancient-wilds-sound');
+        if (saved === 'on' || saved === 'off') soundChoice = saved;
+      } catch (_) {}
+      updateSound();
       installControls();
       window.AWGame = {
         snapshot: () => ({ ...game.snapshot(), paused, ready }),
       };
-      const ctx = canvas.getContext('2d');
+      ctx = canvas.getContext('2d');
       if (!ctx) throw new Error('浏览器不支持画布');
       const garden = await AWGarden.load();
       renderer = AWRender.createRenderer(ctx, garden);

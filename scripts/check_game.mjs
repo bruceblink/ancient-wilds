@@ -64,7 +64,7 @@ async function advance(page, frames = 1, ticks = 4) {
 }
 
 async function screenshot(page, name) {
-  await page.screenshot({ path: resolve(evidence, 'g4-' + name + '.png') });
+  await page.screenshot({ path: resolve(evidence, 'g5-' + name + '.png') });
 }
 
 function keysFor(x, y, attack = false) {
@@ -167,7 +167,7 @@ try {
   assert.equal(await failure.page.evaluate(() => window.AWGame.snapshot().ready), false);
   await failure.page.close();
   console.log('通过：键盘移动、闪避、闸门、双破、阶段、胜负、重开、资源错误提示。');
-  console.log('截图：evidence/g4-{entry,fight,phase,flight,won,lost}.png');
+  console.log('截图：evidence/g5-{entry,fight,phase,flight,won,lost}.png');
 } finally {
   await browser.close();
 }

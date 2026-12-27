@@ -162,3 +162,91 @@ test('a stationary player can lose, and restart clears the fight', () => {
   assert.equal(game.snapshot().status, 'explore');
   assert.equal(game.snapshot().endAge, 0);
 });
+
+test('the extended thrust reaches the left cuff on the fourth hit tick', () => {
+  const game = newGame();
+  advance(game, 66, { x: 1 });
+  advance(game, 5, { y: -1 });
+  advance(game, 13, { attack: true });
+  advance(game, 14);
+  advance(game, 5, { x: 1 });
+  assert.equal(game.snapshot().player.x, 797);
+  assert.equal(game.snapshot().player.y, 815);
+  assert.equal(game.snapshot().aim.kind, 'left');
+  assert.equal(game.snapshot().aim.reach, 170);
+  assert.equal(advance(game, 12, { attack: true }).some(event => event.type === 'cuff'), false);
+  const hit = advance(game, 1, { attack: true }).find(event => event.type === 'cuff');
+  assert.equal(hit.kind, 'left');
+  assert.equal(game.snapshot().boss.left, 45);
+});
+
+test('a distant cuff takes priority over a nearby body during the first hit ticks', () => {
+  const game = newGame();
+  advance(game, 66, { x: 1 });
+  advance(game, 5, { y: -1 });
+  advance(game, 42, { x: 1 });
+  assert.equal(game.snapshot().aim.kind, 'right');
+  const early = advance(game, 12, { attack: true });
+  assert.equal(early.some(event => ['cuff', 'hit'].includes(event.type)), false);
+  const hit = advance(game, 1, { attack: true }).find(event => event.type === 'cuff');
+  assert.equal(hit.kind, 'right');
+});
+
+test('holding direction and attack advances through both cuffs', () => {
+  const game = newGame();
+  const events = advance(game, 400, { x: 1, attack: true });
+  assert.ok(events.some(event => event.type === 'cuff' && event.kind === 'left'));
+  assert.ok(events.some(event => event.type === 'cuff' && event.kind === 'right'));
+  assert.equal(game.snapshot().boss.left, 0);
+  assert.equal(game.snapshot().boss.right, 0);
+});
+
+test('attack recovery can move without shortening the attack interval', () => {
+  const game = newGame();
+  game.step({ attack: true, x: 1 });
+  advance(game, 14, { attack: true, x: 1 });
+  const before = game.snapshot().player.x;
+  game.step({ x: 1 });
+  assert.ok(game.snapshot().player.x > before);
+  advance(game, 5);
+  game.step({ attack: true });
+  const events = advance(game, 8);
+  assert.ok(events.some(event => event.type === 'attack'));
+  assert.equal(game.snapshot().ticks, 30);
+});
+
+test('a short attack press in the last six ticks buffers the next attack', () => {
+  const game = newGame();
+  game.step({ attack: true });
+  advance(game, 20);
+  game.step({ attack: true });
+  assert.equal(advance(game, 5).some(event => event.type === 'attack'), false);
+  assert.ok(advance(game, 1).some(event => event.type === 'attack'));
+  assert.equal(game.snapshot().ticks, 28);
+});
+
+test('first entry grants up to one second of safety until a new action', () => {
+  const game = newGame();
+  advance(game, 36, { x: 1 });
+  assert.equal(game.snapshot().introSafe, 60);
+  advance(game, 10, { x: 1 });
+  assert.equal(game.snapshot().introSafe, 50);
+  game.step({ attack: true });
+  assert.equal(game.snapshot().introSafe, 0);
+});
+
+test('breaking a cuff restores at most 20 health up to the maximum', () => {
+  const game = newGame();
+  const events = [];
+  advance(game, 36, { x: 1 });
+  game.step({ attack: true });
+  for (let i = 0; i < 400 && game.snapshot().boss.left; i += 1) {
+    const p = game.snapshot().player;
+    game.step({ x: p.x < 900 ? 1 : 0, attack: p.x >= 900 });
+    events.push(...game.snapshot().events);
+  }
+  const heals = events.filter(event => event.type === 'heal');
+  assert.ok(heals.length > 0);
+  assert.ok(heals.every(event => event.value > 0 && event.value <= 20));
+  assert.ok(game.snapshot().player.hp <= 100);
+});

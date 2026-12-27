@@ -84,17 +84,17 @@
     ctx.restore();
   }
 
-  function drawHero(ctx, state, images, media) {
+  function drawHero(ctx, state, images, media, motion) {
     const p = state.player;
-    const action = p.action === 'down' ? 'defeat' : p.action;
+    const pose = motion.select(p.action, state.status === 'lost' ? state.endAge : p.age, state.ticks);
+    const action = pose.action === 'down' ? 'defeat' : pose.action;
     const clip = media['cen.' + action] || media['cen.idle'];
-    const age = state.status === 'lost' ? state.endAge : p.age;
     const scale = 1 + (p.y - 850) / 1500;
     shadow(ctx, p.x, p.y + 2, 52 * scale, 12 * scale);
-    AWActors.drawActor(ctx, clip, images, age, p.x, p.y, scale, p.facing);
+    AWActors.drawActor(ctx, clip, images, pose.tick, p.x, p.y, scale, p.facing);
   }
 
-  function drawBoss(ctx, state, images, media) {
+  function drawBoss(ctx, state, images, media, impact, t) {
     const b = state.boss;
     let key = AWActors.bossClip(b);
     let tick = b.stage === 'idle' ? state.ticks : b.age;
@@ -117,6 +117,8 @@
       scale *= Math.max(.24, 1 - .52 * flight);
     }
     const clip = media[key] || media['mingfan-both-broken.idle'];
+    const feedback = impact ? AWFeedback.impactAt(t - impact.at, impact.breaking) : null;
+    if (feedback) x += feedback.offset * impact.direction;
     if (state.status !== 'won' && clip && !clip.loop && !breakPose && b.action !== 'break') {
       tick = AWActors.stageTick(clip, b);
     }
@@ -126,7 +128,10 @@
         shadow(ctx, x - 72 * scale, b.y - 4, 86 * scale, 13 * scale);
         shadow(ctx, x + 138 * scale, b.y - 20, 63 * scale, 11 * scale);
       }
+      ctx.save();
+      if (feedback && feedback.flash > 0) ctx.filter = 'brightness(' + (1 + feedback.flash) + ')';
       AWActors.drawActor(ctx, clip, images, tick, x, y, scale, facing);
+      ctx.restore();
     }
   }
 
@@ -137,13 +142,22 @@
     const images = await loadImages([...new Set([...layers, ...poses])]);
     const background = images.get(layers[0]);
     const foliage = images.get(layers[1]);
+    const motion = new AWFeedback.RunTransition();
+    let lastTick = -1, impact = null;
     return {
       draw(ctx, state, t) {
+        if (state.ticks < lastTick) { impact = null; motion.reset(); }
+        if (state.ticks !== lastTick) {
+          const event = state.events.find(e => ['break', 'cuff', 'hit'].includes(e.type));
+          if (event) impact = { at: t, breaking: event.type === 'break', direction: state.player.facing };
+          lastTick = state.ticks;
+        }
+        if (impact && t - impact.at >= (impact.breaking ? .22 : .15)) impact = null;
         ctx.drawImage(background, 0, 0, WIDTH, HEIGHT);
         water(ctx, t);
         atmosphere(ctx, t);
-        drawBoss(ctx, state, images, media);
-        drawHero(ctx, state, images, media);
+        drawBoss(ctx, state, images, media, impact, t);
+        drawHero(ctx, state, images, media, motion);
       },
       foreground(ctx, state, t) {
         ctx.drawImage(foliage, -115 + Math.sin(t * .45) * 2, -65, 2150, 1210);
